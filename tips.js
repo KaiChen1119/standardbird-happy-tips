@@ -1887,6 +1887,72 @@ window.SB_TIPS = [
     "text": "聊完看動漫、看書和遛狗，栗子又補了一句，最重要的還是放個長假。主持人立刻說自己很需要，也坦承這一招最難辦到。"
   },
   {
+    "id": "sb97",
+    "no": 97,
+    "video": "CFFvbGcFHsQ",
+    "at": 4054,
+    "episode": "S2 EP105",
+    "episodeTitle": "偷襲白晝之夜後台",
+    "name": "姚仲涵",
+    "byline": "白晝之夜參展藝術家",
+    "jobs": [
+      "藝術家"
+    ],
+    "category": "日常習慣",
+    "title": "把待辦和開銷說給 Siri 聽",
+    "text": "姚仲涵把分散的工作進度放進 Notion，再自己設計 Siri 指令。付完錢，對手機說出金額和用途就記好一筆，月底再看看錢花到哪裡。他喜歡的是事情有地方記，就不用一直怕忘記。",
+    "links": [
+      [
+        "Notion 資料庫說明",
+        "https://www.notion.com/zh-tw/help/what-is-a-database"
+      ]
+    ]
+  },
+  {
+    "id": "sb98",
+    "no": 98,
+    "video": "CFFvbGcFHsQ",
+    "at": 4254,
+    "episode": "S2 EP105",
+    "episodeTitle": "偷襲白晝之夜後台",
+    "name": "黃彥穎",
+    "byline": "2025 臺北白晝之夜藝術總監",
+    "jobs": [
+      "藝術總監"
+    ],
+    "category": "電影",
+    "title": "看《與夢前行 宮﨑駿》，記住那塊空地",
+    "text": "黃彥穎看完紀錄片，一直記得宮﨑駿留下空地，等孩子來玩的那一幕。後來空地上放了足球門，終於有孩子來了，玩的卻是棒球。這讓他想到，白晝之夜也像一塊等大家來玩的空地。",
+    "links": [
+      [
+        "紀錄片介紹",
+        "https://www.netflix.com/tw/title/81946538"
+      ]
+    ]
+  },
+  {
+    "id": "sb99",
+    "no": 99,
+    "video": "x9iyBiOmNnw",
+    "at": 3547,
+    "episode": "S2 EP104",
+    "episodeTitle": "去林茲電子藝術節要花多少錢？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "睡前把小老虎和 Leo王的《信歌》從頭聽完",
+    "text": "研愷喜歡聽兩個人把寫給彼此的信做成歌。小老虎像在念一段獨白，Leo王則用唱的。整張專輯從頭聽到尾讓他很放鬆，他尤其喜歡第一首。",
+    "links": [
+      [
+        "專輯曲目",
+        "https://musicbrainz.org/release/ae3fd8ba-3abc-4826-b33a-f6cca881d925"
+      ]
+    ]
+  },
+  {
     "id": "sb71",
     "no": 71,
     "video": "KHbarBCSsso",
