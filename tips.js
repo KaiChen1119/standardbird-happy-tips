@@ -106,6 +106,24 @@ window.SB_TIPS = [
     "text": "伯儒喜歡打電動，也喜歡聽現場。不管是免費的音樂節，還是喜歡的歌手開專場，能去看演出就很開心。"
   },
   {
+    "id": "sb11",
+    "no": 11,
+    "video": "mvqrw32QzSE",
+    "at": 4026,
+    "episode": "S2 EP159",
+    "episodeTitle": "台北打拼的音樂生活",
+    "name": "江楊",
+    "byline": "溫蒂漫步主唱、貝斯手",
+    "jobs": [
+      "音樂人",
+      "主唱",
+      "貝斯手"
+    ],
+    "category": "日常習慣",
+    "title": "偶爾早睡早起",
+    "text": "江楊平常很少這麼早睡。偶爾晚上十點就睡，早上六、七點起床，他發現一整天好像變長了，忙完一天腦袋還是很清醒。"
+  },
+  {
     "id": "sb5",
     "no": 5,
     "video": "mvqrw32QzSE",
@@ -363,6 +381,269 @@ window.SB_TIPS = [
       [
         "書寶捐點計畫",
         "https://www.spbook.com.tw/donation_children.php"
+      ]
+    ]
+  },
+  {
+    "id": "sb21",
+    "no": 21,
+    "video": "wnQQtVeFe18",
+    "at": 3731,
+    "episode": "S2 EP151",
+    "episodeTitle": "如果我有外星人朋友",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "小喬的小菜和湯",
+    "text": "去板橋的小喬新疆羊肉串，維維最喜歡的是土豆絲、涼拌羊肚和羊骨湯。特地去吃的烤羊肉串，他倒覺得偏乾。",
+    "places": [
+      [
+        "小喬新疆羊肉串",
+        "小喬新疆羊肉串 新北市板橋區仁化街84號"
+      ]
+    ]
+  },
+  {
+    "id": "sb22",
+    "no": 22,
+    "video": "cb6sTuAgIFs",
+    "at": 5435,
+    "episode": "S2 EP148",
+    "episodeTitle": "紐約夢華錄",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "聽聽 Helena Gao",
+    "text": "研愷逛布魯克林的書店時，聽見一首英文歌裡夾著中文。回去找來整張 EP《gao dan dan》，他特別想分享〈lao shi〉和〈niu bi〉。",
+    "links": [
+      [
+        "Spotify 專輯頁",
+        "https://open.spotify.com/album/79UIu9ToXdjzDmL7GqGZOJ"
+      ]
+    ]
+  },
+  {
+    "id": "sb32",
+    "no": 32,
+    "video": "xI1rCA5vicQ",
+    "at": 1725,
+    "episode": "S2 特別篇",
+    "episodeTitle": "給聽眾的大阪酒後記事",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "旅行",
+    "title": "聽聽心齋橋筋商店街的回音",
+    "text": "深夜走過大阪心齋橋筋商店街，維維發現人少時，在長長的屋頂下唱幾句，回音就像在浴室唱歌一樣。他特別提醒要小聲，別打擾旁人。",
+    "places": [
+      [
+        "心齋橋筋商店街",
+        "大阪市 心斎橋筋商店街"
+      ]
+    ],
+    "links": [
+      [
+        "商店街介紹",
+        "https://www.shinsaibashi.or.jp/about/"
+      ]
+    ]
+  },
+  {
+    "id": "sb28",
+    "no": 28,
+    "video": "uUnx9L1st4g",
+    "at": 3096,
+    "episode": "S2 EP146",
+    "episodeTitle": "你有用心做嗎！？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《高台家的成員》",
+    "text": ""
+  },
+  {
+    "id": "sb29",
+    "no": 29,
+    "video": "uUnx9L1st4g",
+    "at": 3259,
+    "episode": "S2 EP146",
+    "episodeTitle": "你有用心做嗎！？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "天黑前看《愛你致死不渝》",
+    "text": "維維很享受這部恐怖片帶來的驚嚇。他推薦趁太陽下山前看。他那晚看完再開車，整個人還覺得毛毛的。",
+    "links": [
+      [
+        "電影介紹",
+        "https://www.vscinemas.com.tw/film/detail.aspx?id=8805"
+      ]
+    ]
+  },
+  {
+    "id": "sb30",
+    "no": 30,
+    "video": "uUnx9L1st4g",
+    "at": 3336,
+    "episode": "S2 EP146",
+    "episodeTitle": "你有用心做嗎！？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "試試健身，看看心情有什麼變化",
+    "text": "維維開始健身大約一個月，覺得身材還沒有太大變化，倒是先發現自己的心情變好了。"
+  },
+  {
+    "id": "sb25",
+    "no": 25,
+    "video": "XvFTVHsEBuk",
+    "at": 3166,
+    "episode": "S2 EP145",
+    "episodeTitle": "爛 idea + 爛 idea = ?",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "恭仔的肉燥意麵",
+    "text": "研愷在臺南新美街吃了好幾樣，最喜歡恭仔的肉燥意麵。麵本身就好吃，肉燥調味特別，上頭還有一尾蝦。酸辣湯對他來說倒是太甜了。",
+    "places": [
+      [
+        "恭仔肉燥意麵",
+        "恭仔肉燥意麵 臺南市中西區新美街32號"
+      ]
+    ]
+  },
+  {
+    "id": "sb26",
+    "no": 26,
+    "video": "XvFTVHsEBuk",
+    "at": 3254,
+    "episode": "S2 EP145",
+    "episodeTitle": "爛 idea + 爛 idea = ?",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "到鉄輪烤臺灣溫體羊",
+    "text": "研愷第一次到臺南新美街的鉄輪，自己在圓拱形的鐵盤上烤羊肉。最合他胃口的是羊肝和羊眼睛，尤其是羊肝的鮮甜。",
+    "places": [
+      [
+        "鉄輪 ジンギスカン",
+        "鉄輪 ジンギスカン 臺南市中西區新美街40號"
+      ]
+    ]
+  },
+  {
+    "id": "sb27",
+    "no": 27,
+    "video": "XvFTVHsEBuk",
+    "at": 3422,
+    "episode": "S2 EP145",
+    "episodeTitle": "爛 idea + 爛 idea = ?",
+    "name": "維維",
+    "byline": "標準鳥生活主持人、參展藝術家",
+    "jobs": [
+      "主持人",
+      "藝術家"
+    ],
+    "category": "看展",
+    "title": "在勤美術館逛便利商店",
+    "text": "維維在《美術館便利商店計畫》展出一件可愛、能親自體驗的作品。他在節目裡笑著替自己拉票，希望大家多貼幾張推薦卡。展覽已於 2026 年 10 月 25 日結束。",
+    "places": [
+      [
+        "勤美術館",
+        "臺中市西區 勤美術館"
+      ]
+    ],
+    "links": [
+      [
+        "展覽紀錄",
+        "https://cmp-inspiration.org.tw/exhibition/the-convenience-store-at-cmp-inspiration"
+      ]
+    ]
+  },
+  {
+    "id": "sb23",
+    "no": 23,
+    "video": "y41R3lU4GP8",
+    "at": 3633,
+    "episode": "S2 EP143",
+    "episodeTitle": "夜裡的遊戲感",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "旅行",
+    "title": "出國逛書店，翻翻臺灣旅遊書",
+    "text": "維維想看看別人眼中的臺灣。還有一個小樂趣，一翻開書就覺得自己是專家，很有成就感。"
+  },
+  {
+    "id": "sb24",
+    "no": 24,
+    "video": "y41R3lU4GP8",
+    "at": 3655,
+    "episode": "S2 EP143",
+    "episodeTitle": "夜裡的遊戲感",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "戶外活動",
+    "title": "跟著懂生態的朋友去夜觀",
+    "text": "研愷到臺北的豹山夜觀，聽蛙鳴、沿溪找蛇，才發現身邊有這麼多不認識的動物。他推薦找懂生態的朋友帶路，也可以報名夜觀團。",
+    "places": [
+      [
+        "豹山",
+        "臺北市 四獸山 豹山"
+      ]
+    ]
+  },
+  {
+    "id": "sb31",
+    "no": 31,
+    "video": "XNe5PoxaIJ4",
+    "at": 3582,
+    "episode": "S2 EP139",
+    "episodeTitle": "發現的了自己變無聊嗎？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "慢跑時，把一張專輯從頭聽到尾",
+    "text": "跑慢一點時，研愷把配速的節拍器換成整張專輯。白天聽淺堤《沈默的鉅作》，晚上聽宋冬野《再想想》。一路聽完，像好好讀完了一部作品。",
+    "links": [
+      [
+        "沈默的鉅作",
+        "https://open.spotify.com/album/03EoCbW2Hhj6XAUV9Otnii"
+      ],
+      [
+        "再想想",
+        "https://open.spotify.com/album/10ybjitbVIXwzgwfW7HLRc"
       ]
     ]
   }
