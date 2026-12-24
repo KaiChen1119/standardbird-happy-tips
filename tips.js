@@ -457,6 +457,28 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb51",
+    "no": 51,
+    "video": "n9NUlTRImoY",
+    "at": 3454,
+    "episode": "S2 EP147",
+    "episodeTitle": "不要去太陽之塔旁邊的水族館",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "搭長途車，聽《敬！李雙澤 唱自己的歌》",
+    "text": "到日本旅行時，研愷搭長途車一路都在聽這張合輯。聽著歌聲和錄音裡的對話，他想像大家聚在一起唱歌的畫面，也聊起李雙澤和臺灣音樂的故事。",
+    "links": [
+      [
+        "在 Spotify 看專輯",
+        "https://open.spotify.com/album/0OlnlC9UOouLym0Q5bx9Dv"
+      ]
+    ]
+  },
+  {
     "id": "sb28",
     "no": 28,
     "video": "uUnx9L1st4g",
@@ -622,6 +644,44 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb48",
+    "no": 48,
+    "video": "SJ4rLpo-TBs",
+    "at": 3367,
+    "episode": "S2 EP141",
+    "episodeTitle": "婚姻資料包",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "戶外活動",
+    "title": "到外澳海邊，感受黏黏的沙和海水",
+    "text": "到了外澳車站旁的海灘，研愷只想穿得舒服，平常在意的事突然沒那麼重要了。他推薦自己去，或找一兩個朋友一起親近大自然，也提醒在海邊要注意安全。",
+    "places": [
+      [
+        "外澳海灘",
+        "宜蘭縣頭城鎮 外澳車站 外澳海灘"
+      ]
+    ]
+  },
+  {
+    "id": "sb49",
+    "no": 49,
+    "video": "SJ4rLpo-TBs",
+    "at": 3504,
+    "episode": "S2 EP141",
+    "episodeTitle": "婚姻資料包",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《扁你喔》",
+    "text": ""
+  },
+  {
     "id": "sb31",
     "no": 31,
     "video": "XNe5PoxaIJ4",
@@ -644,6 +704,367 @@ window.SB_TIPS = [
       [
         "再想想",
         "https://open.spotify.com/album/10ybjitbVIXwzgwfW7HLRc"
+      ]
+    ]
+  },
+  {
+    "id": "sb47",
+    "no": 47,
+    "video": "XNe5PoxaIJ4",
+    "at": 3678,
+    "episode": "S2 EP139",
+    "episodeTitle": "發現的了自己變無聊嗎？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《BLUE GIANT 藍色巨星》",
+    "text": "",
+    "places": [
+      [
+        "珈琲 寶山",
+        "珈琲 寶山 臺北市中山區長安西路36號"
+      ]
+    ]
+  },
+  {
+    "id": "sb45",
+    "no": 45,
+    "video": "pHraGo2kty0",
+    "at": 2627,
+    "episode": "S2 EP134",
+    "episodeTitle": "二手生活",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《MONSTER 怪物》",
+    "text": ""
+  },
+  {
+    "id": "sb46",
+    "no": 46,
+    "video": "pHraGo2kty0",
+    "at": 2776,
+    "episode": "S2 EP134",
+    "episodeTitle": "二手生活",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "寫下睡前和剛醒來的感覺",
+    "text": "研愷替日記多開一個分類，記下睡前的狀態，也記下早上醒來是腦袋清楚，還是昏沉想賴床。再跟手錶記錄的睡眠資料對照，看看兩邊差在哪裡。"
+  },
+  {
+    "id": "sb44",
+    "no": 44,
+    "video": "DY3tviMLyNw",
+    "at": 3924,
+    "episode": "S2 EP133",
+    "episodeTitle": "好生活與鳥生活",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "先把現在的日子過好",
+    "text": "研愷在日記裡回想，這一年有哪些事讓自己快樂。想到未來還有很多未知，他先從自己在意的運動做起。維維聽完反問，這會不會也是一種安慰自己的方式？"
+  },
+  {
+    "id": "sb43",
+    "no": 43,
+    "video": "W3gr3SDg-HY",
+    "at": 3806,
+    "episode": "S2 EP132",
+    "episodeTitle": "田調？我們就住在田裡",
+    "name": "巴魯・瑪迪霖",
+    "byline": "蒂摩爾古薪舞集舞蹈總監、編舞",
+    "jobs": [
+      "舞蹈總監",
+      "編舞家"
+    ],
+    "category": "飲食經驗",
+    "title": "馬鞭草、檸檬，加一點薑",
+    "text": "巴魯在藝術村喝到這杯飲料，回來後每天都泡。把馬鞭草、檸檬和一小塊生薑一起搗碎，再加冰塊。巴魯自己不加糖，推薦先喝喝看原味。"
+  },
+  {
+    "id": "sb41",
+    "no": 41,
+    "video": "ycQ7iAT0KsE",
+    "at": 3064,
+    "episode": "S2 EP130",
+    "episodeTitle": "形容生活的三個詞",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "像聽即興爵士一樣，聽謝德慶講座",
+    "text": "維維候補進了謝德慶的座談。臺上思路跳躍，投影片飛快翻過，讓他覺得自己像看了一場即興演出。這場座談已結束。",
+    "places": [
+      [
+        "臺灣當代文化實驗場",
+        "臺北市 臺灣當代文化實驗場 C-LAB 多功能廳"
+      ]
+    ],
+    "links": [
+      [
+        "座談紀錄",
+        "https://clab.org.tw/events/we-are-becoming-0509"
+      ]
+    ]
+  },
+  {
+    "id": "sb42",
+    "no": 42,
+    "video": "ycQ7iAT0KsE",
+    "at": 3390,
+    "episode": "S2 EP130",
+    "episodeTitle": "形容生活的三個詞",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "打開 iPhone 內建的「背景聲音」",
+    "text": "研愷做呼吸練習時，喜歡戴耳機聽「暗噪音」。直接用手機內建的選項，省去在 YouTube 挑長影片的麻煩。現在連午睡時他也會開。",
+    "links": [
+      [
+        "Apple 操作說明",
+        "https://support.apple.com/zh-tw/109346"
+      ]
+    ]
+  },
+  {
+    "id": "sb39",
+    "no": 39,
+    "video": "1krsAna1QHg",
+    "at": 3451,
+    "episode": "S2 EP129",
+    "episodeTitle": "酒吧裡的討厭鬼",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "動畫",
+    "title": "看動畫《強風吹拂》",
+    "text": "研愷看著十個個性各異的角色一起跑步，很容易在其中找到自己的影子。看完再出門跑，他也開始想，自己是為了什麼而跑？",
+    "links": [
+      [
+        "動畫官網",
+        "https://kazetsuyo-anime.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb40",
+    "no": 40,
+    "video": "1krsAna1QHg",
+    "at": 3753,
+    "episode": "S2 EP129",
+    "episodeTitle": "酒吧裡的討厭鬼",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "工作很煩的時候，去跑一跑",
+    "text": "聊完《強風吹拂》，研愷也說起自己為什麼跑步。對他來說，最有意義的是跑著跑著，能暫時把工作上的壓力和煩心事放到一旁。"
+  },
+  {
+    "id": "sb37",
+    "no": 37,
+    "video": "WTg1V6aTVpU",
+    "at": 3107,
+    "episode": "S2 EP128",
+    "episodeTitle": "試錯的紅利",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "把有共鳴的歌分一分",
+    "text": "研愷發現，上班途中和自在走路時，能打動他的歌很不一樣。他建議把有共鳴的歌分一分，找找自己在什麼情境下會有這些感受，藉此多認識自己一點。"
+  },
+  {
+    "id": "sb38",
+    "no": 38,
+    "video": "WTg1V6aTVpU",
+    "at": 3147,
+    "episode": "S2 EP128",
+    "episodeTitle": "試錯的紅利",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "找個平常生活圈不太重疊的朋友聊聊",
+    "text": "維維去看朋友的展，從下午一路聊到吃晚餐。兩人平常生活交集不多，有些話反而說得出口。聊完，他覺得心裡舒坦了一點。"
+  },
+  {
+    "id": "sb35",
+    "no": 35,
+    "video": "h2oEInLTvQY",
+    "at": 3302,
+    "episode": "S2 EP127",
+    "episodeTitle": "誰是藝術天才！？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "把想吃的那一餐設成跑步終點",
+    "text": "研愷跑了七、八公里，接著去吃藥燉排骨。跑多遠、吃什麼都可以換，重點是跑完有一頓讓自己期待的飯。"
+  },
+  {
+    "id": "sb36",
+    "no": 36,
+    "video": "h2oEInLTvQY",
+    "at": 3347,
+    "episode": "S2 EP127",
+    "episodeTitle": "誰是藝術天才！？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "關渡勝記油飯，配一碗赤肉湯",
+    "text": "維維原本熱得沒什麼胃口，卻吃到一碗很喜歡的油飯。米飯偏甜，淋一點滷汁正好。赤肉湯口味重，肉又嫩又有彈性，滷蛋他倒覺得普通。",
+    "places": [
+      [
+        "勝記油飯",
+        "勝記油飯 臺北市北投區知行路316巷3號"
+      ]
+    ]
+  },
+  {
+    "id": "sb33",
+    "no": 33,
+    "video": "ULOc626yZhM",
+    "at": 3279,
+    "episode": "S2 EP126",
+    "episodeTitle": "三十歲的搖滾",
+    "name": "里鳳",
+    "byline": "倒車入庫主唱",
+    "jobs": [
+      "音樂人",
+      "主唱"
+    ],
+    "category": "生活小事",
+    "title": "讓二十幾歲的自己看看現在的你",
+    "text": "到了三十歲，沒長成當年想像的大人怎麼辦？里鳳想問，從二十幾歲的眼光來看，會不會發現現在的自己，其實是另一種你也很喜歡的大人？"
+  },
+  {
+    "id": "sb34",
+    "no": 34,
+    "video": "ULOc626yZhM",
+    "at": 3325,
+    "episode": "S2 EP126",
+    "episodeTitle": "三十歲的搖滾",
+    "name": "阿愷",
+    "byline": "倒車入庫吉他手",
+    "jobs": [
+      "音樂人",
+      "吉他手"
+    ],
+    "category": "日常習慣",
+    "title": "好好吃飯，抓住開心的那一刻",
+    "text": "阿愷說，讓自己快樂的小事都很重要，得記得去發現它。他拿里鳳回花蓮的經驗舉例，起初覺得無聊，後來有一天，突然覺得蟲鳴鳥叫好好聽。"
+  },
+  {
+    "id": "sb52",
+    "no": 52,
+    "video": "OvtQHb7kwt0",
+    "at": 3426,
+    "episode": "S2 EP124",
+    "episodeTitle": "努力能抵抗不幸嗎？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "起床先深呼吸兩分鐘，再喝水",
+    "text": "維維早上跟著 Apple Watch 做兩分鐘的呼吸練習，接著喝 500 cc 的水。他覺得生活沒什麼大變化，倒是醒來有事做，就比較不會一直躺在床上滑手機。",
+    "links": [
+      [
+        "Apple Watch 呼吸引導",
+        "https://support.apple.com/zh-tw/guide/watch/apd371dfe3d7/27/watchos/27"
+      ]
+    ]
+  },
+  {
+    "id": "sb54",
+    "no": 54,
+    "video": "h0TFGp5IP_Q",
+    "at": 3803,
+    "episode": "S2 EP122",
+    "episodeTitle": "四十歲前都還是小孩",
+    "name": "Frank",
+    "byline": "草率季創辦人",
+    "jobs": [
+      "創辦人"
+    ],
+    "category": "生活用品",
+    "title": "女兒戴起來像小工人的防撞帽",
+    "text": "Frank 發現一頂尺寸可以調整、還有鏤空設計的防撞帽。讓他開心的是，女兒戴上去就像個小工人。節目裡提到可以搜「寶寶防摔保護頭套」。",
+    "links": [
+      [
+        "搜尋寶寶防摔保護頭套",
+        "https://www.google.com/search?q=%E5%AF%B6%E5%AF%B6%E9%98%B2%E6%91%94%E4%BF%9D%E8%AD%B7%E9%A0%AD%E5%A5%97"
+      ]
+    ]
+  },
+  {
+    "id": "sb53",
+    "no": 53,
+    "video": "fm3ivedeSno",
+    "at": 3376,
+    "episode": "S2 EP121",
+    "episodeTitle": "春節大派對｜CINE馬",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "別光等人告訴你怎麼快樂，自己去找找看",
+    "text": "維維跟坐在床上、車上聽節目的人開了個玩笑。光等主持人告訴你怎麼快樂，怎麼等也等不到。這週他想說的是，自己去發掘有什麼樂趣。"
+  },
+  {
+    "id": "sb50",
+    "no": 50,
+    "video": "HH2xrg0uMZ8",
+    "at": 2471,
+    "episode": "S2 EP1",
+    "episodeTitle": "Why it's my life so bad",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活用品",
+    "title": "用軟矽膠洗頭刷按摩頭皮",
+    "text": "維維喜歡一手就能握住的半圓形洗頭刷。把洗髮精擠在刷子上，軟矽膠刷齒一邊搓出泡泡，一邊按摩頭皮，洗起來很舒服。",
+    "links": [
+      [
+        "搜尋 Shampoo Massager",
+        "https://www.google.com/search?q=Shampoo+Massager+%E8%BB%9F%E7%9F%BD%E8%86%A0"
       ]
     ]
   }
