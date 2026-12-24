@@ -3903,6 +3903,22 @@ window.SB_TIPS = [
     "text": "維維把買禮物的預算換算成可以休息的天數，研愷則很重視生日那三天假。兩人最後一起提議，挑個自己喜歡的節日，用放假來慶祝。"
   },
   {
+    "id": "sb281",
+    "no": 281,
+    "video": "1iJiOUlSwU8",
+    "at": 3861,
+    "episode": "S2 EP63",
+    "episodeTitle": "Made friends through Jazz 🇰🇷",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《我討厭過的大人們》",
+    "text": ""
+  },
+  {
     "id": "sb191",
     "no": 191,
     "video": "cYfDvhJsqZo",
@@ -5159,6 +5175,38 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb277",
+    "no": 277,
+    "video": "QUOLkqxZXxE",
+    "at": 3704,
+    "episode": "S2 EP39",
+    "episodeTitle": "三週年股東大會",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "用節目自己賺的錢，幫節目換設備",
+    "text": "那時研愷另有正職，兩人把節目的收入存進一個帳戶。這次他們用裡面的錢買了兩副監聽耳機，能靠自己喜歡的事賺到錢，再拿來把它做得更好，花起來特別開心。"
+  },
+  {
+    "id": "sb278",
+    "no": 278,
+    "video": "QUOLkqxZXxE",
+    "at": 3783,
+    "episode": "S2 EP39",
+    "episodeTitle": "三週年股東大會",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "經過路邊的烤地瓜攤，買一顆試試",
+    "text": "維維去剪頭髮時，阿姨分了他一顆烤地瓜。那股又香又甜的滋味讓他想推薦給平常經過攤子、卻從沒停下來買的人。"
+  },
+  {
     "id": "sb238",
     "no": 238,
     "video": "nkRd91Gcddk",
@@ -5543,6 +5591,50 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb279",
+    "no": 279,
+    "video": "BLYsjdLNc0g",
+    "at": 2248,
+    "episode": "S2 EP24",
+    "episodeTitle": "春節大派對｜龍island",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "朋友來家裡聚會，一起玩黏黏小手",
+    "text": "拿起小時候玩的黏黏小手，試著把卡片黏回來。研愷覺得最好玩的就是甩出去時，根本不知道會黏到哪裡。維維也提醒，別一次買太多。",
+    "links": [
+      [
+        "黏黏手外觀示例，節目未指定款式",
+        "https://www.toysrus.com.tw/zh-tw/ja-ru-slimeez-snap-hand-giant---assorted-1189558.html"
+      ]
+    ]
+  },
+  {
+    "id": "sb280",
+    "no": 280,
+    "video": "BLYsjdLNc0g",
+    "at": 5060,
+    "episode": "S2 EP24",
+    "episodeTitle": "春節大派對｜龍island",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "睡前聽「一隻土撥鼠MrMarmot」聊生活",
+    "text": "有時候忙完一天，連看書、追劇的力氣都沒有。維維喜歡在睡前打開這個頻道，聽他用溫和的語氣聊生活，輕輕鬆鬆笑一下。",
+    "links": [
+      [
+        "一隻土撥鼠MrMarmot 的 YouTube 頻道",
+        "https://www.youtube.com/@MrMarmot8"
+      ]
+    ]
+  },
+  {
     "id": "sb267",
     "no": 267,
     "video": "7mapUsp171I",
@@ -5557,6 +5649,104 @@ window.SB_TIPS = [
     "category": "人際關係",
     "title": "讓每年都辦的聚餐，多一段共同回憶",
     "text": "年前和朋友吃飯，研愷給每人一張一百元的刮刮樂，大家一起刮，刮到的獎金各自留著。他喜歡的是，過一陣子再聊起那頓飯，大家還會記得一起做過什麼。"
+  },
+  {
+    "id": "sb284",
+    "no": 284,
+    "video": "GyDPyVTNMtU",
+    "at": 3639,
+    "episode": "S2 EP22",
+    "episodeTitle": "那漢堡好吃嗎？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "和陌生人有點摩擦時，真心問一句「你還好嗎？」",
+    "text": "研愷想像，假如在捷運上和陌生人起了小爭執，對方突然很激動，他想先問問對方還好嗎。也許那個人今天碰到了什麼不順心的事。"
+  },
+  {
+    "id": "sb283",
+    "no": 283,
+    "video": "zsgu8v0FJfY",
+    "at": 2825,
+    "episode": "S2 EP21",
+    "episodeTitle": "阿滴、徐薇、賴世雄 集合！",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "旅行",
+    "title": "替旅程選一首歌，回家後先收起來",
+    "text": "維維旅行時會挑一首符合當地氣氛和自己心情的歌，反覆地聽。回家先收起來，過半年或一年再放，走過的街道、聞過的氣味、遇到的人就一起回來了。"
+  },
+  {
+    "id": "sb285",
+    "no": 285,
+    "video": "M5DlmHS3rEw",
+    "at": 3854,
+    "episode": "S2 EP20",
+    "episodeTitle": "精緻窮的新年計劃",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "咖啡館",
+    "title": "放下工作，到街上 The Street 喝一杯、聊聊天",
+    "text": "研愷又去了一趟之前推薦過的咖啡酒吧，這次和老闆聊了起來。店裡不太方便攤開電腦工作，倒很適合坐下來喝杯酒，和老闆或其他客人說說話。",
+    "places": [
+      [
+        "街上 The Street",
+        "街上 The Street 台北市大同區重慶北路一段89巷29號"
+      ]
+    ]
+  },
+  {
+    "id": "sb286",
+    "no": 286,
+    "video": "M5DlmHS3rEw",
+    "at": 3876,
+    "episode": "S2 EP20",
+    "episodeTitle": "精緻窮的新年計劃",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "冷天吃一鍋 SUKIYA 的壽喜燒定食",
+    "text": "維維分享當年冬季限定的壽喜燒定食。天氣冷的時候，面前有一鍋熱騰騰的壽喜燒，再配上白飯和生雞蛋，他就覺得很幸福。",
+    "links": [
+      [
+        "台灣すき家店舖資訊",
+        "https://www.sukiya-jp.com.tw/shoplist/"
+      ]
+    ]
+  },
+  {
+    "id": "sb287",
+    "no": 287,
+    "video": "M5DlmHS3rEw",
+    "at": 3982,
+    "episode": "S2 EP20",
+    "episodeTitle": "精緻窮的新年計劃",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "麥當勞帕瑪森主廚鷄腿堡，配綠茶或可樂",
+    "text": "看到喜歡的帕瑪森系列又回到菜單上，維維最開心的就是能再吃到炸雞腿排那款。吃起來有點鹹，他喜歡配清爽一點的綠茶或可樂。",
+    "links": [
+      [
+        "麥當勞當年的回歸公告",
+        "https://www.mcdonalds.com/tw/zh-tw/newsroom/2023/20231218.html"
+      ]
+    ]
   },
   {
     "id": "sb274",
@@ -5615,6 +5805,28 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb282",
+    "no": 282,
+    "video": "_LcD_IYEFYg",
+    "at": 4149,
+    "episode": "S2 EP16",
+    "episodeTitle": "京都、大阪の魔法錢幣",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人，代讀聽眾留言",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "聽聽「悲劇女巫」整理的標準鳥歌單",
+    "text": "有位聽眾想培養聽音樂的習慣，把《木柵路釣蝦場》時期以來節目裡推薦過的歌整理成一份歌單。兩位主持人回頭一看，連當時推歌的心情都想起來了。",
+    "links": [
+      [
+        "在 Spotify 看標準鳥歌單",
+        "https://open.spotify.com/playlist/1trKEr6RW6mMRv5d6SEzr1"
+      ]
+    ]
+  },
+  {
     "id": "sb271",
     "no": 271,
     "video": "yEeoredN2po",
@@ -5639,6 +5851,272 @@ window.SB_TIPS = [
       [
         "臺文館展覽紀錄",
         "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=30036"
+      ]
+    ]
+  },
+  {
+    "id": "sb289",
+    "no": 289,
+    "video": "L90BZhwZhq0",
+    "at": 2828,
+    "episode": "S2 EP12",
+    "episodeTitle": "漫畫讀書會",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "數位工具",
+    "title": "用 Claude 把一大篇會議記錄整理成重點",
+    "text": "研愷開會時先用 Word 聽寫，再請 Claude 把重複的內容合併、分點整理。碰上很長的文章，他也會先看整理出來的重點，再回去對照原文。",
+    "links": [
+      [
+        "Claude 官網",
+        "https://claude.ai/"
+      ]
+    ]
+  },
+  {
+    "id": "sb291",
+    "no": 291,
+    "video": "e9y7abKnhr0",
+    "at": 2620,
+    "episode": "S2 EP11",
+    "episodeTitle": "找替身去同學會彈吉他",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《菜場搜神記》",
+    "text": ""
+  },
+  {
+    "id": "sb292",
+    "no": 292,
+    "video": "e9y7abKnhr0",
+    "at": 2720,
+    "episode": "S2 EP11",
+    "episodeTitle": "找替身去同學會彈吉他",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《台北回味》",
+    "text": ""
+  },
+  {
+    "id": "sb293",
+    "no": 293,
+    "video": "e9y7abKnhr0",
+    "at": 2824,
+    "episode": "S2 EP11",
+    "episodeTitle": "找替身去同學會彈吉他",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "數位工具",
+    "title": "用圖書館的借閱證，在 HyRead 借電子書",
+    "text": "研愷分享他用 HyRead 找書的方法。登入有合作的圖書館，就能在手機上借電子書。每間圖書館的館藏不同，熱門的書有時也得排隊。",
+    "links": [
+      [
+        "HyRead 電子書",
+        "https://ebook.hyread.com.tw/"
+      ],
+      [
+        "HyRead 的 App Store 頁面",
+        "https://apps.apple.com/tw/app/id1098612822"
+      ]
+    ]
+  },
+  {
+    "id": "sb294",
+    "no": 294,
+    "video": "qjR0QLdIVEs",
+    "at": 3409,
+    "episode": "S2 EP10",
+    "episodeTitle": "Linz取經，回台誦經",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "和朋友在台北體驗一晚倫敦酒吧的氣氛",
+    "text": "維維和研愷一起去 ParkLife Drinking Room Taipei，覺得店裡像個滑板場，還能玩街機、打撞球。維維最喜歡這份新鮮感。後來有聽眾回報店家曾暫停營業，出發前記得先確認。",
+    "places": [
+      [
+        "ParkLife 節目當時的地點",
+        "ParkLife Drinking Room Taipei 台北市中山區市民大道三段41號"
+      ]
+    ],
+    "links": [
+      [
+        "樂手巢的店主專訪",
+        "https://ysolife.com/parklife-drinking-room/"
+      ]
+    ]
+  },
+  {
+    "id": "sb297",
+    "no": 297,
+    "video": "TMZ7xQupywg",
+    "at": 3770,
+    "episode": "S2 EP9",
+    "episodeTitle": "慢跑練身，卜卦練心",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "數位工具",
+    "title": "在 Radiooooo 點一個國家，聽聽那裡不同年代的音樂",
+    "text": "研愷去宜蘭玩，朋友介紹他用這款 App。他選個年代，再隨手點一下世界地圖，就能聽到當地的歌。除了快歌和慢歌，還能選「奇怪的歌」，他第一次就玩了一個小時。",
+    "links": [
+      [
+        "Radiooooo 的 App Store 介紹（美國）",
+        "https://apps.apple.com/us/app/radiooooo/id893151807"
+      ]
+    ]
+  },
+  {
+    "id": "sb288",
+    "no": 288,
+    "video": "A-RzNr8_UPM",
+    "at": 3027,
+    "episode": "S2 EP6",
+    "episodeTitle": "（幾乎）所有問題的唯一解",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "從第一首開始，聽完楊乃文的《Flow》",
+    "text": "聽眾推薦這張專輯給研愷，他一聽就聽完了，還跑去買了實體唱片。每首歌都有不同的合作對象，讓人期待下一位是誰。研愷和維維最喜歡的是和伍佰合作的〈說不出口〉。",
+    "links": [
+      [
+        "楊乃文《Flow》專輯資料",
+        "https://music.apple.com/tw/album/flow/1702487287"
+      ]
+    ]
+  },
+  {
+    "id": "sb290",
+    "no": 290,
+    "video": "k43ZPWPH75Y",
+    "at": 2814,
+    "episode": "S2 EP5",
+    "episodeTitle": "國際溫暖計畫",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "用酸梅水調一杯酸梅高粱",
+    "text": "研愷從朋友那裡學到一個簡單的搭配。先用熱水沖開乾酸梅，再把酸酸甜甜的梅子水和高粱調在一起。他喜歡熱著喝，也喜歡加冰塊。"
+  },
+  {
+    "id": "sb295",
+    "no": 295,
+    "video": "sE-CvIL2LGg",
+    "at": 2084,
+    "episode": "S2 EP4",
+    "episodeTitle": "維維在奧地利佈展",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "看著一團麵糊慢慢變成早餐鬆餅",
+    "text": "維維在奧地利林茲住飯店，早餐時被一台鬆餅機吸引。隔著玻璃，可以看著機器擠出麵糊，輸送帶邊走邊加熱，到了另一端，一片美式鬆餅就滑進盤子裡。"
+  },
+  {
+    "id": "sb296",
+    "no": 296,
+    "video": "sE-CvIL2LGg",
+    "at": 2144,
+    "episode": "S2 EP4",
+    "episodeTitle": "維維在奧地利佈展",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "連裝果醬的小碟子都能吃掉",
+    "text": "維維在飯店看到用冰淇淋餅乾做的小碟子，可以裝果醬或巧克力醬。他很喜歡這個點子，也老實說，自己拿到的那個受潮變軟，吃起來不太行。"
+  },
+  {
+    "id": "sb298",
+    "no": 298,
+    "video": "xWnMjwBjUNk",
+    "at": 2517,
+    "episode": "S2 EP3",
+    "episodeTitle": "我揍你一拳，你就開始寫筆記",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "看 Daily Dose of Internet 的短片放鬆一下",
+    "text": "維維喜歡這個頻道把各種短片剪在一起，有的好笑，有的溫馨，還有些是平常見不到的奇景。加上主持人輕鬆的旁白，看一看，心情也跟著放鬆了。",
+    "links": [
+      [
+        "Daily Dose of Internet 的 YouTube 頻道",
+        "https://www.youtube.com/@DailyDoseOfInternet"
+      ]
+    ]
+  },
+  {
+    "id": "sb299",
+    "no": 299,
+    "video": "xWnMjwBjUNk",
+    "at": 2630,
+    "episode": "S2 EP3",
+    "episodeTitle": "我揍你一拳，你就開始寫筆記",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "動畫",
+    "title": "剛上大學有點焦慮？看看動畫《躍動青春》",
+    "text": "研愷很喜歡這群個性迥異的同學，每個人都有自己的煩惱，相處起來卻很可愛。聊到大學新生，他也想提醒容易鑽牛角尖的自己，別給自己太大壓力。",
+    "links": [
+      [
+        "Netflix 的《躍動青春》介紹",
+        "https://www.netflix.com/tw/title/81681471"
+      ]
+    ]
+  },
+  {
+    "id": "sb300",
+    "no": 300,
+    "video": "FOYbqJCKSSU",
+    "at": 2419,
+    "episode": "S2 EP2",
+    "episodeTitle": "你什麼時候才要退他追蹤？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活用品",
+    "title": "用一小盒工具，把鍵盤和耳機清乾淨",
+    "text": "研愷在唐吉訶德買了一盒清潔工具，比他的手機還小，裡面卻有刷子、拔鍵器、耳機清潔棒和小噴霧罐，背面還能擦螢幕。看著剛清完的電腦，他覺得超快樂。",
+    "links": [
+      [
+        "唐吉訶德台灣官網，節目未提型號",
+        "https://www.dondondonki.com/tw/"
       ]
     ]
   },
