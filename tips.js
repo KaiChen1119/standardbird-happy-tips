@@ -407,6 +407,95 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb67",
+    "no": 67,
+    "video": "IIvT6mfnPmk",
+    "at": 6414,
+    "episode": "S2 EP150",
+    "episodeTitle": "歐洲有藍天",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "看一人撐起全場的獨角戲《孤身》",
+    "text": "直播時，觀眾問起快樂 tips。維維想到當天看了一齣覺得不錯的戲，是瓦吉．穆阿瓦自導自演的《孤身》。這場臺北藝術節演出已結束。",
+    "places": [
+      [
+        "臺北表演藝術中心",
+        "臺北表演藝術中心 球劇場"
+      ]
+    ],
+    "links": [
+      [
+        "演出介紹",
+        "https://tpac.org.taipei/program/1883"
+      ]
+    ]
+  },
+  {
+    "id": "sb68",
+    "no": 68,
+    "video": "IIvT6mfnPmk",
+    "at": 6430,
+    "episode": "S2 EP150",
+    "episodeTitle": "歐洲有藍天",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "和藝術家聊聊，你怎麼逛美術館？",
+    "text": "研愷在直播裡邀大家到台北當代藝術館，聽他和維維訪問林南宏、黃韶瑩，聊聊人走進美術館後會怎麼看、在哪裡停下來。這場對談已結束。",
+    "places": [
+      [
+        "台北當代藝術館",
+        "台北當代藝術館"
+      ]
+    ],
+    "links": [
+      [
+        "對談介紹",
+        "https://www.mocataipei.org.tw/tw/ExhibitionAndEvent/Info/%E3%80%90%E8%97%9D%E8%A1%93%E5%AE%B6%E9%9D%A2%E5%B0%8D%E9%9D%A2%E3%80%91%E4%BD%A0%E6%80%8E%E9%BA%BC%E9%80%9B%E7%BE%8E%E8%A1%93%E9%A4%A8%EF%BC%9F"
+      ]
+    ]
+  },
+  {
+    "id": "sb65",
+    "no": 65,
+    "video": "vKASVYRT1Xg",
+    "at": 3943,
+    "episode": "S2 EP149",
+    "episodeTitle": "XR 作品重要嗎？",
+    "name": "王冠人",
+    "byline": "高雄電影節 XR DREAMLAND 策展人",
+    "jobs": [
+      "策展人"
+    ],
+    "category": "書籍",
+    "title": "《黑色的翅膀》",
+    "text": ""
+  },
+  {
+    "id": "sb66",
+    "no": 66,
+    "video": "vKASVYRT1Xg",
+    "at": 4012,
+    "episode": "S2 EP149",
+    "episodeTitle": "XR 作品重要嗎？",
+    "name": "林佩瑩",
+    "byline": "VR 創作者、導演",
+    "jobs": [
+      "導演",
+      "藝術家"
+    ],
+    "category": "生活小事",
+    "title": "爬山途中，兩個人一起練章魚舞",
+    "text": "林佩瑩說，前一天和先生去爬山，兩個人在附近沒什麼人的步道上，練起吉伊卡哇的章魚舞。光是一起練那支舞，就讓她覺得很快樂。"
+  },
+  {
     "id": "sb22",
     "no": 22,
     "video": "cb6sTuAgIFs",
@@ -644,6 +733,28 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb78",
+    "no": 78,
+    "video": "390m0ez6XAg",
+    "at": 3910,
+    "episode": "S2 EP142",
+    "episodeTitle": "毀滅 Ego，做一個普通人",
+    "name": "邱承威",
+    "byline": "身心覺察與表演訓練工作者",
+    "jobs": [
+      "表演訓練工作者"
+    ],
+    "category": "生活小事",
+    "title": "邱承威在士林的整復體驗",
+    "text": "邱承威分享自己最近去士林「萬笙」做整復的經驗。他覺得很放鬆，還特別解釋店名裡的「笙」，就是竹字頭、樂器的那個字。",
+    "places": [
+      [
+        "士林萬笙",
+        "萬笙 衡鬆整復 士林 通河街"
+      ]
+    ]
+  },
+  {
     "id": "sb48",
     "no": 48,
     "video": "SJ4rLpo-TBs",
@@ -680,6 +791,40 @@ window.SB_TIPS = [
     "category": "書籍",
     "title": "《扁你喔》",
     "text": ""
+  },
+  {
+    "id": "sb61",
+    "no": 61,
+    "video": "g1g5EmyexTo",
+    "at": 3448,
+    "episode": "S2 EP140",
+    "episodeTitle": "音樂勞工",
+    "name": "方博",
+    "byline": "淺堤貝斯手",
+    "jobs": [
+      "音樂人",
+      "貝斯手"
+    ],
+    "category": "飲食經驗",
+    "title": "幫自己多準備一份飯後甜點",
+    "text": "方博常自己煮飯。有一天，他買了甜點回家，才發現多這一道能讓一餐變得這麼開心。最近他喜歡去菜市場買一大塊仙草，分幾次吃。"
+  },
+  {
+    "id": "sb62",
+    "no": 62,
+    "video": "g1g5EmyexTo",
+    "at": 3545,
+    "episode": "S2 EP140",
+    "episodeTitle": "音樂勞工",
+    "name": "堂軒",
+    "byline": "淺堤鼓手",
+    "jobs": [
+      "音樂人",
+      "鼓手"
+    ],
+    "category": "生活小事",
+    "title": "留一個想起來就很期待的小夢想",
+    "text": "堂軒從小想去看一場 NBA 比賽。第一次去美國演出時，他真的坐上了最上層的看臺。他說，夢想可以有很多個，光想像實現的那天，就有動力繼續走。"
   },
   {
     "id": "sb31",
@@ -726,6 +871,134 @@ window.SB_TIPS = [
       [
         "珈琲 寶山",
         "珈琲 寶山 臺北市中山區長安西路36號"
+      ]
+    ]
+  },
+  {
+    "id": "sb75",
+    "no": 75,
+    "video": "ZcBprpxJdnE",
+    "at": 3458,
+    "episode": "S2 EP137",
+    "episodeTitle": "藝術家溝通師",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "研愷試了茶胺酸，留意自己的睡眠紀錄",
+    "text": "研愷分享自己試用茶胺酸的經驗。他會看手錶記下的深睡時間，也聊到睡前看書或用電腦時的感受。這是他的個人觀察，無法據此判斷效果。",
+    "links": [
+      [
+        "茶胺酸中英對照",
+        "https://www.tbrs.gov.tw/theme_list.php?page=4&theme=bilingual_glossary"
+      ]
+    ]
+  },
+  {
+    "id": "sb76",
+    "no": 76,
+    "video": "ZcBprpxJdnE",
+    "at": 3520,
+    "episode": "S2 EP137",
+    "episodeTitle": "藝術家溝通師",
+    "name": "Hank",
+    "byline": "表演藝術製作人",
+    "jobs": [
+      "製作人"
+    ],
+    "category": "飲食經驗",
+    "title": "喝一杯約翰紅茶公司的奶茶",
+    "text": "Hank 最近的快樂是一杯奶茶。主持人請他推薦一款，結果大家為了「鍋煮」和「煮鍋」的順序討論了起來。節目裡沒提到特定分店。",
+    "places": [
+      [
+        "搜尋約翰紅茶公司",
+        "約翰紅茶公司"
+      ]
+    ]
+  },
+  {
+    "id": "sb77",
+    "no": 77,
+    "video": "ZcBprpxJdnE",
+    "at": 3556,
+    "episode": "S2 EP137",
+    "episodeTitle": "藝術家溝通師",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "空出半天，把硬碟裡的檔案整理好",
+    "text": "維維買了一顆大容量硬碟，把散在不同硬碟裡的檔案搬一搬、分一分，也清掉不需要的檔案。看到筆電多了四百多 GB 的空間，他覺得早該做這件事了。"
+  },
+  {
+    "id": "sb72",
+    "no": 72,
+    "video": "-C2cBVurXNE",
+    "at": 3297,
+    "episode": "S2 EP136",
+    "episodeTitle": "暑假可以釀醬油嗎",
+    "name": "研愷、維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "帶著藍牙音響，找個舒服的地方曬太陽",
+    "text": "錄完音要不要先上頂樓放鬆一下？兩人聊著聊著，發現這就是他們這週的快樂 tips。天氣好的時候，到陽臺、頂樓，或任何讓自己輕鬆的地方，放點音樂曬曬太陽。"
+  },
+  {
+    "id": "sb73",
+    "no": 73,
+    "video": "EEPjKoNWD6U",
+    "at": 3016,
+    "episode": "S2 EP135",
+    "episodeTitle": "好習慣的黑暗面",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "雨天沒去運動，吃完早餐再睡一覺",
+    "text": "研愷習慣早起，碰上下雨沒出門運動，上班前多出一段空檔。他吃完早餐回去睡了一小時，醒來覺得很清爽，還留了一刻鐘整理再出門。"
+  },
+  {
+    "id": "sb74",
+    "no": 74,
+    "video": "EEPjKoNWD6U",
+    "at": 3080,
+    "episode": "S2 EP135",
+    "episodeTitle": "好習慣的黑暗面",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "聽馬念先唱現場，聽到忘了拍照",
+    "text": "維維受 Legacy 邀請去聽馬念先的專場。出發前先把新專輯聽過一遍，到了現場，歌裡的輕鬆氣氛和臺上互動讓他開心得一張照片都沒拍。他也提到後來的臺中場，兩場演出都已結束。",
+    "places": [
+      [
+        "Legacy TERA",
+        "Legacy TERA 臺北市南港區市民大道八段99號"
+      ],
+      [
+        "Legacy Taichung",
+        "Legacy Taichung 臺中市西屯區安和路117號"
+      ]
+    ],
+    "links": [
+      [
+        "臺北場演出資料",
+        "https://www.legacy.com.tw/article/page/great/3179"
+      ],
+      [
+        "臺中場演出資料",
+        "https://www.legacy.com.tw/article/page/taichung/3180"
       ]
     ]
   },
@@ -1009,6 +1282,102 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb79",
+    "no": 79,
+    "video": "EkXSLhlHXcg",
+    "at": 2656,
+    "episode": "S2 EP123",
+    "episodeTitle": "隔壁桌的剩餐",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "到延三夜市吃良友藥燉排骨",
+    "text": "研愷覺得這家店很適合好好吃一頓正餐。他點的每道菜都合胃口，隔天又帶另一半回去吃了一次。兩人在節目結尾才提到，前面已經聊了好多快樂 tips。",
+    "places": [
+      [
+        "良友藥燉排骨",
+        "臺北市大同區 延三夜市 良友藥燉排骨"
+      ]
+    ]
+  },
+  {
+    "id": "sb80",
+    "no": 80,
+    "video": "EkXSLhlHXcg",
+    "at": 2919,
+    "episode": "S2 EP123",
+    "episodeTitle": "隔壁桌的剩餐",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "和另一半聊聊，最愛的三樣點心是什麼？",
+    "text": "研愷和另一半聊完才發現，自己的前三名全是義美。第一名是他口中的「巧克力脆片」，接下來是小泡芙和夾心冰淇淋。他喜歡到想把這些點心放進喜餅禮盒。",
+    "links": [
+      [
+        "義美食品",
+        "https://imec.imeifoods.com.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "sb81",
+    "no": 81,
+    "video": "EkXSLhlHXcg",
+    "at": 3007,
+    "episode": "S2 EP123",
+    "episodeTitle": "隔壁桌的剩餐",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "選一包怎麼吃都不膩的洋芋片",
+    "text": "研愷問起最愛的洋芋片，維維先選了樂事海苔，想一想又覺得蚵仔煎可能更勝一點。他也特別喜歡樂事檸檬口味的甜、鹹、酸搭在一起的味道。",
+    "links": [
+      [
+        "找海苔和檸檬口味",
+        "https://www.google.com/search?q=%E6%A8%82%E4%BA%8B%20%E6%B4%8B%E8%8A%8B%E7%89%87%20%E6%B5%B7%E8%8B%94%20%E6%AA%B8%E6%AA%AC"
+      ],
+      [
+        "找蚵仔煎洋芋片",
+        "https://www.google.com/search?q=%E8%9A%B5%E4%BB%94%E7%85%8E%20%E6%B4%8B%E8%8A%8B%E7%89%87"
+      ]
+    ]
+  },
+  {
+    "id": "sb82",
+    "no": 82,
+    "video": "EkXSLhlHXcg",
+    "at": 3232,
+    "episode": "S2 EP123",
+    "episodeTitle": "隔壁桌的剩餐",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "輪到選甜食，維維會選 TWIX",
+    "text": "雖然現在很少吃，真要選一款甜食，維維還是會選 TWIX。另一樣他到現在還會買的，是用餅乾棒一根一根沾著醬吃的 Nutella。",
+    "links": [
+      [
+        "TWIX 官網",
+        "https://www.twix.com/"
+      ],
+      [
+        "能多益隨手杯",
+        "https://www.nutella.com/tw/zh/products/nutella-and-go"
+      ]
+    ]
+  },
+  {
     "id": "sb54",
     "no": 54,
     "video": "h0TFGp5IP_Q",
@@ -1045,6 +1414,500 @@ window.SB_TIPS = [
     "category": "生活小事",
     "title": "別光等人告訴你怎麼快樂，自己去找找看",
     "text": "維維跟坐在床上、車上聽節目的人開了個玩笑。光等主持人告訴你怎麼快樂，怎麼等也等不到。這週他想說的是，自己去發掘有什麼樂趣。"
+  },
+  {
+    "id": "sb69",
+    "no": 69,
+    "video": "tZdp5S9Ef_I",
+    "at": 3544,
+    "episode": "S2 EP119",
+    "episodeTitle": "適應新風景",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "研愷的高粱口袋名單",
+    "text": "研愷聊起臺灣高粱，自己最喜歡東湧陳高。說到送禮，他印象很深的是馬祖陳高的瓷甕包裝。這是他的個人偏好，僅供成年人參考。",
+    "links": [
+      [
+        "馬祖酒廠品項",
+        "https://www.matsuwine.com.tw/blade_change?id=6"
+      ]
+    ]
+  },
+  {
+    "id": "sb70",
+    "no": 70,
+    "video": "tZdp5S9Ef_I",
+    "at": 3658,
+    "episode": "S2 EP119",
+    "episodeTitle": "適應新風景",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "玩 TimeGuessr，猜照片是哪年、在哪裡拍的",
+    "text": "維維從街邊招牌、照片色調，甚至看電影留下的印象找線索。猜完再看照片背後的故事，有時候猜得很準，猜錯也有趣。",
+    "links": [
+      [
+        "前往 TimeGuessr",
+        "https://timeguessr.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb64",
+    "no": 64,
+    "video": "XRFWdsK5Rt0",
+    "at": 3426,
+    "episode": "S2 EP117",
+    "episodeTitle": "平庸之道",
+    "name": "洪安妮",
+    "byline": "創作歌手",
+    "jobs": [
+      "歌手",
+      "音樂人"
+    ],
+    "category": "戶外活動",
+    "title": "帶著皮克敏出門散步",
+    "text": "洪安妮說自己很宅，常常一坐就在沙發上待好久。姊姊推薦她玩皮克敏之後，為了讓遊戲裡的花苗長大，她開始想出門散步，還會主動去遛狗。",
+    "links": [
+      [
+        "Pikmin Bloom 玩法",
+        "https://pikminbloom.com/zh_hant/gameplay"
+      ]
+    ]
+  },
+  {
+    "id": "sb63",
+    "no": 63,
+    "video": "QPQsSBvE9-M",
+    "at": 3729,
+    "episode": "S2 EP116",
+    "episodeTitle": "獨旅的奇蹟",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "走進福岡的小巷，吃ジャストミート燒肉",
+    "text": "維維很喜歡這家燒肉店，回頭才發現 IG 誤標到巷口的炸牛排店。要從炸牛排店旁邊的小巷走進去才找得到。這裡附的是節目更正後的地點。",
+    "links": [
+      [
+        "福岡燒肉店地圖",
+        "https://maps.app.goo.gl/Z8xZZ9JfFL2o7Q259"
+      ],
+      [
+        "店家官網",
+        "https://www.bakuro09.com/shop/justmeat/"
+      ]
+    ]
+  },
+  {
+    "id": "sb55",
+    "no": 55,
+    "video": "QU0gZGYwEoo",
+    "at": 3296,
+    "episode": "S2 EP115",
+    "episodeTitle": "執拗",
+    "name": "王榆鈞",
+    "byline": "音樂人",
+    "jobs": [
+      "音樂人"
+    ],
+    "category": "人際關係",
+    "title": "看見讓你欣賞的小事，就說出來",
+    "text": "熟人或陌生人做了一件讓你欣賞的事，真心覺得好，就開口讚美對方。王榆鈞發現，自己這麼做的時候，心情也會變好。"
+  },
+  {
+    "id": "sb56",
+    "no": 56,
+    "video": "QU0gZGYwEoo",
+    "at": 3389,
+    "episode": "S2 EP115",
+    "episodeTitle": "執拗",
+    "name": "萬芳",
+    "byline": "歌手、演員",
+    "jobs": [
+      "歌手",
+      "演員"
+    ],
+    "category": "日常習慣",
+    "title": "留一段安靜的時間，替自己做早餐",
+    "text": "萬芳每天做早餐都很快樂。早晨很安靜，可以慢慢想想，今天要做什麼給自己吃。"
+  },
+  {
+    "id": "sb57",
+    "no": 57,
+    "video": "QU0gZGYwEoo",
+    "at": 3409,
+    "episode": "S2 EP115",
+    "episodeTitle": "執拗",
+    "name": "萬芳",
+    "byline": "歌手、演員",
+    "jobs": [
+      "歌手",
+      "演員"
+    ],
+    "category": "飲食經驗",
+    "title": "天冷也想吃一碗黑糖冰豆花",
+    "text": "天氣剛轉冷，萬芳偏偏想吃冰的。那碗黑糖豆花好吃到讓她一邊吃、一邊忍不住說出來。"
+  },
+  {
+    "id": "sb58",
+    "no": 58,
+    "video": "QU0gZGYwEoo",
+    "at": 3433,
+    "episode": "S2 EP115",
+    "episodeTitle": "執拗",
+    "name": "萬芳",
+    "byline": "歌手、演員",
+    "jobs": [
+      "歌手",
+      "演員"
+    ],
+    "category": "運動",
+    "title": "再忙也留一小時打羽球",
+    "text": "萬芳說，最近事情很多，人也很累。這時候能在行程中抽出一個小時去打羽球，就讓她覺得好快樂。"
+  },
+  {
+    "id": "sb59",
+    "no": 59,
+    "video": "TmBD-PO5nU4",
+    "at": 4399,
+    "episode": "S2 EP114",
+    "episodeTitle": "效率vs創意",
+    "name": "劉宛玲",
+    "byline": "彼此影業製作人、監製",
+    "jobs": [
+      "製作人",
+      "監製"
+    ],
+    "category": "休閒娛樂",
+    "title": "在 IG 和 Threads 看爛笑話",
+    "text": "劉宛玲每天都會花時間看笑話，看到後來，連平台推給她的內容都滿是笑話。她特別喜歡爛笑話，很容易就被逗樂。"
+  },
+  {
+    "id": "sb60",
+    "no": 60,
+    "video": "TmBD-PO5nU4",
+    "at": 4543,
+    "episode": "S2 EP114",
+    "episodeTitle": "效率vs創意",
+    "name": "陳郁佳",
+    "byline": "彼此影業製作人",
+    "jobs": [
+      "製作人"
+    ],
+    "category": "影集",
+    "title": "找一齣輕鬆的戲，看《艾蜜莉在巴黎》",
+    "text": "陳郁佳說，自己在 12 月 18 日當晚就把第五季看完了。對她來說，找一齣輕鬆愉快、又有帥哥美女的戲來看，就是那週最大的快樂。",
+    "links": [
+      [
+        "Netflix 影集頁",
+        "https://www.netflix.com/tw/title/81037371"
+      ]
+    ]
+  },
+  {
+    "id": "sb87",
+    "no": 87,
+    "video": "5Wug9l7dKPM",
+    "at": 3077,
+    "episode": "S2 EP112",
+    "episodeTitle": "同邪會",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "重提《搖滾吧！中二樂團》，還有漫畫《音樂》",
+    "text": "研愷曾經在節目裡推薦這部動畫電影。這次朋友送他的禮物，竟然剛好是原作漫畫《音樂》。收到這份驚喜，他忍不住又推薦了一次。",
+    "links": [
+      [
+        "動畫影展片目",
+        "https://twtiaf.com/2019/film.php?id=15"
+      ]
+    ]
+  },
+  {
+    "id": "sb88",
+    "no": 88,
+    "video": "5Wug9l7dKPM",
+    "at": 3194,
+    "episode": "S2 EP112",
+    "episodeTitle": "同邪會",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "看《夢想集中營》，也聽聽畫面外的聲音",
+    "text": "維維特別留意到，畫面裡是一家人的日常，聲音卻讓人意識到圍牆另一邊的暴行。這樣的反差讓他很震撼。電影涉及納粹集中營，題材沉重。",
+    "links": [
+      [
+        "發行商介紹",
+        "https://www.garageplay.tw/news/4857"
+      ]
+    ]
+  },
+  {
+    "id": "sb93",
+    "no": 93,
+    "video": "Xgcus74xHds",
+    "at": 3125,
+    "episode": "S2 EP111",
+    "episodeTitle": "受控的幻覺",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "把自己顧好，才有餘裕和爸爸聊天",
+    "text": "研愷寫日記時發現，工作沒那麼忙、自己狀態好的時候，和爸爸在車上聊的話就多了。原來要享受跟家人聊天的快樂，得先把自己照顧好。"
+  },
+  {
+    "id": "sb94",
+    "no": 94,
+    "video": "Xgcus74xHds",
+    "at": 3243,
+    "episode": "S2 EP111",
+    "episodeTitle": "受控的幻覺",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "心情好或不好，都寫下原因",
+    "text": "聊到怎麼察覺自己最近的狀態，維維分享了一個小習慣。他會把心情和當時發生的事一起記下來，像是忘了回訊息讓他焦慮，有人需要他的幫忙則讓他開心。"
+  },
+  {
+    "id": "sb95",
+    "no": 95,
+    "video": "Xgcus74xHds",
+    "at": 3337,
+    "episode": "S2 EP111",
+    "episodeTitle": "受控的幻覺",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "找部荒謬的喜劇，看《銀幕大角頭》",
+    "text": "維維最近連著看了幾部喜劇，最想分享的是《銀幕大角頭》。起初他覺得有些笑話放到今天會惹人生氣，看到後來，才發現片中的男人一個比一個幼稚。",
+    "links": [
+      [
+        "電影資料",
+        "https://tv.apple.com/tw/movie/%E9%8A%80%E5%B9%95%E5%A4%A7%E8%A7%92%E9%A0%AD/umc.cmc.38gup8z7ry56rjuknjvb20zi1"
+      ]
+    ]
+  },
+  {
+    "id": "sb96",
+    "no": 96,
+    "video": "Xgcus74xHds",
+    "at": 3453,
+    "episode": "S2 EP111",
+    "episodeTitle": "受控的幻覺",
+    "name": "研愷、維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "不知道看什麼？翻翻百大喜劇片單",
+    "text": "研愷提議把找片單也當成一則快樂 tips。維維分享自己的找法，搜尋「Top 100 comedy movies」，翻翻幾家媒體的名單，看看有哪些喜劇常常上榜。",
+    "links": [
+      [
+        "搜尋百大喜劇片單",
+        "https://www.google.com/search?q=top%20100%20comedy%20movies"
+      ]
+    ]
+  },
+  {
+    "id": "sb83",
+    "no": 83,
+    "video": "L6ROs_iyPvs",
+    "at": 3199,
+    "episode": "S2 EP109",
+    "episodeTitle": "上上策是放假就好",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "午飯後走一圈，回家再散個步",
+    "text": "研愷跟爸爸聊起每天走一萬步的目標。他有位朋友會在午飯後看步數，少了就多繞一圈，下班到家再散步。對研愷來說，想開始運動，可以先從走路試起。"
+  },
+  {
+    "id": "sb84",
+    "no": 84,
+    "video": "L6ROs_iyPvs",
+    "at": 3295,
+    "episode": "S2 EP109",
+    "episodeTitle": "上上策是放假就好",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "跳繩不計時，照自己的步調來",
+    "text": "聽完研愷聊散步，維維想到自己最近會跳繩。他大約一週跳一次，一次分成十組，每組一百下，沒有計時。他覺得這件事的門檻低，做起來也很自在。"
+  },
+  {
+    "id": "sb85",
+    "no": 85,
+    "video": "L6ROs_iyPvs",
+    "at": 3422,
+    "episode": "S2 EP109",
+    "episodeTitle": "上上策是放假就好",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "影集",
+    "title": "難得看完一整部影集，這次是《核爆家園》",
+    "text": "維維喜歡歷史題材。這部影集一開始就交代車諾比核災，接下來可以專心看人們怎麼面對事故。最讓他開心的是，常常半途就停下來的他，這次把整部看完了。",
+    "links": [
+      [
+        "影集資料",
+        "https://tv.apple.com/tw/show/%E6%A0%B8%E7%88%86%E5%AE%B6%E5%9C%92/umc.cmc.4r07f208iugn79go4pmvpcqbt"
+      ]
+    ]
+  },
+  {
+    "id": "sb86",
+    "no": 86,
+    "video": "L6ROs_iyPvs",
+    "at": 3566,
+    "episode": "S2 EP109",
+    "episodeTitle": "上上策是放假就好",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "旅行",
+    "title": "光是想到要去日本跨年就很快樂",
+    "text": "前幾次出國都是為了工作，這回維維終於可以專程去玩。錄音時還沒出發，光是期待這趟日本跨年旅行，就讓他很開心。"
+  },
+  {
+    "id": "sb89",
+    "no": 89,
+    "video": "IgKAbzhQFpQ",
+    "at": 4018,
+    "episode": "S2 EP108",
+    "episodeTitle": "灑脫指南",
+    "name": "Lizi 栗子",
+    "byline": "饒舌歌手、創作歌手",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "饒舌歌手"
+    ],
+    "category": "休閒娛樂",
+    "title": "覺得煩的時候，看一部熱血動漫",
+    "text": "栗子看到《航海王》的魯夫，會想，連他都可以，自己怎麼會不行？他也提到《天元突破》的主角。挑角色身上正向的部分來鼓勵自己，回頭看，煩惱好像也變小了。",
+    "links": [
+      [
+        "搜尋《航海王》",
+        "https://www.google.com/search?q=%E8%88%AA%E6%B5%B7%E7%8E%8B%20%E9%AD%AF%E5%A4%AB%20%E5%8B%95%E7%95%AB"
+      ],
+      [
+        "搜尋《天元突破》",
+        "https://www.google.com/search?q=%E5%A4%A9%E5%85%83%E7%AA%81%E7%A0%B4%20%E5%8B%95%E7%95%AB"
+      ]
+    ]
+  },
+  {
+    "id": "sb90",
+    "no": 90,
+    "video": "IgKAbzhQFpQ",
+    "at": 4052,
+    "episode": "S2 EP108",
+    "episodeTitle": "灑脫指南",
+    "name": "Lizi 栗子",
+    "byline": "饒舌歌手、創作歌手",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "饒舌歌手"
+    ],
+    "category": "書籍",
+    "title": "《五輪書》",
+    "text": ""
+  },
+  {
+    "id": "sb91",
+    "no": 91,
+    "video": "IgKAbzhQFpQ",
+    "at": 4073,
+    "episode": "S2 EP108",
+    "episodeTitle": "灑脫指南",
+    "name": "Lizi 栗子",
+    "byline": "饒舌歌手、創作歌手",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "饒舌歌手"
+    ],
+    "category": "戶外活動",
+    "title": "帶狗出去散步，換自己放鬆一下",
+    "text": "栗子養了兩隻米格魯。他原本想靠散步消耗狗狗的體力，回家就能好好睡一覺。沒想到走了幾天，狗狗的體力反而更好了。"
+  },
+  {
+    "id": "sb92",
+    "no": 92,
+    "video": "IgKAbzhQFpQ",
+    "at": 4124,
+    "episode": "S2 EP108",
+    "episodeTitle": "灑脫指南",
+    "name": "Lizi 栗子",
+    "byline": "饒舌歌手、創作歌手",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "饒舌歌手"
+    ],
+    "category": "生活小事",
+    "title": "栗子的加碼提議，放個長假",
+    "text": "聊完看動漫、看書和遛狗，栗子又補了一句，最重要的還是放個長假。主持人立刻說自己很需要，也坦承這一招最難辦到。"
+  },
+  {
+    "id": "sb71",
+    "no": 71,
+    "video": "KHbarBCSsso",
+    "at": 3510,
+    "episode": "S2 EP65",
+    "episodeTitle": "藝務教育｜舞蹈是挪威森林",
+    "name": "邱怡文",
+    "byline": "前雲門舞集舞者、舞蹈老師",
+    "jobs": [
+      "舞者",
+      "舞蹈老師"
+    ],
+    "category": "日常習慣",
+    "title": "心煩的時候，拿起針線繡一朵花",
+    "text": "邱怡文有一次排練受挫，去補了件破衣服，縫完發現手也放鬆了。後來她進劇場會帶著刺繡盤。專心找下針、出針的位置，繡完一朵花還很有成就感。",
+    "links": [
+      [
+        "搜尋刺繡盤",
+        "https://www.google.com/search?q=%E6%89%8B%E4%BD%9C%20%E5%88%BA%E7%B9%A1%E7%B9%83%E6%A1%86%20%E5%88%BA%E7%B9%A1%E7%9B%A4"
+      ]
+    ]
   },
   {
     "id": "sb50",
