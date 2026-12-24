@@ -1,0 +1,23 @@
+const prefix='sb-happy-tips-';
+const cacheId=prefix+'v1';
+const files=['./','index.html','style.css','app.js','goals.css','goals.js','logo.jpg','mascot.svg','tips.js','manifest.webmanifest'];
+const urls=new Set(files.map(f=>new URL(f,self.registration.scope).href));
+self.addEventListener('install',ev=>ev.waitUntil(caches.open(cacheId).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',ev=>ev.waitUntil((async()=>{
+  for(const id of await caches.keys())if(id.startsWith(prefix)&&id!==cacheId)await caches.delete(id);
+  await self.clients.claim();
+})()));
+self.addEventListener('fetch',ev=>{
+  const req=ev.request;
+  const url=new URL(req.url);
+  url.hash='';
+  if(req.method!=='GET'||!urls.has(url.href))return;
+  ev.respondWith((async()=>{
+    const cache=await caches.open(cacheId);
+    try{
+      const response=await fetch(req,{cache:'no-cache'});
+      if(response.ok){await cache.put(url.href,response.clone());return response;}
+      return (await cache.match(url.href))||response;
+    }catch{return (await cache.match(url.href))||Response.error();}
+  })());
+});

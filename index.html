@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ff722f">
+  <meta name="description" content="從《標準鳥生活》抽一個快樂 Tips，聽主持人與來賓親自分享。依職業、類型翻找靈感，也能寫下每天的目標進度。">
+  <meta name="apple-mobile-web-app-title" content="快樂 Tips">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
+  <title>快樂 Tips｜標準鳥生活</title>
+  <link rel="icon" href="logo.jpg">
+  <link rel="apple-touch-icon" href="logo.jpg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="goals.css">
+  <script defer src="tips.js"></script>
+  <script defer src="goals.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="bar"><div class="top">
+    <a class="brand" href="#draw"><img src="logo.jpg" alt="" width="48" height="48"><span>標準鳥生活<small>STANDARD BIRD LIFE</small></span></a>
+    <nav aria-label="主選單">
+      <a href="#draw" data-icon="shuffle">抽個 Tips</a>
+      <a href="#library" data-icon="library">翻找 Tips</a>
+      <a href="#goals" data-icon="flag">長期目標<span id="due" hidden></span></a>
+    </nav>
+    <button type="button" id="saved" data-icon="save" aria-label="查看我的收藏">我的收藏 <b>0</b></button>
+  </div></header>
+  <main id="main" tabindex="-1"></main>
+  <noscript>請開啟 JavaScript 來抽快樂 Tips、翻找收藏和記錄目標。</noscript>
+  <div class="notice" role="status" aria-live="polite"></div>
+  <footer><a href="https://www.youtube.com/channel/UC1Rsg50mi_H1iGeJFkScXiQ" rel="noopener noreferrer" target="_blank" data-icon="play">標準鳥生活 Podcast</a><button type="button" id="about" data-icon="help">收錄與使用說明</button></footer>
+  <dialog aria-labelledby="about-title">
+    <form method="dialog"><button value="close" aria-label="關閉" data-icon="close"></button></form>
+    <h2 id="about-title">收錄與使用說明</h2>
+    <p id="coverage"></p>
+    <p>每張卡片是節目內容的摘要。按「想要聽原檔」會開啟官方 YouTube，從該段分享開始播放。地圖連結用來查找節目提及的地點，出發前記得確認營業資訊。</p>
+    <h3>放到手機主畫面</h3>
+    <p>用 Safari 開啟網站，從分享選單選「加入主畫面」。在 Android 的 Chrome，從選單選「加到主畫面」或「安裝應用程式」。</p>
+    <h3>收藏與日誌</h3>
+    <p>只存於此裝置的瀏覽器，沒有帳號同步。請在常用的主畫面版本開始記錄。換機或清除資料前，先到長期目標頁匯出備份。若想關掉網站也收到提醒，請把目標加入行事曆並開啟通知。</p>
+  </dialog>
+</body></html>

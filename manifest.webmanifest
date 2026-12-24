@@ -1,0 +1,19 @@
+{
+  "name": "標準鳥生活｜快樂 Tips",
+  "short_name": "快樂 Tips",
+  "lang": "zh-Hant-TW",
+  "id": "./",
+  "start_url": "./#draw",
+  "scope": "./",
+  "background_color": "#ff722f",
+  "theme_color": "#ff722f",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "640x640",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 324">
+ <defs>
+  <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="2.5" cy="2.5" r="1.1" fill="#171612"/></pattern>
+  <path id="spark" d="M0 -25 Q2 -2 19 0 Q2 3 0 25 Q-2 2 -19 0 Q-2 -2 0 -25Z"/>
+  <g id="can" stroke="#171612" stroke-linejoin="round">
+   <path fill="#fff8e5" d="M-31 7 L-26 -4 H25 L31 6 V82 L25 89 H-26 L-31 82Z" stroke-width="5"/>
+   <path fill="#86b560" d="M-30 40 Q0 29 30 40 V71 Q0 61 -30 71Z" stroke-width="3"/>
+   <ellipse cy="-4" rx="27" ry="5" fill="#fff8e5" stroke-width="4"/>
+   <path d="M-23 4 Q-5 9 22 4 M-26 79 Q0 74 26 79" fill="none" stroke-width="2.8"/>
+   <path d="M12 3 v74 h14 V4Z" stroke="none" fill="url(#dots)"/>
+   <path d="M-4 12 L0 18 9 13 7 21 14 26 5 28 4 36 -2 31 -10 35 -9 26 -14 20 -6 20Z" fill="#ff6930" stroke-width="2"/>
+   <path d="M-15 50 q2 -1 4 0 M11 50 q2 -1 4 0 M-8 55 q8 9 16 -1" fill="none" stroke-linecap="round" stroke-width="3.5"/>
+  </g>
+  <path id="tube" d="M236 187 C240 221 282 312 334 278 S426 182 384 86 C371 57 346 49 355 24 Q362 5 377 14"/>
+ </defs>
+ <g fill="#171612" stroke="#171612" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="228" cy="305" rx="98" ry="7" fill="url(#dots)" stroke="none"/>
+  <g stroke-width="4">
+   <use href="#spark" x="69" y="105" fill="#fff9e9" transform="rotate(-9 69 105)"/>
+   <use href="#spark" transform="translate(419 218) scale(.83)" fill="#fff9e9"/>
+   <use href="#spark" transform="translate(75 235) scale(.52)"/>
+   <use href="#spark" transform="translate(403 54) scale(.52)"/>
+   <path d="M63 162 L23 148 M59 178 L15 184 M66 193 L44 205 M409 111 L436 94 M413 131 L457 121 M417 150 L448 156" stroke-width="7"/>
+   <path d="M205 44 196 22 M226 40 231 14 M247 46 264 27" fill="none" stroke-width="6"/>
+  </g>
+  <g transform="rotate(-9 223 158)">
+   <g fill="none" stroke-width="13">
+    <path d="M109 66 C87 9 174 19 233 61 M338 66 C351 5 288 19 235 60"/>
+    <path d="M109 66 C87 9 174 19 233 61 M338 66 C351 5 288 19 235 60" stroke="#ffcb52" stroke-width="6"/>
+   </g>
+   <use href="#can" transform="translate(106 57) rotate(-17)"/>
+   <use href="#can" transform="translate(344 56) rotate(16)"/>
+   <g stroke-width="6" fill="#ffdfa8">
+    <path d="M148 156 C126 114 81 121 86 166 C90 213 124 214 144 200 M310 157 C339 106 377 134 370 173 C364 211 329 218 311 202"/>
+    <path d="M108 156 Q126 147 133 183 M349 151 Q331 149 327 183" stroke-width="5" fill="none"/>
+    <path d="M128 162 C129 102 160 73 221 72 C300 69 337 111 326 189 C319 238 267 276 210 270 C149 264 120 227 128 162 Z"/>
+   </g>
+   <path d="M323 132 C363 260 174 322 137 218 C166 256 266 264 299 192 Q311 170 308 124Z" fill="url(#dots)" stroke="none"/>
+   <path d="M142 130 Q221 87 320 134 L312 110 L170 93Z" stroke="none"/>
+   <g fill="#ee4025" stroke-width="6">
+    <path d="M130 109 C117 82 160 52 212 54 C276 50 319 69 324 111 Q239 95 130 115Z"/>
+    <ellipse cx="228" cy="55" rx="13" ry="7"/>
+    <path d="M120 107 C161 78 271 81 328 104 Q341 113 333 126 C327 136 291 116 238 114 C170 110 125 140 117 127 Q107 116 120 107Z"/>
+   </g>
+   <path d="M139 104 Q175 91 221 93" stroke="#fff8df" stroke-width="5" fill="none"/>
+   <path d="M232 58 Q265 68 269 88 M210 58 Q185 65 180 88" stroke-width="3" fill="none"/>
+   <ellipse cx="185" cy="155" rx="10" ry="16"/><circle cx="182" cy="150" r="3" fill="ivory" stroke="none"/>
+   <path d="M249 154 Q261 140 279 150" stroke-width="8" fill="none"/>
+   <path d="M222 156 L215 169 Q215 174 224 173" stroke-width="4" fill="none"/>
+   <g fill="#f87a46" stroke="none"><ellipse cx="163" cy="176" rx="16" ry="8"/><ellipse cx="283" cy="175" rx="16" ry="8"/></g>
+   <path d="M181 184 Q213 204 263 179 C257 216 235 232 211 224 Q189 216 181 184Z" stroke-width="5"/>
+   <path d="M195 209 Q216 198 238 219 Q214 235 195 209Z" fill="#ff7951" stroke-width="3"/>
+   <path d="M186 187 Q218 201 259 183 L252 196 Q209 210 191 198Z" fill="#fff9e8" stroke-width="3"/>
+   <path d="M177 189 Q180 180 186 181 M257 178 Q265 174 269 183" fill="none" stroke-width="4"/>
+   <g fill="none" transform="translate(5 13)"><use href="#tube" stroke-width="15"/><use href="#tube" stroke="#fff8df" stroke-width="8"/><use href="#tube" stroke="#f64c29" stroke-dasharray="9 12" stroke-linecap="butt" stroke-width="8"/></g>
+  </g>
+ </g>
+</svg>
