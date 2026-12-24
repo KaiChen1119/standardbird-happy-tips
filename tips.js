@@ -1499,6 +1499,57 @@ window.SB_TIPS = [
     "text": "維維跟坐在床上、車上聽節目的人開了個玩笑。光等主持人告訴你怎麼快樂，怎麼等也等不到。這週他想說的是，自己去發掘有什麼樂趣。"
   },
   {
+    "id": "sb145",
+    "no": 145,
+    "video": "ofBSy-O4w7w",
+    "at": 3371,
+    "episode": "S2 EP120",
+    "episodeTitle": "往事猝不及防",
+    "name": "彭紹宇",
+    "byline": "作家、影評人",
+    "jobs": [
+      "作家",
+      "影評人"
+    ],
+    "category": "生活小事",
+    "title": "用小時候的眼光，看看現在的自己",
+    "text": "申請沒被錄取，覺得自己很差的時候，彭紹宇會想，小時候的自己如果知道，長大後能做喜歡的事、認識這麼多有趣的人，應該會覺得很酷吧。"
+  },
+  {
+    "id": "sb146",
+    "no": 146,
+    "video": "ofBSy-O4w7w",
+    "at": 3444,
+    "episode": "S2 EP120",
+    "episodeTitle": "往事猝不及防",
+    "name": "彭紹宇",
+    "byline": "作家、影評人",
+    "jobs": [
+      "作家",
+      "影評人"
+    ],
+    "category": "飲食經驗",
+    "title": "買一杯酒，回自己房間喝",
+    "text": "彭紹宇說，短時間內一直請小時候的自己幫忙打氣，也會有點疲乏。他還有另一個選擇，就是買一杯酒帶回房間，自己喝。"
+  },
+  {
+    "id": "sb147",
+    "no": 147,
+    "video": "ofBSy-O4w7w",
+    "at": 3466,
+    "episode": "S2 EP120",
+    "episodeTitle": "往事猝不及防",
+    "name": "彭紹宇",
+    "byline": "作家、影評人",
+    "jobs": [
+      "作家",
+      "影評人"
+    ],
+    "category": "人際關係",
+    "title": "想像一下，你討厭的人小時候長什麼樣",
+    "text": "彭紹宇把剛才用在自己身上的方法轉了個方向。試著想像討厭的人還是小孩的樣子，也許會看見對方可愛的一面。事情沒變，自己的想法倒是有機會改變。"
+  },
+  {
     "id": "sb69",
     "no": 69,
     "video": "tZdp5S9Ef_I",
@@ -2228,6 +2279,29 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb144",
+    "no": 144,
+    "video": "4v_fPQLtTss",
+    "at": 3729,
+    "episode": "S2 EP103",
+    "episodeTitle": "要怎麼辦浪人祭？",
+    "name": "蕭達謙",
+    "byline": "浪人祭創辦人、音樂祭策展人",
+    "jobs": [
+      "創辦人",
+      "策展人"
+    ],
+    "category": "動畫",
+    "title": "把《膽大黨》的高速婆婆帶在身邊",
+    "text": "達謙很喜歡高速婆婆變成招財貓之後，嘴巴還是很壞，心卻很軟。他買了好幾個，有的擺在辦公室，有的別在包包上，還想再添一個存錢筒。",
+    "links": [
+      [
+        "《膽大黨》角色介紹",
+        "https://anime-dandadan.com/character/"
+      ]
+    ]
+  },
+  {
     "id": "sb112",
     "no": 112,
     "video": "69K5aWr3Uhg",
@@ -2474,6 +2548,66 @@ window.SB_TIPS = [
       [
         "查找維他命發泡粉",
         "https://www.google.com/search?q=%E7%B6%AD%E4%BB%96%E5%91%BD%E7%99%BC%E6%B3%A1%E7%B2%89"
+      ]
+    ]
+  },
+  {
+    "id": "sb141",
+    "no": 141,
+    "video": "g-ctq7Z4ekU",
+    "at": 3827,
+    "episode": "S2 EP94",
+    "episodeTitle": "當我被機器人後輩取代",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "做不擅長的事，也許正是自由",
+    "text": "做一件事卡了關，還不知道自己真正擅長什麼。研愷和維維聊到，也許你此刻正在挑戰自己的天分，試著走一條自己選的路。"
+  },
+  {
+    "id": "sb142",
+    "no": 142,
+    "video": "g-ctq7Z4ekU",
+    "at": 3960,
+    "episode": "S2 EP94",
+    "episodeTitle": "當我被機器人後輩取代",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "試試入口漢堡",
+    "text": "維維最近吃到一間喜歡的漢堡店，還特別解釋店名就是「入口」那兩個字。他覺得漢堡好吃，當時吃下來價格也很實在。",
+    "places": [
+      [
+        "入口漢堡",
+        "入口漢堡 RUKO BURGER"
+      ]
+    ]
+  },
+  {
+    "id": "sb143",
+    "no": 143,
+    "video": "g-ctq7Z4ekU",
+    "at": 3976,
+    "episode": "S2 EP94",
+    "episodeTitle": "當我被機器人後輩取代",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "去 Butcher 吃炸雞漢堡",
+    "text": "聊起上次兩人一起吃的 Butcher，維維記得自己點了淋著粉紅色醬汁的炸雞漢堡。說到有多好吃，研愷也跟著附和。",
+    "places": [
+      [
+        "Butcher 漢堡",
+        "台北 Butcher 漢堡"
       ]
     ]
   },
@@ -2750,6 +2884,431 @@ window.SB_TIPS = [
         "https://totorro.bandcamp.com/album/home-alone"
       ]
     ]
+  },
+  {
+    "id": "sb139",
+    "no": 139,
+    "video": "_9olL1BTi2I",
+    "at": 3279,
+    "episode": "S2 EP87",
+    "episodeTitle": "盲從檢測",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "跟高中好友一起加班，笑點也跟著回來了",
+    "text": "研愷和高中好友成了同事。兩個人一起黏東西、做活動布置，想起高中時還在笑同學做這些事，現在全輪到自己了。一邊做一邊互虧，像回到高中。"
+  },
+  {
+    "id": "sb140",
+    "no": 140,
+    "video": "_9olL1BTi2I",
+    "at": 3356,
+    "episode": "S2 EP87",
+    "episodeTitle": "盲從檢測",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "學習",
+    "title": "用台語水管，聽一句話可以怎麼講",
+    "text": "想知道一個詞用台語怎麼說，維維會把它打進「台語水管」。找出影片裡出現這個詞的片段，就能聽到別人怎麼在對話裡用它。",
+    "links": [
+      [
+        "台語水管 TaigiTube",
+        "https://taigitube.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb154",
+    "no": 154,
+    "video": "vqQQ7vCnfvs",
+    "at": 2989,
+    "episode": "S2 EP85",
+    "episodeTitle": "我獨自在台灣升級",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "動畫",
+    "title": "看《搖滾吧！中二樂團》",
+    "text": "研愷覺得這部日本動畫很激勵人。節奏慢了一點，笑點很日式，兩個人都很喜歡。他連一點劇情都捨不得透露，想把驚喜留給你。",
+    "links": [
+      [
+        "電影資料",
+        "https://www.vscinemas.com.tw/vsweb/film/detail.aspx?id=7011"
+      ]
+    ]
+  },
+  {
+    "id": "sb155",
+    "no": 155,
+    "video": "vqQQ7vCnfvs",
+    "at": 3109,
+    "episode": "S2 EP85",
+    "episodeTitle": "我獨自在台灣升級",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "《接棒家族》、《願能嚐到美味料理》、《蜜蜂與遠雷》",
+    "text": ""
+  },
+  {
+    "id": "sb151",
+    "no": 151,
+    "video": "ec0wRL9uGj8",
+    "at": 5110,
+    "episode": "S2 EP84",
+    "episodeTitle": "找暴羅WALK一起開會",
+    "name": "暴牙",
+    "byline": "暴羅WALK 漫才師",
+    "jobs": [
+      "漫才師"
+    ],
+    "category": "音樂",
+    "title": "打拼的時候，重聽 Gummy B 的〈敦化南路〉",
+    "text": "第一次聽，暴牙覺得厲害，卻沒有那麼愛。後來再聽，從聲音到歌詞都有了不同的感受。他覺得正在為一件事衝刺的人，聽了會很有感。",
+    "links": [
+      [
+        "Gummy B 官方介紹",
+        "https://gummybbbb.com/pages/gummyb"
+      ]
+    ]
+  },
+  {
+    "id": "sb152",
+    "no": 152,
+    "video": "ec0wRL9uGj8",
+    "at": 5172,
+    "episode": "S2 EP84",
+    "episodeTitle": "找暴羅WALK一起開會",
+    "name": "暴牙",
+    "byline": "暴羅WALK 漫才師",
+    "jobs": [
+      "漫才師"
+    ],
+    "category": "生活小事",
+    "title": "先放寬心，過一陣子再看看",
+    "text": "碰到不合自己胃口的事，暴牙通常只會說自己沒那麼喜歡。他覺得每件事都有它的道理，隔一陣子再看，感受說不定就不一樣了。"
+  },
+  {
+    "id": "sb153",
+    "no": 153,
+    "video": "ec0wRL9uGj8",
+    "at": 5221,
+    "episode": "S2 EP84",
+    "episodeTitle": "找暴羅WALK一起開會",
+    "name": "小羅",
+    "byline": "暴羅WALK 漫才師",
+    "jobs": [
+      "漫才師"
+    ],
+    "category": "人際關係",
+    "title": "覺得好吃，就親口告訴店家",
+    "text": "小羅每次去臺南的田園咖哩，都很想告訴老闆他有多喜歡。有次外帶終於說出口，老闆回了聲謝謝。光是把這句話說出來，小羅就很開心。",
+    "places": [
+      [
+        "田園咖哩",
+        "台南 田園咖哩"
+      ]
+    ]
+  },
+  {
+    "id": "sb156",
+    "no": 156,
+    "video": "W2dkBkJLGdQ",
+    "at": 3734,
+    "episode": "S2 EP83",
+    "episodeTitle": "讓亞洲人工作就好",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "去羅馬吃 Gelateria Fassi 的義式冰淇淋",
+    "text": "研愷住在店附近，每天都能換口味。他特別喜歡香蕉、米布丁和檸檬。店員問要不要再加一團鮮奶油，他起初有點猶豫，一吃才發現很搭。",
+    "places": [
+      [
+        "Gelateria Fassi",
+        "Gelateria Fassi Via Principe Eugenio 65/67 Roma Italia"
+      ]
+    ],
+    "links": [
+      [
+        "店家資訊",
+        "https://www.gelateriafassi.com/contatti/"
+      ]
+    ]
+  },
+  {
+    "id": "sb159",
+    "no": 159,
+    "video": "iBMS9hoR9NQ",
+    "at": 5216,
+    "episode": "S2 EP82",
+    "episodeTitle": "藝魂烈焰：靈修跨界戰記",
+    "name": "邱承威",
+    "byline": "表演指導、演員訓練講師",
+    "jobs": [
+      "表演訓練工作者"
+    ],
+    "category": "學習",
+    "title": "從 SOMA Breath 認識呼吸練習",
+    "text": "承威聊到自己正在上的呼吸課。主持人問，沒時間上課的人可以從哪裡開始了解？他給了一個關鍵字，打開 Instagram 搜尋 SOMA Breath。",
+    "links": [
+      [
+        "SOMA Breath 官方網站",
+        "https://www.somabreath.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb165",
+    "no": 165,
+    "video": "2xmoXqxtwzg",
+    "at": 4843,
+    "episode": "S2 EP81",
+    "episodeTitle": "水哥的台式美學",
+    "name": "李英宏",
+    "byline": "創作歌手、音樂製作人",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "製作人"
+    ],
+    "category": "生活用品",
+    "title": "李英宏的第一個答案是刮痧棒",
+    "text": "主持人剛問完，英宏立刻答了刮痧棒，快得讓大家笑了出來。後來聊起睡前會聽的內容，他才補充，這兩件事還可以搭在一起。",
+    "links": [
+      [
+        "查找刮痧棒",
+        "https://www.google.com/search?q=刮痧棒"
+      ]
+    ]
+  },
+  {
+    "id": "sb166",
+    "no": 166,
+    "video": "2xmoXqxtwzg",
+    "at": 4861,
+    "episode": "S2 EP81",
+    "episodeTitle": "水哥的台式美學",
+    "name": "李英宏",
+    "byline": "創作歌手、音樂製作人",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "製作人"
+    ],
+    "category": "日常習慣",
+    "title": "睡前用聽的，找一點心靈上的陪伴",
+    "text": "英宏睡前會聽佛經或心靈方面的分享。聊到平常會聽誰，他提起薩古魯談人生道理的短片，也喜歡楊定一博士慢慢說話的聲音。",
+    "links": [
+      [
+        "薩古魯的官方頻道列表",
+        "https://isha.sadhguru.org/en/official-digital-handles"
+      ],
+      [
+        "楊定一的全部生命系列",
+        "https://totality-of-life.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb149",
+    "no": 149,
+    "video": "yOuvr-J5jew",
+    "at": 4199,
+    "episode": "S2 EP79",
+    "episodeTitle": "每個家庭都要有個 Bass 手",
+    "name": "沈品嫺",
+    "byline": "Triple Deer 主唱、貝斯手",
+    "jobs": [
+      "音樂人",
+      "主唱",
+      "貝斯手"
+    ],
+    "category": "生活小事",
+    "title": "看東青監督掃地機器人",
+    "text": "買掃地機器人原本是想省時間，東青卻一路盯著它往哪裡走，掃完還要檢查乾不乾淨。品嫺的快樂，就是在旁邊看他這麼忙。",
+    "links": [
+      [
+        "查找掃地機器人",
+        "https://www.google.com/search?q=掃地機器人"
+      ]
+    ]
+  },
+  {
+    "id": "sb150",
+    "no": 150,
+    "video": "yOuvr-J5jew",
+    "at": 4272,
+    "episode": "S2 EP79",
+    "episodeTitle": "每個家庭都要有個 Bass 手",
+    "name": "陳東青",
+    "byline": "Triple Deer 吉他手",
+    "jobs": [
+      "音樂人",
+      "吉他手"
+    ],
+    "category": "音樂",
+    "title": "哄女兒睡覺時，挑張睡眠歌單",
+    "text": "東青會在 Spotify 搜尋 Sleeping Music，選一張歌單放給二女兒聽。他自己聽了未必想睡，哄女兒的時候倒是很管用。",
+    "links": [
+      [
+        "在 Spotify 搜尋 Sleeping Music",
+        "https://open.spotify.com/search/Sleeping%20Music"
+      ]
+    ]
+  },
+  {
+    "id": "sb157",
+    "no": 157,
+    "video": "tMmd1zHKY6c",
+    "at": 4360,
+    "episode": "S2 白色情人節特集",
+    "episodeTitle": "愛情屁話 ft. 芷妧",
+    "name": "芷妧",
+    "byline": "演員、Podcast 主持人",
+    "jobs": [
+      "演員",
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "低潮時，記下今天幸運的三件事",
+    "text": "芷妧發現自己心情往下掉，就會打開手機備忘錄，想想今天有哪些事讓她覺得幸運。原本只打算寫三件，寫著寫著才發現，原來還有這麼多。"
+  },
+  {
+    "id": "sb158",
+    "no": 158,
+    "video": "tMmd1zHKY6c",
+    "at": 4489,
+    "episode": "S2 白色情人節特集",
+    "episodeTitle": "愛情屁話 ft. 芷妧",
+    "name": "芷妧",
+    "byline": "演員、Podcast 主持人",
+    "jobs": [
+      "演員",
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "心情差的時候，去刷馬桶",
+    "text": "芷妧還有一個讓自己開心的辦法。她會去刷馬桶，因為她很喜歡親眼看著一樣東西一點一點變乾淨。"
+  },
+  {
+    "id": "sb160",
+    "no": 160,
+    "video": "8Pi_fK23MB4",
+    "at": 3922,
+    "episode": "S2 EP77",
+    "episodeTitle": "在限制中創作",
+    "name": "張淦勛",
+    "byline": "創作歌手、藥師",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "藥師"
+    ],
+    "category": "逛街散步",
+    "title": "逛逛超市，看看最近多了什麼",
+    "text": "淦勛說，他現在最想要的快樂是平靜。逛超市時，看看架上又出了什麼新東西，有沒有自己喜歡吃的，就有一種平淡的愉悅。"
+  },
+  {
+    "id": "sb161",
+    "no": 161,
+    "video": "8Pi_fK23MB4",
+    "at": 3932,
+    "episode": "S2 EP77",
+    "episodeTitle": "在限制中創作",
+    "name": "張淦勛",
+    "byline": "創作歌手、藥師",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "藥師"
+    ],
+    "category": "戶外活動",
+    "title": "開車載狗出去玩",
+    "text": "淦勛喜歡開車，也喜歡帶狗出門玩。讓狗狗上車，一趟就能滿足兩個願望。"
+  },
+  {
+    "id": "sb162",
+    "no": 162,
+    "video": "8Pi_fK23MB4",
+    "at": 3949,
+    "episode": "S2 EP77",
+    "episodeTitle": "在限制中創作",
+    "name": "張淦勛",
+    "byline": "創作歌手、藥師",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "藥師"
+    ],
+    "category": "休閒娛樂",
+    "title": "享受從 A 點開到 B 點的過程",
+    "text": "創作時，淦勛常常得一直想下去。開車就簡單多了，知道自己要從哪裡出發、到哪裡結束。這種有頭有尾的感覺讓他很放鬆。"
+  },
+  {
+    "id": "sb163",
+    "no": 163,
+    "video": "8Pi_fK23MB4",
+    "at": 4061,
+    "episode": "S2 EP77",
+    "episodeTitle": "在限制中創作",
+    "name": "張淦勛",
+    "byline": "創作歌手、藥師",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "藥師"
+    ],
+    "category": "書籍",
+    "title": "季季《行走的樹》",
+    "text": ""
+  },
+  {
+    "id": "sb164",
+    "no": 164,
+    "video": "8Pi_fK23MB4",
+    "at": 4064,
+    "episode": "S2 EP77",
+    "episodeTitle": "在限制中創作",
+    "name": "張淦勛",
+    "byline": "創作歌手、藥師",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "藥師"
+    ],
+    "category": "書籍",
+    "title": "朱宥勳《他們沒在寫小說的時候：戒嚴台灣小說家群像》",
+    "text": ""
+  },
+  {
+    "id": "sb148",
+    "no": 148,
+    "video": "FqaPuIxcA1U",
+    "at": 4100,
+    "episode": "S2 EP74",
+    "episodeTitle": "春節大派對｜蛇trike",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "寫下今年的事，留給以後的自己",
+    "text": "過年時，研愷和家人把信和照片裝進時光膠囊，埋進種桂花的花盆裡。維維寫下自己最常想的五件事。研愷說，就從今年開始寫，放得越久越有味道。"
   },
   {
     "id": "sb71",
