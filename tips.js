@@ -4267,6 +4267,44 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb252",
+    "no": 252,
+    "video": "cFHx9uwef-4",
+    "at": 2080,
+    "episode": "S2 EP56",
+    "episodeTitle": "為我辦一場西式的喪禮",
+    "name": "楊卓叡",
+    "byline": "演員",
+    "jobs": [
+      "演員"
+    ],
+    "category": "生活小事",
+    "title": "條件允許的話，考慮領養一隻貓",
+    "text": "楊卓叡說，壓力大的時候回到家，有貓陪著，整個人就鬆下來了。他也提醒，家人、社區管理員和房東都同意了，再考慮領養。"
+  },
+  {
+    "id": "sb253",
+    "no": 253,
+    "video": "cFHx9uwef-4",
+    "at": 2159,
+    "episode": "S2 EP56",
+    "episodeTitle": "為我辦一場西式的喪禮",
+    "name": "郭品希",
+    "byline": "演員",
+    "jobs": [
+      "演員"
+    ],
+    "category": "飲食經驗",
+    "title": "春水堂的茉奶珍珠，配一份芋泥丸",
+    "text": "郭品希推薦帶著茉莉花香的珍珠奶茶。到春水堂，點一杯茉奶珍珠，三分糖、少冰，再搭配芋泥丸。",
+    "links": [
+      [
+        "春水堂飲品菜單",
+        "https://www.chunshuitang.com.tw/drink/milk-tea/"
+      ]
+    ]
+  },
+  {
     "id": "sb207",
     "no": 207,
     "video": "viLgSdO8PYg",
@@ -4675,6 +4713,128 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb257",
+    "no": 257,
+    "video": "xMeO716WD9I",
+    "at": 3068,
+    "episode": "S2 EP53",
+    "episodeTitle": "「藝」務教育😭😭😭",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "想想戀愛劇裡的誤會，換作自己會怎麼說？",
+    "text": "看劇時常常替主角著急，明明開口就能解開誤會。研愷說，生活裡遇到類似的事，可以先想清楚自己為什麼想說，再把真正的顧慮告訴對方。"
+  },
+  {
+    "id": "sb258",
+    "no": 258,
+    "video": "xMeO716WD9I",
+    "at": 3235,
+    "episode": "S2 EP53",
+    "episodeTitle": "「藝」務教育😭😭😭",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "週日早上，去松菸用大銀幕看經典電影",
+    "text": "維維分享誠品電影院的「周日經典電影院」。錄節目時，2024 年的片單裡有是枝裕和的《下一站，天國》和《橫山家之味》，讓他很想進戲院重看。",
+    "places": [
+      [
+        "松菸誠品電影院",
+        "誠品電影院 誠品生活松菸 台北市信義區"
+      ]
+    ],
+    "links": [
+      [
+        "2024 年夏季片單",
+        "https://meet.eslite.com/tw/tc/article/202407080002"
+      ]
+    ]
+  },
+  {
+    "id": "sb259",
+    "no": 259,
+    "video": "xMeO716WD9I",
+    "at": 3317,
+    "episode": "S2 EP53",
+    "episodeTitle": "「藝」務教育😭😭😭",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "翻翻新莊國影中心的影展片單",
+    "text": "研愷住在新北，想到離自己更近的國家電影及視聽文化中心。他推薦追蹤中心的 Instagram，從影展海報找找平常難得在大銀幕看到的電影。",
+    "places": [
+      [
+        "國家電影及視聽文化中心",
+        "國家電影及視聽文化中心 新北市新莊區文藝路2號"
+      ]
+    ],
+    "links": [
+      [
+        "國影中心參觀資訊",
+        "https://www.tfai.org.tw/zh/page/venue-info.html"
+      ]
+    ]
+  },
+  {
+    "id": "sb255",
+    "no": 255,
+    "video": "9YsXyU-8uoc",
+    "at": 3022,
+    "episode": "S2 EP52",
+    "episodeTitle": "酒局菜鳥",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "到小龍飲食吃碗小龍麵",
+    "text": "研愷和朋友那一桌，每個人都點了小龍麵。乾麵拌上店裡的醬料，還能自己加點配料，研愷選了餛飩。",
+    "places": [
+      [
+        "小龍飲食",
+        "小龍飲食 台北市松山區光復南路13巷31號"
+      ]
+    ]
+  },
+  {
+    "id": "sb256",
+    "no": 256,
+    "video": "9YsXyU-8uoc",
+    "at": 3300,
+    "episode": "S2 EP52",
+    "episodeTitle": "酒局菜鳥",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "旅行",
+    "title": "去沖繩玩，順道看展",
+    "text": "維維聊到暑假結束後去沖繩玩，順勢邀大家來看他們的展覽。當年貳進在那霸文化藝術劇場的展出，已於 2024 年 9 月結束。",
+    "places": [
+      [
+        "那霸文化藝術劇場",
+        "那覇文化芸術劇場なはーと 沖縄県那覇市久茂地3丁目26"
+      ]
+    ],
+    "links": [
+      [
+        "貳進的參展紀錄",
+        "https://2enter.art/en-us/events?event=reheat-and-reborn"
+      ]
+    ]
+  },
+  {
     "id": "sb228",
     "no": 228,
     "video": "e8rqS766nIk",
@@ -4833,6 +4993,84 @@ window.SB_TIPS = [
     "text": "研愷午休時和高中老朋友聊了聊家人、近況和最近的小開心。認識久了，很多事不用從頭解釋。就算只有一點空檔，也能打通電話聊幾句。"
   },
   {
+    "id": "sb260",
+    "no": 260,
+    "video": "WypKaa0BqIM",
+    "at": 3761,
+    "episode": "S2 EP45",
+    "episodeTitle": "逆觀光客旅遊",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "在京都嵐山吃鯛魚西京燒",
+    "text": "在鯛匠 HANANA，維維和旅伴分別點了西京燒和茶泡飯。兩種都想吃、只能挑一道的話，他會選讓他印象很深的西京燒。",
+    "places": [
+      [
+        "鯛匠 HANANA",
+        "鯛匠 HANANA 京都市右京区嵯峨天龍寺瀬戸川町26-1"
+      ]
+    ],
+    "links": [
+      [
+        "鯛匠 HANANA 交通資訊",
+        "https://www.hanana-kyoto.com/access.html"
+      ]
+    ]
+  },
+  {
+    "id": "sb261",
+    "no": 261,
+    "video": "WypKaa0BqIM",
+    "at": 3887,
+    "episode": "S2 EP45",
+    "episodeTitle": "逆觀光客旅遊",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "去大阪京橋站附近吃豚かつ あもん",
+    "text": "維維那天突然很想吃豬排飯，想起家人推薦的這家店，就去試了試。他點里肌，旅伴點腰內，吃完也想推薦給大家。",
+    "places": [
+      [
+        "豚かつ あもん",
+        "豚かつ あもん 大阪市都島区片町2-11-20"
+      ]
+    ]
+  },
+  {
+    "id": "sb262",
+    "no": 262,
+    "video": "WypKaa0BqIM",
+    "at": 4023,
+    "episode": "S2 EP45",
+    "episodeTitle": "逆觀光客旅遊",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "去七福神吃炸串，記得也點關東煮",
+    "text": "維維衝著炸串走進天神橋筋商店街的七福神，吃完竟然更喜歡關東煮。他特別記得白豆腐裡，連每一口都有湯汁的香味。",
+    "places": [
+      [
+        "七福神 本店",
+        "七福神 本店 大阪市北区天神橋5-7-29"
+      ]
+    ],
+    "links": [
+      [
+        "商店街的店家介紹",
+        "https://osaka-shotengai-info.com/shop/shichifukujin-honten/"
+      ]
+    ]
+  },
+  {
     "id": "sb237",
     "no": 237,
     "video": "Y5nwRFCHxJQ",
@@ -4897,6 +5135,28 @@ window.SB_TIPS = [
     "category": "日常習慣",
     "title": "週末讓自己進入飛航模式",
     "text": "建甫會先備好餐，登出社群、暫時不回訊息。想追劇就追劇，想聽音樂就聽音樂，兩天都照自己的速度過。他說，也可以先挑一小段時間試試。"
+  },
+  {
+    "id": "sb254",
+    "no": 254,
+    "video": "cylOmLhmyRI",
+    "at": 4078,
+    "episode": "S2 EP40",
+    "episodeTitle": "你不挑，廠商就亂做",
+    "name": "Jessie",
+    "byline": "紅犀牛產品經理",
+    "jobs": [
+      "產品經理"
+    ],
+    "category": "影集",
+    "title": "看《正青春》裡的職場新人怎麼解決問題",
+    "text": "Jessie 看了好幾遍《正青春》。她特別推薦給大學生和職場新人。愛情戲可以快轉，看看女主角怎麼跟主管過招、遇到問題又怎麼處理。",
+    "links": [
+      [
+        "愛奇藝《正青春》",
+        "https://www.iq.com/album/%E6%AD%A3%E9%9D%92%E6%98%A5-2021-pbzcvw1o3p?lang=zh_tw"
+      ]
+    ]
   },
   {
     "id": "sb238",
@@ -4981,6 +5241,50 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb263",
+    "no": 263,
+    "video": "4OuGs3AfFtk",
+    "at": 3026,
+    "episode": "S2 EP35",
+    "episodeTitle": "末日三重之夜",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "看 Spencer Lackey 的恐怖短片",
+    "text": "研愷喜歡這些短片用鏡頭移動和剪接營造緊張感。光是覺得下一秒可能有什麼要發生，就已經夠讓人緊張了。",
+    "links": [
+      [
+        "Spencer Lackey 的 Instagram",
+        "https://www.instagram.com/spangerlookrey/"
+      ]
+    ]
+  },
+  {
+    "id": "sb264",
+    "no": 264,
+    "video": "4OuGs3AfFtk",
+    "at": 3083,
+    "episode": "S2 EP35",
+    "episodeTitle": "末日三重之夜",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "看完恐怖短片，再看導演怎麼拍出來",
+    "text": "維維推薦《沙贊！》導演 David F. Sandberg 的頻道 ponysmasher。除了恐怖短片，他也會拆解幕後做法，像是怎麼用燈罩或 Blender 做出畫面裡的效果。",
+    "links": [
+      [
+        "ponysmasher 的 YouTube 頻道",
+        "https://www.youtube.com/ponysmasher"
+      ]
+    ]
+  },
+  {
     "id": "sb245",
     "no": 245,
     "video": "cLE1_t4010E",
@@ -5035,6 +5339,38 @@ window.SB_TIPS = [
     "text": "節目想做貼圖，卻一直卡在角色的 3D 模型。研愷說，找到人願意接手，錢一匯出去，心裡的石頭就放下了。計畫終於能往前走。"
   },
   {
+    "id": "sb250",
+    "no": 250,
+    "video": "HsbIcrliTEU",
+    "at": 3666,
+    "episode": "S2 EP32",
+    "episodeTitle": "早餐學",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "約一場不用讀同一本書的讀書會",
+    "text": "研愷和朋友四個人碰面，各自帶一本最近在讀的書。聽別人聊自己沒讀過的東西，反而讓他冒出不少新想法。"
+  },
+  {
+    "id": "sb251",
+    "no": 251,
+    "video": "HsbIcrliTEU",
+    "at": 3744,
+    "episode": "S2 EP32",
+    "episodeTitle": "早餐學",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "想開始運動，先出門散個步",
+    "text": "研愷說，試著把想做的事變得簡單一點。像是先散一陣子步，走出興趣、想開始跑了，再來挑跑鞋就好。"
+  },
+  {
     "id": "sb247",
     "no": 247,
     "video": "rnB5_PL8Xtk",
@@ -5065,6 +5401,246 @@ window.SB_TIPS = [
     "category": "休閒娛樂",
     "title": "去「趣學數學 HFIMath」看數學梗",
     "text": "才剛說不用硬推，維維就想到這個 Facebook 粉專。大部分的梗他都看不懂，偶爾看懂一個就覺得很好笑，後來還加入了社團。"
+  },
+  {
+    "id": "sb265",
+    "no": 265,
+    "video": "1nohkKpPgmM",
+    "at": 2989,
+    "episode": "S2 EP30",
+    "episodeTitle": "我的臭臉比所有作品都好看",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "戶外活動",
+    "title": "找個好天氣，赤腳踩踩草地",
+    "text": "雨天勾起研愷小時候的回憶。他說，也可以挑個好天氣，脫下鞋子，感受腳底下的草。聊到哪裡有草地，他想到圓山站附近和淡水雲門的星巴克前。",
+    "places": [
+      [
+        "捷運圓山站周邊",
+        "捷運圓山站 台北市"
+      ],
+      [
+        "星巴克淡水雲門門市周邊",
+        "星巴克淡水雲門門市 新北市淡水區"
+      ]
+    ]
+  },
+  {
+    "id": "sb266",
+    "no": 266,
+    "video": "eiHRxCIn7ZY",
+    "at": 3441,
+    "episode": "S2 EP29",
+    "episodeTitle": "最高領導者的糾結",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人，代讀聽眾留言",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "回去聽一集《木柵路釣蝦場》",
+    "text": "有位聽眾發現，重聽以前的節目，遇到只有那段時間才會聊的話題，整個人就像穿越回去，又能跟當年的研愷和維維一起感受那件事。"
+  },
+  {
+    "id": "sb268",
+    "no": 268,
+    "video": "y8eoTvVmnOY",
+    "at": 3166,
+    "episode": "S2 EP28",
+    "episodeTitle": "想跳舞的心，需要被練習",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "跑完步，看看自己已經跑了多遠",
+    "text": "研愷開始跑步後，用 Nike Run Club 記下每一次的距離。回頭看一整週累積下來的公里數，讓他很有成就感。",
+    "links": [
+      [
+        "Nike Run Club",
+        "https://www.nike.com/tw/nrc-app"
+      ]
+    ]
+  },
+  {
+    "id": "sb269",
+    "no": 269,
+    "video": "y8eoTvVmnOY",
+    "at": 3407,
+    "episode": "S2 EP28",
+    "episodeTitle": "想跳舞的心，需要被練習",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "放假先吃飽、睡好，有空再動一動",
+    "text": "在墾丁度假，維維睡飽了起來吃早餐，去散步、爬山。他覺得吃飽、睡好、多運動就很快樂，放假時先做到前兩件也很好。"
+  },
+  {
+    "id": "sb270",
+    "no": 270,
+    "video": "21ZjpT1Pdfc",
+    "at": 5091,
+    "episode": "S2 EP27",
+    "episodeTitle": "與漫畫家聊天",
+    "name": "穀子",
+    "byline": "漫畫家",
+    "jobs": [
+      "漫畫家"
+    ],
+    "category": "學習",
+    "title": "創作卡關時，看看「有点艺思哦」",
+    "text": "穀子喜歡看頻道裡的老師怎麼整理問題、解釋藝術觀念。有些自己想了很久的問題，聽完就解開了。",
+    "links": [
+      [
+        "有点艺思哦的 YouTube 頻道",
+        "https://www.youtube.com/channel/UCinly6oBtteEBXFwojyGetQ"
+      ]
+    ]
+  },
+  {
+    "id": "sb272",
+    "no": 272,
+    "video": "2gte5ULH2zA",
+    "at": 3401,
+    "episode": "S2 EP26",
+    "episodeTitle": "在碩士課堂講Open Mic",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "把一直想改進的那件小事，今天就動手做",
+    "text": "寫日誌時，研愷發現光是打勾，很難看出時間花在哪裡。他終於動手把工作、休息、社交分開記，才發現這個拖了好久的改變讓自己很開心。"
+  },
+  {
+    "id": "sb273",
+    "no": 273,
+    "video": "2gte5ULH2zA",
+    "at": 3415,
+    "episode": "S2 EP26",
+    "episodeTitle": "在碩士課堂講Open Mic",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "有機會看《沙丘：第二部》，維維想選 IMAX",
+    "text": "看過第一部的 IMAX 版本，維維覺得那種整個人進入電影裡的感覺，很值得多花一點票錢。錄音時他還沒看第二部，就已經推薦大家選 IMAX。",
+    "links": [
+      [
+        "IMAX 電影資料",
+        "https://www.imax.com/movie/dune-part-two"
+      ]
+    ]
+  },
+  {
+    "id": "sb267",
+    "no": 267,
+    "video": "7mapUsp171I",
+    "at": 2993,
+    "episode": "S2 EP23",
+    "episodeTitle": "癖好工作室",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "讓每年都辦的聚餐，多一段共同回憶",
+    "text": "年前和朋友吃飯，研愷給每人一張一百元的刮刮樂，大家一起刮，刮到的獎金各自留著。他喜歡的是，過一陣子再聊起那頓飯，大家還會記得一起做過什麼。"
+  },
+  {
+    "id": "sb274",
+    "no": 274,
+    "video": "18-qxpCskro",
+    "at": 3177,
+    "episode": "S2 EP19",
+    "episodeTitle": "耐心與皮帶",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "飲食經驗",
+    "title": "冷天用黑糖薑茶塊沖杯熱飲",
+    "text": "想喝熱薑茶又懶得切薑、熬煮時，維維會拿一塊黑糖薑茶塊，用熱水沖開。喜歡濃一點或淡一點，就自己調整水量。"
+  },
+  {
+    "id": "sb275",
+    "no": 275,
+    "video": "2qUiRagMBY8",
+    "at": 4481,
+    "episode": "S2 EP18",
+    "episodeTitle": "舞監不是跳舞的嗎？",
+    "name": "亮亮（賴亮嘉）",
+    "byline": "青藝盟團長、花樣戲劇節製作人",
+    "jobs": [
+      "製作人",
+      "團長"
+    ],
+    "category": "人際關係",
+    "title": "有一段讓自己開心的關係，把愛說出來",
+    "text": "亮亮想了想，發現自己的快樂來自一段很好的關係。她說，和先生結婚後，煩惱少了很多。被主持人笑說常在 Instagram 放閃，她覺得有愛就要說出來。"
+  },
+  {
+    "id": "sb276",
+    "no": 276,
+    "video": "2qUiRagMBY8",
+    "at": 4552,
+    "episode": "S2 EP18",
+    "episodeTitle": "舞監不是跳舞的嗎？",
+    "name": "亮亮（賴亮嘉）",
+    "byline": "青藝盟團長、花樣戲劇節製作人",
+    "jobs": [
+      "製作人",
+      "團長"
+    ],
+    "category": "飲食經驗",
+    "title": "吃福義軒的蛋捲",
+    "text": "聊完感情，亮亮又補了一樣隨手就能享受的小東西。她說，吃福義軒的蛋捲很紓壓。",
+    "links": [
+      [
+        "福義軒官網",
+        "https://www.fuyishan.com.tw/about/story"
+      ]
+    ]
+  },
+  {
+    "id": "sb271",
+    "no": 271,
+    "video": "yEeoredN2po",
+    "at": 4208,
+    "episode": "S2 EP15",
+    "episodeTitle": "旅浴糾察隊",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "看展",
+    "title": "維維為了解謎，把禁書展從頭讀到尾",
+    "text": "逛「文壇封鎖中－臺灣文學禁書展」時，維維得一一讀懂書為什麼被禁，才答得出展場裡的題目。走出展場，他更珍惜自由閱讀的機會。臺南這場展覽已於 2024 年 5 月結束。",
+    "places": [
+      [
+        "國立臺灣文學館",
+        "國立臺灣文學館 臺南市中西區湯德章大道1號"
+      ]
+    ],
+    "links": [
+      [
+        "臺文館展覽紀錄",
+        "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=30036"
+      ]
+    ]
   },
   {
     "id": "sb50",
