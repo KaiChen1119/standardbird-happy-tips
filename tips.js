@@ -695,6 +695,39 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb100",
+    "no": 100,
+    "video": "8F3LlOLhoEo",
+    "at": 3850,
+    "episode": "S2 EP144",
+    "episodeTitle": "該怎麼做專場？",
+    "name": "張淦勛",
+    "byline": "創作歌手",
+    "jobs": [
+      "歌手",
+      "音樂人"
+    ],
+    "category": "生活小事",
+    "title": "找個地方，擺把椅子坐一下",
+    "text": "張淦勛遛狗時，看到公園裡一把藤椅擺在樹旁，陽光正好照在上面。那把椅子像是在邀請他坐下來。他想，有時候人也需要這樣被邀請，好好休息一下。"
+  },
+  {
+    "id": "sb101",
+    "no": 101,
+    "video": "8F3LlOLhoEo",
+    "at": 3964,
+    "episode": "S2 EP144",
+    "episodeTitle": "該怎麼做專場？",
+    "name": "黃嘉宏",
+    "byline": "平面設計師",
+    "jobs": [
+      "平面設計師"
+    ],
+    "category": "生活小事",
+    "title": "想學哪種語言，先想想自己喜歡什麼",
+    "text": "黃嘉宏在想，該把日文學得更好，還是學韓文？滑到朋友分享的一頁書，他忽然覺得，碰到真想精進的東西，自己自然就會花力氣。說到最後，他還是很喜歡從小講的臺語。"
+  },
+  {
     "id": "sb23",
     "no": 23,
     "video": "y41R3lU4GP8",
@@ -1066,6 +1099,56 @@ window.SB_TIPS = [
     "category": "飲食經驗",
     "title": "馬鞭草、檸檬，加一點薑",
     "text": "巴魯在藝術村喝到這杯飲料，回來後每天都泡。把馬鞭草、檸檬和一小塊生薑一起搗碎，再加冰塊。巴魯自己不加糖，推薦先喝喝看原味。"
+  },
+  {
+    "id": "sb102",
+    "no": 102,
+    "video": "Dc8eQXdu2aw",
+    "at": 2903,
+    "episode": "S2 EP131",
+    "episodeTitle": "雞湯文",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "運動",
+    "title": "和朋友一起夜跑淡江大橋",
+    "text": "那天四個人約好去跑淡江大橋。經過一段很暗的路，遇到一位不敢獨自往前的跑友，於是大家結伴跑了一段。跑完，研愷和朋友直接叫車回家。",
+    "places": [
+      [
+        "淡江大橋",
+        "新北市 淡江大橋"
+      ]
+    ]
+  },
+  {
+    "id": "sb103",
+    "no": 103,
+    "video": "Dc8eQXdu2aw",
+    "at": 3245,
+    "episode": "S2 EP131",
+    "episodeTitle": "雞湯文",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "看展",
+    "title": "逛逛北美館一樓",
+    "text": "維維臨時忘了原本要分享什麼，想起自己最近去北美館看展。那次逛下來，比起地下室，他更喜歡一樓的展。",
+    "places": [
+      [
+        "臺北市立美術館",
+        "臺北市立美術館"
+      ]
+    ],
+    "links": [
+      [
+        "北美館展覽資訊",
+        "https://www.tfam.museum/"
+      ]
+    ]
   },
   {
     "id": "sb41",
@@ -1460,6 +1543,56 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb104",
+    "no": 104,
+    "video": "3lKp_5fiEF0",
+    "at": 3838,
+    "episode": "S2 EP118",
+    "episodeTitle": "運動不錯ㄟ",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "音樂",
+    "title": "跑步歌單加一首肉桂芒果的〈Run Out〉",
+    "text": "研愷剛去聽肉桂芒果的分享會，很喜歡他們把爵士、即興和饒舌放在一起。聊起什麼時候會想聽，兩位主持人都想到跑步，研愷還點出這首〈Run Out〉。",
+    "links": [
+      [
+        "肉桂芒果與〈Run Out〉",
+        "https://blow.streetvoice.com/84378/"
+      ]
+    ]
+  },
+  {
+    "id": "sb105",
+    "no": 105,
+    "video": "3lKp_5fiEF0",
+    "at": 3909,
+    "episode": "S2 EP118",
+    "episodeTitle": "運動不錯ㄟ",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "看展",
+    "title": "約會去看美術獎，各自選一件首獎",
+    "text": "兩個人看完展，聊聊如果自己是評審，會把首獎頒給哪件作品。維維提到的是北美館三樓的「2025 臺北美術獎」，這次展覽已結束。",
+    "places": [
+      [
+        "臺北市立美術館",
+        "臺北市立美術館"
+      ]
+    ],
+    "links": [
+      [
+        "當屆展覽紀錄",
+        "https://www.tfam.museum/Exhibition/Exhibition_Special.aspx?ddlLang=zh-tw&id=801"
+      ]
+    ]
+  },
+  {
     "id": "sb64",
     "no": 64,
     "video": "XRFWdsK5Rt0",
@@ -1615,6 +1748,50 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb106",
+    "no": 106,
+    "video": "U80jQ_qtVzY",
+    "at": 4130,
+    "episode": "S2 EP113",
+    "episodeTitle": "物慾",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "學習",
+    "title": "看看青年百億海外圓夢基金計畫有哪些機會",
+    "text": "錄音當時，維維正在寫申請計畫，想參加海外翱翔組到法國的那一項。他一邊擔心多了競爭對手，一邊還是想把資訊分享出來。",
+    "links": [
+      [
+        "青年百億海外圓夢基金計畫",
+        "https://twpathfinder.yda.gov.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "sb107",
+    "no": 107,
+    "video": "U80jQ_qtVzY",
+    "at": 4278,
+    "episode": "S2 EP113",
+    "episodeTitle": "物慾",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "想認識不同領域的朋友，可以先了解知青",
+    "text": "研愷從朋友那裡聽說了中華知識生產力協會，簡稱「知青」。他自己還沒參加過，最吸引他的是有機會認識不同領域的人。",
+    "links": [
+      [
+        "中華知識生產力協會",
+        "https://www.knowledge.org.tw/"
+      ]
+    ]
+  },
+  {
     "id": "sb87",
     "no": 87,
     "video": "5Wug9l7dKPM",
@@ -1731,6 +1908,62 @@ window.SB_TIPS = [
       [
         "搜尋百大喜劇片單",
         "https://www.google.com/search?q=top%20100%20comedy%20movies"
+      ]
+    ]
+  },
+  {
+    "id": "sb108",
+    "no": 108,
+    "video": "-XF6bi_yOpo",
+    "at": 2874,
+    "episode": "S2 EP110",
+    "episodeTitle": "AI藝術家",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "咖啡館",
+    "title": "想在大稻埕的菸花，坐下來好好聽音樂",
+    "text": "研愷因為工作去過菸花 Op.118.2，最惦記二樓那排朝向音響的木椅。當時還沒坐下來喝過咖啡，他想改天把手機和電腦放一邊，專心聽音樂。",
+    "places": [
+      [
+        "菸花 Op.118.2",
+        "菸花 Op.118.2 臺北市大同區迪化街一段14巷37號"
+      ]
+    ],
+    "links": [
+      [
+        "街區店家介紹",
+        "https://lifeenjoy.com.tw/good_store-detail.php?id=147"
+      ]
+    ]
+  },
+  {
+    "id": "sb109",
+    "no": 109,
+    "video": "-XF6bi_yOpo",
+    "at": 3120,
+    "episode": "S2 EP110",
+    "episodeTitle": "AI藝術家",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "看展",
+    "title": "看穹頂投影時，試著閉上一隻眼睛",
+    "text": "在空總看穹頂投影，影像從上往下移動時，維維試著閉上一隻眼睛，覺得透視感特別強。他去的 FUTURE VISION LAB 2025 已結束。",
+    "places": [
+      [
+        "當時展場・空總東草坪",
+        "臺灣當代文化實驗場 東草坪"
+      ]
+    ],
+    "links": [
+      [
+        "當屆展演資料",
+        "https://clab.org.tw/projects/future-vision-lab-2025"
       ]
     ]
   },
@@ -1887,6 +2120,48 @@ window.SB_TIPS = [
     "text": "聊完看動漫、看書和遛狗，栗子又補了一句，最重要的還是放個長假。主持人立刻說自己很需要，也坦承這一招最難辦到。"
   },
   {
+    "id": "sb110",
+    "no": 110,
+    "video": "SlJLvikWhlE",
+    "at": 3052,
+    "episode": "S2 EP106",
+    "episodeTitle": "溫水煮青蛙",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "數位工具",
+    "title": "硬碟快滿了，看看哪個檔案最佔空間",
+    "text": "做影像和 3D 的維維常得整理硬碟。他在 Windows 上用 WizTree，換到 Mac 又找到 DaisyDisk。把檔案大小畫成圖，一眼就看到空間用在哪裡。",
+    "links": [
+      [
+        "WizTree",
+        "https://diskanalyzer.com/"
+      ],
+      [
+        "DaisyDisk",
+        "https://daisydiskapp.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb111",
+    "no": 111,
+    "video": "SlJLvikWhlE",
+    "at": 3176,
+    "episode": "S2 EP106",
+    "episodeTitle": "溫水煮青蛙",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "書籍",
+    "title": "讀不下去就換一本，這回讀到《別讓我走》",
+    "text": ""
+  },
+  {
     "id": "sb97",
     "no": 97,
     "video": "CFFvbGcFHsQ",
@@ -1949,6 +2224,530 @@ window.SB_TIPS = [
       [
         "專輯曲目",
         "https://musicbrainz.org/release/ae3fd8ba-3abc-4826-b33a-f6cca881d925"
+      ]
+    ]
+  },
+  {
+    "id": "sb112",
+    "no": 112,
+    "video": "69K5aWr3Uhg",
+    "at": 3550,
+    "episode": "S2 EP102",
+    "episodeTitle": "在虛擬世界中睡覺要設一個虛擬鬧鐘嗎？",
+    "name": "六森",
+    "byline": "動態設計師、VR 創作者、導演",
+    "jobs": [
+      "動態設計師",
+      "VR 創作者",
+      "導演"
+    ],
+    "category": "休閒娛樂",
+    "title": "把自己的房間搬進 VRChat，請遠方的朋友來玩",
+    "text": "六森用手機從不同角度拍房間，透過攝影測量做成 3D 模型，再放進 VRChat。朋友也各自做了自己的房間，住在不同城市，照樣可以去彼此家裡串門子。",
+    "links": [
+      [
+        "VRChat",
+        "https://hello.vrchat.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb113",
+    "no": 113,
+    "video": "69K5aWr3Uhg",
+    "at": 3660,
+    "episode": "S2 EP102",
+    "episodeTitle": "在虛擬世界中睡覺要設一個虛擬鬧鐘嗎？",
+    "name": "六森",
+    "byline": "動態設計師、VR 創作者、導演",
+    "jobs": [
+      "動態設計師",
+      "VR 創作者",
+      "導演"
+    ],
+    "category": "日常習慣",
+    "title": "在 gogh 布置一間和朋友一起工作的房間",
+    "text": "六森在 gogh 裡布置自己的小房間、捏一個角色，再邀朋友進來一起工作。開個番茄鐘，大家就能在同一個虛擬空間裡各做各的事。",
+    "links": [
+      [
+        "gogh",
+        "https://gogh.gg/"
+      ]
+    ]
+  },
+  {
+    "id": "sb114",
+    "no": 114,
+    "video": "69K5aWr3Uhg",
+    "at": 3745,
+    "episode": "S2 EP102",
+    "episodeTitle": "在虛擬世界中睡覺要設一個虛擬鬧鐘嗎？",
+    "name": "王冠人",
+    "byline": "高雄電影節 XR DREAMLAND 策展人",
+    "jobs": [
+      "策展人"
+    ],
+    "category": "日常習慣",
+    "title": "看著洗衣機轉，再把衣服一件件晾起來",
+    "text": "王冠人喜歡洗衣服，連看著洗衣機運轉都覺得開心。等衣服洗好、晾起來，心裡就有一種完成了一件事的滿足感。"
+  },
+  {
+    "id": "sb115",
+    "no": 115,
+    "video": "69K5aWr3Uhg",
+    "at": 3765,
+    "episode": "S2 EP102",
+    "episodeTitle": "在虛擬世界中睡覺要設一個虛擬鬧鐘嗎？",
+    "name": "王冠人",
+    "byline": "高雄電影節 XR DREAMLAND 策展人",
+    "jobs": [
+      "策展人"
+    ],
+    "category": "日常習慣",
+    "title": "睡前打開電子書，讀一段間諜小說",
+    "text": "王冠人睡前有時會讀間諜小說。故事發生在離現在很遠的年代，跟著讀進去，腦袋就可以暫時離開手上的工作。"
+  },
+  {
+    "id": "sb116",
+    "no": 116,
+    "video": "XsinEEaQLPM",
+    "at": 3982,
+    "episode": "S2 EP101",
+    "episodeTitle": "演戲這麼迷人嗎？",
+    "name": "蕭東意",
+    "byline": "劇場演員",
+    "jobs": [
+      "演員",
+      "劇場工作者"
+    ],
+    "category": "音樂",
+    "title": "聽郭耀仁的創作專輯《非常母親》",
+    "text": "一起排戲時，郭耀仁把自己的專輯《非常母親》送給蕭東意。聽著裡面的親情故事，蕭東意也想起自己的家人，覺得很幸福。",
+    "links": [
+      [
+        "郭耀仁的街聲頁面",
+        "https://streetvoice.com/drama1st/"
+      ]
+    ]
+  },
+  {
+    "id": "sb117",
+    "no": 117,
+    "video": "lCXy3Y1fOwE",
+    "at": 4164,
+    "episode": "S2 EP100",
+    "episodeTitle": "我為什麼要學哲學？",
+    "name": "紀金慶",
+    "byline": "臺師大通識教育中心助理教授",
+    "jobs": [
+      "大學教師"
+    ],
+    "category": "旅行",
+    "title": "到外縣市演講，順便和家人旅行幾天",
+    "text": "以前去外地演講，紀金慶總想當天趕回家。後來他乾脆多排幾天，全家一起出發。留在記憶裡的，常是旅途中不經意看見家人，或忽然察覺自己心情的片刻。"
+  },
+  {
+    "id": "sb118",
+    "no": 118,
+    "video": "NchHH_cGqF8",
+    "at": 2798,
+    "episode": "S2 EP99",
+    "episodeTitle": "直面心中的恐懼",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "和朋友到頂樓，放喜歡的歌一起唱",
+    "text": "朋友來找研愷聊工作上的壓力。兩個人在家裡的頂樓聊心事、小酌，放彼此喜歡的歌一起唱。對研愷來說，有個自在的空間，可以照自己的步調相處就很好。"
+  },
+  {
+    "id": "sb119",
+    "no": 119,
+    "video": "NchHH_cGqF8",
+    "at": 2824,
+    "episode": "S2 EP99",
+    "episodeTitle": "直面心中的恐懼",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "好久不見的朋友回來了，就在家裡敘舊",
+    "text": "朋友從西班牙念書回來，兩人好久沒見。維維這週最開心的事，就是跟朋友在家喝了一點酒，慢慢聊彼此的近況。"
+  },
+  {
+    "id": "sb120",
+    "no": 120,
+    "video": "Uj1u7qvSbFw",
+    "at": 3755,
+    "episode": "S2 EP98",
+    "episodeTitle": "時代的風景",
+    "name": "阿福",
+    "byline": "蘇打綠團長、木吉他手",
+    "jobs": [
+      "音樂人",
+      "吉他手"
+    ],
+    "category": "書籍",
+    "title": "《湖濱散記》",
+    "text": ""
+  },
+  {
+    "id": "sb121",
+    "no": 121,
+    "video": "X_-nmcyypHE",
+    "at": 3379,
+    "episode": "S2 EP97",
+    "episodeTitle": "圓夢 speedrun",
+    "name": "力齊 Lichi",
+    "byline": "創作歌手、製作人、英文老師",
+    "jobs": [
+      "歌手",
+      "音樂人",
+      "製作人",
+      "英文老師"
+    ],
+    "category": "音樂",
+    "title": "去聽一場台上樂手都不認識的演出",
+    "text": "力齊建議，挑一場現場演出就去聽，不必先決定非聽誰不可。他拿台北的 Revolver 舉例，就算從沒聽過台上的樂手，也可能碰到意外的驚喜。",
+    "places": [
+      [
+        "Revolver",
+        "Revolver 臺北市中正區羅斯福路一段1-2號"
+      ]
+    ]
+  },
+  {
+    "id": "sb122",
+    "no": 122,
+    "video": "AyGBqNKi6Q8",
+    "at": 3587,
+    "episode": "S2 EP95",
+    "episodeTitle": "流星還沒來，怎麼能睡著？",
+    "name": "阿峰",
+    "byline": "夕陽武士主唱",
+    "jobs": [
+      "音樂人",
+      "主唱"
+    ],
+    "category": "人際關係",
+    "title": "和朋友談心時，阿峰想到了沈玉琳",
+    "text": "朋友說起生活和工作上的低潮，阿峰聽了很震驚，忽然問對方要不要看沈玉琳的影片。朋友愣了一下，反問是沈玉琳嗎？阿峰記得那一刻，兩個人說話的氣氛變了。"
+  },
+  {
+    "id": "sb123",
+    "no": 123,
+    "video": "AyGBqNKi6Q8",
+    "at": 3697,
+    "episode": "S2 EP95",
+    "episodeTitle": "流星還沒來，怎麼能睡著？",
+    "name": "Jason",
+    "byline": "夕陽武士貝斯手",
+    "jobs": [
+      "音樂人",
+      "貝斯手"
+    ],
+    "category": "飲食經驗",
+    "title": "白天煎兩個荷包蛋，配著啤酒聽音樂",
+    "text": "剛離職那陣子，Jason 在家起得早。他喜歡白天煎兩個荷包蛋，配啤酒、聽音樂或看電影，覺得自己特別容易投入。節目最後也提醒，喝酒不開車。"
+  },
+  {
+    "id": "sb124",
+    "no": 124,
+    "video": "AyGBqNKi6Q8",
+    "at": 3826,
+    "episode": "S2 EP95",
+    "episodeTitle": "流星還沒來，怎麼能睡著？",
+    "name": "王立",
+    "byline": "夕陽武士吉他手",
+    "jobs": [
+      "音樂人",
+      "吉他手"
+    ],
+    "category": "飲食經驗",
+    "title": "每天都期待那一杯甜甜的發泡飲",
+    "text": "王立在控制飲食，平常很少碰甜食。那陣子他發現一款帶甜味的維他命發泡粉，每天都很期待把它泡來喝的時候。",
+    "links": [
+      [
+        "查找維他命發泡粉",
+        "https://www.google.com/search?q=%E7%B6%AD%E4%BB%96%E5%91%BD%E7%99%BC%E6%B3%A1%E7%B2%89"
+      ]
+    ]
+  },
+  {
+    "id": "sb126",
+    "no": 126,
+    "video": "TqFv0omMtTY",
+    "at": 2956,
+    "episode": "S2 EP93",
+    "episodeTitle": "有鏡頭感的黑白切",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "同一份工作，也能換件事做",
+    "text": "平常坐辦公室做行銷的研愷，那天到店裡和同事討論事情，剛好有客人進來。他幫忙介紹空間，還做成了一筆生意。讓他開心的，還有能從平常的工作切換到另一件事。"
+  },
+  {
+    "id": "sb127",
+    "no": 127,
+    "video": "TqFv0omMtTY",
+    "at": 3266,
+    "episode": "S2 EP93",
+    "episodeTitle": "有鏡頭感的黑白切",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "動畫",
+    "title": "看《光逝去的夏天》，聽爵士社練習的聲音",
+    "text": "第一集有個片段讓維維特別驚喜。校園裡的爵士社一開始練習，配樂就順著演奏聲接了進來，畫面再切到鄉間、稻田和腳踏車。他很喜歡導演讓聲音和畫面相接的方式。",
+    "links": [
+      [
+        "Netflix 動畫頁面",
+        "https://www.netflix.com/tw/title/81948057"
+      ]
+    ]
+  },
+  {
+    "id": "sb125",
+    "no": 125,
+    "video": "84A7K9qEOeU",
+    "at": 3276,
+    "episode": "S2 EP92",
+    "episodeTitle": "台灣性感",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "把自己也喜歡的東西送給別人",
+    "text": "研愷喜歡挑自己真的在用、也很喜歡的東西，在合適的時候送給對方。送出去很開心，後來收到對方的回饋，又開心一次。"
+  },
+  {
+    "id": "sb131",
+    "no": 131,
+    "video": "qBYwwIi-m-s",
+    "at": 2586,
+    "episode": "S2 EP91",
+    "episodeTitle": "銳利批評的巨嬰",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "把下班走去捷運站的路，走成一場電影",
+    "text": "那天加班收完場，研愷喝了活動剩的紅酒，戴上耳機慢慢走去捷運站。一路聽歌、唱歌、跳舞，覺得自己像在拍電影。他也說，自己有點擔心會太依賴喝酒。"
+  },
+  {
+    "id": "sb132",
+    "no": 132,
+    "video": "qBYwwIi-m-s",
+    "at": 2977,
+    "episode": "S2 EP91",
+    "episodeTitle": "銳利批評的巨嬰",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "這星期沒什麼快樂的事，也沒關係",
+    "text": "維維想了半天，找不到這星期有什麼快樂的事。於是他想問大家，能不能承認自己不快樂？他覺得，這一週就這樣過去也沒關係。"
+  },
+  {
+    "id": "sb133",
+    "no": 133,
+    "video": "J-6WQJmYMwE",
+    "at": 4755,
+    "episode": "S2 EP90",
+    "episodeTitle": "善良是不做金曲獎預測",
+    "name": "山姆 someshiit",
+    "byline": "饒舌創作歌手",
+    "jobs": [
+      "饒舌歌手",
+      "音樂人"
+    ],
+    "category": "休閒娛樂",
+    "title": "看《跟拍到你家》，想想自己還想走哪條路",
+    "text": "山姆喜歡看節目隔了幾年再去拜訪同一個人。有些人實現了當年的願望，有些人走到別處。這提醒他，努力往前走的同時，如果發現更想去的方向，轉彎也沒有背叛自己。",
+    "links": [
+      [
+        "東京電視台節目介紹",
+        "https://www.tv-tokyo.co.jp/home_ii/"
+      ]
+    ]
+  },
+  {
+    "id": "sb134",
+    "no": 134,
+    "video": "J-6WQJmYMwE",
+    "at": 4828,
+    "episode": "S2 EP90",
+    "episodeTitle": "善良是不做金曲獎預測",
+    "name": "山姆 someshiit",
+    "byline": "饒舌創作歌手",
+    "jobs": [
+      "饒舌歌手",
+      "音樂人"
+    ],
+    "category": "動畫",
+    "title": "重看《路人超能 100》，想想自己的超能力",
+    "text": "主角有驚人的超能力，心裡惦記的卻是自己不擅長運動，也不太會談戀愛。山姆重看時想到，我們會不會也常在別人稱讚時急著否認，只看見自己做不好的地方？",
+    "links": [
+      [
+        "Netflix 動畫頁面",
+        "https://www.netflix.com/tw/title/80179798"
+      ]
+    ]
+  },
+  {
+    "id": "sb128",
+    "no": 128,
+    "video": "y24qVMl-FRI",
+    "at": 3790,
+    "episode": "S2 EP89",
+    "episodeTitle": "儒家 Gen Z",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "工作再忙，也找一天走進劇場或美術館",
+    "text": "忙到很久沒看電影、看戲或逛展時，研愷會推自己一把，先走進去。好好看一件作品，或參加創作者的活動，對他來說都是充電的時間。"
+  },
+  {
+    "id": "sb129",
+    "no": 129,
+    "video": "y24qVMl-FRI",
+    "at": 3848,
+    "episode": "S2 EP89",
+    "episodeTitle": "儒家 Gen Z",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "早上自然醒了，就別勉強自己繼續睡",
+    "text": "有天鬧鐘沒響，維維九點就醒了，卻半夢半醒地躺到十一點。那天他整天昏昏的，才發現自己其實早就睡不著了。"
+  },
+  {
+    "id": "sb130",
+    "no": 130,
+    "video": "y24qVMl-FRI",
+    "at": 3927,
+    "episode": "S2 EP89",
+    "episodeTitle": "儒家 Gen Z",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "睡前把滑手機的時間留給書",
+    "text": "維維替自己定了一個習慣，每晚睡前都看一點書。這段時間不用滑手機，兩人聊著聊著還笑說，書才剛打開就想睡了。"
+  },
+  {
+    "id": "sb135",
+    "no": 135,
+    "video": "ChbovYssp00",
+    "at": 3889,
+    "episode": "S2 EP88",
+    "episodeTitle": "找硝子羊一起開會",
+    "name": "Sora",
+    "byline": "硝子羊團長、鼓手",
+    "jobs": [
+      "音樂人",
+      "鼓手"
+    ],
+    "category": "音樂",
+    "title": "聽硝子羊現場演到尾聲的〈妄〉",
+    "text": "Sora 喜歡〈妄〉強烈的歌德感，像把悲憤一次宣洩出來。硝子羊常把它排在演出後段，到了那一刻，台上的人把剩下的力氣全拿出來。",
+    "links": [
+      [
+        "硝子羊的街聲頁面",
+        "https://streetvoice.com/ShoutGoat/"
+      ]
+    ]
+  },
+  {
+    "id": "sb136",
+    "no": 136,
+    "video": "ChbovYssp00",
+    "at": 3927,
+    "episode": "S2 EP88",
+    "episodeTitle": "找硝子羊一起開會",
+    "name": "Sora",
+    "byline": "硝子羊團長、鼓手",
+    "jobs": [
+      "音樂人",
+      "鼓手"
+    ],
+    "category": "音樂",
+    "title": "聽天空爆炸的〈The Only Moment We Were Alone〉",
+    "text": "Sora 聽 Explosions in the Sky 這首曲子，像一個人來到太空。對眼前的世界充滿好奇，想再往前探索，同時又清楚感覺到自己的孤單。",
+    "links": [
+      [
+        "樂團官方曲目",
+        "https://explosionsinthesky.com/disco/the-earth.php"
+      ]
+    ]
+  },
+  {
+    "id": "sb137",
+    "no": 137,
+    "video": "ChbovYssp00",
+    "at": 3963,
+    "episode": "S2 EP88",
+    "episodeTitle": "找硝子羊一起開會",
+    "name": "Alan",
+    "byline": "硝子羊吉他手、吉他老師",
+    "jobs": [
+      "音樂人",
+      "吉他手",
+      "吉他老師"
+    ],
+    "category": "音樂",
+    "title": "聽聽硝子羊的〈鉛息〉",
+    "text": "從自己團裡的作品挑一首，Alan 選了〈鉛息〉。他覺得這首的旋律和做法很特別，拿給朋友聽，朋友也說很少聽到這樣的音樂。",
+    "links": [
+      [
+        "硝子羊作品列表",
+        "https://music.apple.com/us/artist/verrisca/1789504137"
+      ]
+    ]
+  },
+  {
+    "id": "sb138",
+    "no": 138,
+    "video": "ChbovYssp00",
+    "at": 3989,
+    "episode": "S2 EP88",
+    "episodeTitle": "找硝子羊一起開會",
+    "name": "Alan",
+    "byline": "硝子羊吉他手、吉他老師",
+    "jobs": [
+      "音樂人",
+      "吉他手",
+      "吉他老師"
+    ],
+    "category": "音樂",
+    "title": "把 Totorro 的《Home Alone》整張聽完",
+    "text": "Alan 喜歡 Totorro 把數學搖滾和後搖滾放在一起，各種音色都聽得很清楚。要他挑一首，他乾脆推薦自己最早聽到的那張《Home Alone》，每一首都喜歡。",
+    "links": [
+      [
+        "樂團專輯頁面",
+        "https://totorro.bandcamp.com/album/home-alone"
       ]
     ]
   },
