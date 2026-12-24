@@ -2495,6 +2495,44 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb177",
+    "no": 177,
+    "video": "Ygq3wf__Glw",
+    "at": 3513,
+    "episode": "S2 EP96",
+    "episodeTitle": "你說，光州到底有什麼？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "走進展覽，重新認識臺灣的歷史",
+    "text": "研愷為了看展，當天來回臺南。最讓他開心的是在常設展裡，看到以前念課本沒什麼感覺的臺灣歷史，竟然可以講得這麼有趣。"
+  },
+  {
+    "id": "sb178",
+    "no": 178,
+    "video": "Ygq3wf__Glw",
+    "at": 3662,
+    "episode": "S2 EP96",
+    "episodeTitle": "你說，光州到底有什麼？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "逛街散步",
+    "title": "戴耳機開適應性模式，走走光州的街道",
+    "text": "維維在光州散步時試了 AirPods Pro 2 的適應性模式。他覺得路上的汽機車聲小了許多，走著走著就愛上了散步。",
+    "links": [
+      [
+        "Apple 的適應性音訊說明",
+        "https://support.apple.com/zh-tw/104979"
+      ]
+    ]
+  },
+  {
     "id": "sb122",
     "no": 122,
     "video": "AyGBqNKi6Q8",
@@ -2924,6 +2962,50 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb175",
+    "no": 175,
+    "video": "WXgku6hc66E",
+    "at": 2751,
+    "episode": "S2 EP86",
+    "episodeTitle": "選擇性聊天",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "人際關係",
+    "title": "為家人做一件平常不肯做的事",
+    "text": "研愷很討厭排隊，卻為了幫出國的哥哥買臺灣帝雉布偶，排了三個小時。他覺得那天過得比想像中快，事後還會偶爾想起這件事。",
+    "links": [
+      [
+        "森林市集的帝雉布偶介紹",
+        "https://www.marieclaire.com.tw/lifestyle/whats-hot/85300"
+      ]
+    ]
+  },
+  {
+    "id": "sb176",
+    "no": 176,
+    "video": "WXgku6hc66E",
+    "at": 2934,
+    "episode": "S2 EP86",
+    "episodeTitle": "選擇性聊天",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "看吊車大王胡漢龑的影片",
+    "text": "做影像的維維很愛看吊車大王的影片。讓他開心的還有那些自己從沒想過的影像處理方式。",
+    "links": [
+      [
+        "在 YouTube 找吊車大王的影片",
+        "https://www.youtube.com/results?search_query=吊車大王+胡漢龑"
+      ]
+    ]
+  },
+  {
     "id": "sb154",
     "no": 154,
     "video": "vqQQ7vCnfvs",
@@ -3124,6 +3206,38 @@ window.SB_TIPS = [
     ]
   },
   {
+    "id": "sb173",
+    "no": 173,
+    "video": "zZpMZPk76Gw",
+    "at": 3059,
+    "episode": "S2 EP80",
+    "episodeTitle": "影像哲學大戰外星人",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "花了一筆冤枉錢，就當繳了學費",
+    "text": "研愷吃完一頓很貴的燒肉，心裡反而空空的。後來他把這頓飯當成上了一課，至少下次花錢前，會更清楚自己想要什麼。"
+  },
+  {
+    "id": "sb174",
+    "no": 174,
+    "video": "zZpMZPk76Gw",
+    "at": 3387,
+    "episode": "S2 EP80",
+    "episodeTitle": "影像哲學大戰外星人",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "把房間改成坐下來就想看書的地方",
+    "text": "維維大改房間，替自己留了一個看書的角落。手有地方靠，光從對的方向照過來，旁邊還能放杯咖啡或茶。以前很難開始的閱讀，就這樣變容易了。"
+  },
+  {
     "id": "sb149",
     "no": 149,
     "video": "yOuvr-J5jew",
@@ -3167,6 +3281,150 @@ window.SB_TIPS = [
       [
         "在 Spotify 搜尋 Sleeping Music",
         "https://open.spotify.com/search/Sleeping%20Music"
+      ]
+    ]
+  },
+  {
+    "id": "sb167",
+    "no": 167,
+    "video": "CUfIZ97ozdU",
+    "at": 1554,
+    "episode": "S2 EP78",
+    "episodeTitle": "你的永和豆漿 Tier List？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "初作早餐的貓王三明治",
+    "text": "培根、花生醬，再加上香蕉。研愷特別推薦這一味，兩人聊著聊著也發現，知道這三樣材料，在家就能試著做。",
+    "places": [
+      [
+        "初作早餐",
+        "初作早餐 台北市大同區塔城街57號"
+      ]
+    ]
+  },
+  {
+    "id": "sb168",
+    "no": 168,
+    "video": "CUfIZ97ozdU",
+    "at": 2106,
+    "episode": "S2 EP78",
+    "episodeTitle": "你的永和豆漿 Tier List？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "吃藏壽司，留點胃給霜淇淋",
+    "text": "維維去藏壽司一定會點這道甜點。他喜歡霜淇淋配黑糖漿、黃豆粉和紅豆泥，旁邊還有一塊炸麵團。",
+    "places": [
+      [
+        "藏壽司",
+        "藏壽司"
+      ]
+    ],
+    "links": [
+      [
+        "藏壽司台灣菜單",
+        "https://www.kurasushi.tw/products"
+      ]
+    ]
+  },
+  {
+    "id": "sb169",
+    "no": 169,
+    "video": "CUfIZ97ozdU",
+    "at": 3572,
+    "episode": "S2 EP78",
+    "episodeTitle": "你的永和豆漿 Tier List？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "木村屋的味噌小黃瓜和蒜炒雞胗",
+    "text": "維維在木村屋有兩樣心頭好。特別是蒜炒雞胗，他每次去都至少會點兩盤。",
+    "places": [
+      [
+        "木村屋居酒屋",
+        "木村屋居酒屋 台北市中山區林森北路133巷"
+      ]
+    ]
+  },
+  {
+    "id": "sb170",
+    "no": 170,
+    "video": "CUfIZ97ozdU",
+    "at": 3590,
+    "episode": "S2 EP78",
+    "episodeTitle": "你的永和豆漿 Tier List？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "在木村屋自己捲納豆手捲",
+    "text": "研愷喜歡把納豆、蛋和山藥等配料拌在一起，自己把海苔捲好，再一匙匙舀進去。他覺得這樣吃，納豆的味道淡了不少。",
+    "places": [
+      [
+        "木村屋居酒屋",
+        "木村屋居酒屋 台北市中山區林森北路133巷"
+      ]
+    ]
+  },
+  {
+    "id": "sb171",
+    "no": 171,
+    "video": "CUfIZ97ozdU",
+    "at": 3625,
+    "episode": "S2 EP78",
+    "episodeTitle": "你的永和豆漿 Tier List？",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "至誠居酒屋連鬚一起炸的小玉米",
+    "text": "讓研愷印象最深的是小玉米上還留著鬚，整支一起下鍋炸。端上桌時擺得漂亮，吃起來也很合他的胃口。",
+    "places": [
+      [
+        "至誠居酒屋",
+        "至誠居酒屋 台北市中山區天祥路42號"
+      ]
+    ]
+  },
+  {
+    "id": "sb172",
+    "no": 172,
+    "video": "CUfIZ97ozdU",
+    "at": 3645,
+    "episode": "S2 EP78",
+    "episodeTitle": "你的永和豆漿 Tier List？",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "至誠居酒屋的馬德里風生火腿薯條",
+    "text": "維維推薦炸馬鈴薯配上生火腿、蛋和起司。研愷還特別補充，這裡的馬鈴薯是帶皮切塊的。",
+    "places": [
+      [
+        "至誠居酒屋",
+        "至誠居酒屋 台北市中山區天祥路42號"
+      ]
+    ],
+    "links": [
+      [
+        "至誠居酒屋的料理照片",
+        "https://shisei-taipei.com/photo"
       ]
     ]
   },
@@ -3295,6 +3553,50 @@ window.SB_TIPS = [
     "text": ""
   },
   {
+    "id": "sb179",
+    "no": 179,
+    "video": "Py3Vwqm_lMM",
+    "at": 3347,
+    "episode": "S2 EP75",
+    "episodeTitle": "激戀500人",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "去看達康的表演",
+    "text": "這週輪到維維分享，他的答案很短。達康的表演很好看，想推薦大家去看。",
+    "links": [
+      [
+        "找達康的演出",
+        "https://www.google.com/search?q=達康.come+演出"
+      ]
+    ]
+  },
+  {
+    "id": "sb180",
+    "no": 180,
+    "video": "Py3Vwqm_lMM",
+    "at": 3351,
+    "episode": "S2 EP75",
+    "episodeTitle": "激戀500人",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "到中山的木村屋吃飯",
+    "text": "研愷提起中山這間居酒屋，維維馬上接出店名，兩人都喜歡。想去吃的話，記得先訂位。",
+    "places": [
+      [
+        "木村屋居酒屋",
+        "木村屋居酒屋 台北市中山區林森北路133巷"
+      ]
+    ]
+  },
+  {
     "id": "sb148",
     "no": 148,
     "video": "FqaPuIxcA1U",
@@ -3309,6 +3611,149 @@ window.SB_TIPS = [
     "category": "生活小事",
     "title": "寫下今年的事，留給以後的自己",
     "text": "過年時，研愷和家人把信和照片裝進時光膠囊，埋進種桂花的花盆裡。維維寫下自己最常想的五件事。研愷說，就從今年開始寫，放得越久越有味道。"
+  },
+  {
+    "id": "sb184",
+    "no": 184,
+    "video": "-YZ0ZZBz4XI",
+    "at": 4288,
+    "episode": "S2 EP73",
+    "episodeTitle": "口號滿天飛",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "學習",
+    "title": "早上戴上耳機，接著昨天的進度聽課",
+    "text": "以前挑有興趣的片段聽，維維現在早上起床就戴上耳機，跟著臺大開放式課程的進度，一堂接一堂聽哲學和美學。",
+    "links": [
+      [
+        "臺大開放式課程",
+        "https://ocw.aca.ntu.edu.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "sb185",
+    "no": 185,
+    "video": "-YZ0ZZBz4XI",
+    "at": 4370,
+    "episode": "S2 EP73",
+    "episodeTitle": "口號滿天飛",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "學習",
+    "title": "從囚徒困境再往下聽賽局理論",
+    "text": "聊到臺大開放式課程，研愷推薦他覺得很實用的賽局理論。他說，除了大家熟悉的囚徒困境，還有許多不同類型的賽局。",
+    "links": [
+      [
+        "臺大開放式課程",
+        "https://ocw.aca.ntu.edu.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "sb186",
+    "no": 186,
+    "video": "0qqDOkpEHwg",
+    "at": 3489,
+    "episode": "S2 EP72",
+    "episodeTitle": "3D的D，是睡眠量的低",
+    "name": "曾右任",
+    "byline": "3D 動畫創作者、Blender 講師",
+    "jobs": [
+      "動畫創作者",
+      "講師"
+    ],
+    "category": "生活小事",
+    "title": "工作到一半，跟桌上的小跳蛛對看",
+    "text": "右任養了一隻小跳蛛。長時間坐在電腦前工作，偶爾一抬眼，忽然跟桌上的小傢伙對上了眼，就讓他很開心。"
+  },
+  {
+    "id": "sb190",
+    "no": 190,
+    "video": "ox-Olqqmd9s",
+    "at": 3392,
+    "episode": "S2 EP69",
+    "episodeTitle": "天才鋼琴手需要洗碗嗎",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "累的時候，重看小時候愛看的陣內智則短劇",
+    "text": "維維工作辛苦的時候，一連看了幾個小時的陣內智則。他覺得便利商店那段最好笑，重看這些熟悉的短劇還讓他覺得很溫暖。",
+    "links": [
+      [
+        "吉本興業的陣內智則介紹",
+        "https://profile.yoshimoto.co.jp/talent/646"
+      ]
+    ]
+  },
+  {
+    "id": "sb192",
+    "no": 192,
+    "video": "QnBOdcNDoPY",
+    "at": 3040,
+    "episode": "S2 EP68",
+    "episodeTitle": "動物與上帝中間",
+    "name": "研愷、維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "讀讀 BIOS monthly 寫的標準鳥生活",
+    "text": "這次換研愷和維維當受訪者。維維說，能被這樣記錄下來，是這週、甚至這半年讓他特別快樂的事。研愷還提醒大家可以去看看照片。",
+    "links": [
+      [
+        "專訪標準鳥生活：讓我們來講幾句「好生活」的壞話",
+        "https://www.biosmonthly.com/article/11553"
+      ]
+    ]
+  },
+  {
+    "id": "sb181",
+    "no": 181,
+    "video": "-zSnZJswSP0",
+    "at": 3146,
+    "episode": "S2 EP67",
+    "episodeTitle": "我在片場住了一年",
+    "name": "林政勳",
+    "byline": "演員",
+    "jobs": [
+      "演員"
+    ],
+    "category": "人際關係",
+    "title": "帶媽媽出門，坐下來好好吃頓飯",
+    "text": "算一算，政勳已經有三年左右沒好好帶媽媽出遠門了。這週終於有機會和她一起出去，坐下來吃頓飯，就是他的快樂。"
+  },
+  {
+    "id": "sb187",
+    "no": 187,
+    "video": "Q5LeplanzAM",
+    "at": 3218,
+    "episode": "S2 EP66",
+    "episodeTitle": "如果我是周杰倫",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "休閒娛樂",
+    "title": "看看周杰倫怎麼拍《最偉大的作品》",
+    "text": "維維一提起《最偉大的作品》，研愷也立刻贊成。兩人這次特別想推薦的是這支 MV 的幕後花絮。",
+    "links": [
+      [
+        "周杰倫分享 MV 創作歷程",
+        "https://www.youtube.com/watch?v=HES2zSyauaM"
+      ]
+    ]
   },
   {
     "id": "sb71",
@@ -3330,6 +3775,222 @@ window.SB_TIPS = [
       [
         "搜尋刺繡盤",
         "https://www.google.com/search?q=%E6%89%8B%E4%BD%9C%20%E5%88%BA%E7%B9%A1%E7%B9%83%E6%A1%86%20%E5%88%BA%E7%B9%A1%E7%9B%A4"
+      ]
+    ]
+  },
+  {
+    "id": "sb188",
+    "no": 188,
+    "video": "YFgR2vgWxas",
+    "at": 3583,
+    "episode": "S2 EP64",
+    "episodeTitle": "實體活動檢討會",
+    "name": "研愷、維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活小事",
+    "title": "在生日或喜歡的節日前後，放自己幾天假",
+    "text": "維維把買禮物的預算換算成可以休息的天數，研愷則很重視生日那三天假。兩人最後一起提議，挑個自己喜歡的節日，用放假來慶祝。"
+  },
+  {
+    "id": "sb191",
+    "no": 191,
+    "video": "cYfDvhJsqZo",
+    "at": 3593,
+    "episode": "S2 EP62",
+    "episodeTitle": "身心合一的地頭蛇",
+    "name": "邱承威",
+    "byline": "表演指導、表演老師、劇場創作者",
+    "jobs": [
+      "表演指導",
+      "表演老師",
+      "劇場創作者"
+    ],
+    "category": "生活小事",
+    "title": "聽節目的此刻，你坐得舒服嗎？",
+    "text": "承威說的「身心合一」，可以從小地方試試。研愷拿聽節目當例子，承威接著提醒，留意自己怎麼坐、聽到的聲音有多大，感受一下這些細節對自己的影響。"
+  },
+  {
+    "id": "sb193",
+    "no": 193,
+    "video": "GKzvnZLTk9U",
+    "at": 2705,
+    "episode": "S2 EP61",
+    "episodeTitle": "幽默研究所",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "日常習慣",
+    "title": "發現身體在慢慢改變",
+    "text": "研愷持續運動一陣子後，自己吃飯時也開始多留意吃些什麼，跟親友的聚餐照樣去。某天發現肚子好像小了一點，他說這種快樂來得很慢，卻感受得到。"
+  },
+  {
+    "id": "sb194",
+    "no": 194,
+    "video": "GKzvnZLTk9U",
+    "at": 2810,
+    "episode": "S2 EP61",
+    "episodeTitle": "幽默研究所",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "去嘉義的體育館海鮮碳烤吃油雞飯",
+    "text": "維維在這間熱炒店吃到鋪著雞腿肉的飯，帶著雞油和醬油香，讓他想起港式煲飯。他還注意到二樓有個像法國小餐廳的空間。",
+    "places": [
+      [
+        "體育館海鮮碳烤",
+        "體育館海鮮碳烤 嘉義市東區垂楊路34號"
+      ]
+    ]
+  },
+  {
+    "id": "sb195",
+    "no": 195,
+    "video": "GKzvnZLTk9U",
+    "at": 2884,
+    "episode": "S2 EP61",
+    "episodeTitle": "幽默研究所",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "嘉義車站附近的秉森酒室",
+    "text": "聊到去嘉義出差，維維第一間想到的酒吧就是秉森。他說自己每次到嘉義，幾乎都會去這裡。",
+    "places": [
+      [
+        "秉森酒室",
+        "秉森酒室 嘉義市西區林森西路528號"
+      ]
+    ],
+    "links": [
+      [
+        "秉森酒室官網",
+        "https://www.bar-bingsen.com/"
+      ]
+    ]
+  },
+  {
+    "id": "sb196",
+    "no": 196,
+    "video": "GKzvnZLTk9U",
+    "at": 2907,
+    "episode": "S2 EP61",
+    "episodeTitle": "幽默研究所",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "朋友帶路才認識的 Bar Door to Dream",
+    "text": "維維記得，朋友第一次帶他去的時候，這家酒吧還開在嘉義的巷子裡。後來搬了家、換了裝潢，熟悉的調酒師還在，酒也好喝。",
+    "places": [
+      [
+        "Bar Door to Dream",
+        "Bar Door to Dream 嘉義市"
+      ]
+    ]
+  },
+  {
+    "id": "sb197",
+    "no": 197,
+    "video": "GKzvnZLTk9U",
+    "at": 2924,
+    "episode": "S2 EP61",
+    "episodeTitle": "幽默研究所",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "餐廳小吃",
+    "title": "讓維維驚豔的嘉義斗酒布丁",
+    "text": "嘉義的斗酒讓維維最驚喜的是布丁。焦糖微苦，配上布丁的口感和一點酒香，讓原本想吃提拉米蘇的他念念不忘。當時甜點會輪替，想吃可以先問店家。",
+    "places": [
+      [
+        "斗酒 BAR DOUJIOU",
+        "斗酒 BAR DOUJIOU 嘉義市東區成仁街82號"
+      ]
+    ]
+  },
+  {
+    "id": "sb182",
+    "no": 182,
+    "video": "2c2JHUud6MM",
+    "at": 3921,
+    "episode": "S2 EP60",
+    "episodeTitle": "巨嬰登山",
+    "name": "研愷",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "電影",
+    "title": "一個人去看《雪水消融的季節》",
+    "text": "那天心情不好，研愷獨自走進戲院。導演選的題材和拍法都讓他很震撼。他說，前半段就算看得有點不耐煩，心裡的疑問也會在看完後解開。",
+    "links": [
+      [
+        "台灣紀錄片資料庫的作品介紹",
+        "https://docs.tfai.org.tw/zh-hant/film/7028"
+      ]
+    ]
+  },
+  {
+    "id": "sb183",
+    "no": 183,
+    "video": "2c2JHUud6MM",
+    "at": 4140,
+    "episode": "S2 EP60",
+    "episodeTitle": "巨嬰登山",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "生活用品",
+    "title": "爬山前，替自己挑一件好一點的雨衣",
+    "text": "去松蘿湖那趟，維維淋得渾身濕，實在太不舒服。回來後他特別想分享的，就是買件好一點的雨衣。",
+    "links": [
+      [
+        "查找登山雨衣",
+        "https://www.google.com/search?q=登山雨衣"
+      ]
+    ]
+  },
+  {
+    "id": "sb189",
+    "no": 189,
+    "video": "51rN2gpCqFk",
+    "at": 3479,
+    "episode": "S2 EP59",
+    "episodeTitle": "時事挖挖哇",
+    "name": "維維",
+    "byline": "標準鳥生活主持人",
+    "jobs": [
+      "主持人"
+    ],
+    "category": "藝文活動",
+    "title": "到台北藍調聽爵士大樂團",
+    "text": "維維在師大附近的 Blue Note 聽了大樂團。平常台上可能只有一支小號，這回卻是一整排，還有指揮。他特別推薦當時每月首週六的演出，下半場還有樂手輪流上台即興。",
+    "places": [
+      [
+        "台北藍調 Blue Note Taipei",
+        "台北藍調 台北市大安區羅斯福路三段171號4樓"
+      ]
+    ],
+    "links": [
+      [
+        "查詢近期演出",
+        "https://www.bluenotetaipei.com/shows"
       ]
     ]
   },
