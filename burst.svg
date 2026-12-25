@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 650" fill="#fff6db">
+  <defs>
+    <path id="spark" d="M0-33 Q4-4 24 0 Q4 4 0 33 Q-4 4-24 0 Q-4-4 0-33"/>
+    <pattern id="dots" width="7" height="7" patternTransform="rotate(20)" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1.4" fill="#c94512"/>
+    </pattern>
+  </defs>
+  <path d="M7 341Q154 311 23 152Q213 257 128 29Q279 187 295 8Q360 153 468 9Q445 164 631 31Q562 192 780 106Q643 253 816 249Q676 329 814 398Q654 362 786 556Q642 448 640 616Q570 511 479 647Q439 538 359 621Q327 518 168 645Q224 482 35 574Q187 426 0 462Q154 371 7 341Z"/>
+  <path fill="#ffac42" d="M67 308Q203 306 119 166Q239 242 217 84Q323 196 369 60Q410 199 542 72Q512 194 715 156Q575 276 773 311Q632 369 769 459Q606 419 704 568Q563 473 543 600Q449 508 387 610Q326 514 249 582Q286 470 72 533Q207 423 47 417Q194 360 67 308Z"/>
+  <path fill="url(#dots)" opacity=".4" d="M103 344L208 195L371 154L493 111L696 183L732 379L633 473L533 537L406 515L282 548L95 473Z"/>
+  <g fill="#17150f">
+    <use href="#spark" transform="translate(82 374) rotate(-11) scale(1.25)"/>
+    <use href="#spark" transform="translate(745 210) rotate(9) scale(1.14)"/>
+    <use href="#spark" transform="translate(702 134) rotate(-6) scale(.55)"/>
+    <use href="#spark" transform="translate(131 426) scale(.5)"/>
+    <path d="M381 134L352 89L369 82L391 130ZM406 114L407 46L430 49L415 115ZM427 131L456 79L471 91L435 134Z"/>
+    <path d="M100 258L29 233L37 218L103 252ZM95 275L52 278L54 267L95 270ZM723 394L790 362L796 381L726 400ZM726 414L776 418L771 431L725 420Z"/>
+  </g>
+  <use href="#spark" transform="translate(72 108) rotate(-5) scale(.88)"/>
+  <use href="#spark" transform="translate(785 473) rotate(10) scale(.76)"/>
+</svg>

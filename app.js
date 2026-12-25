@@ -15,7 +15,7 @@
     search:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
     pin:'<path d="M19.5 10C19.5 16 12 22 12 22S4.5 16 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/>',
     user:'<circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 7 0 0 1 16 0v1Z"/>',
-    dice:'<g transform="rotate(-13 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.1M16 16h.1M8 16h.1M16 8h.1M12 12h.1" stroke-width="3"/></g>',
+    dice:'<g transform="rotate(-14 12 12)"><rect x="2.5" y="2.5" width="19" height="19" rx="4" fill="currentColor" stroke="none"/><path d="M7.6 7.6h.1m8.7 8.8h.1M7.6 16.4h.1m8.7-8.8h.1M12 12h.1" stroke="var(--ink)" stroke-width="3.2"/></g>',
     stack:'<path d="M3 8 12 3 21 8 12 13ZM3 12l9 5 9-5M3 16l9 5 9-5"/>'
   };
   const icon = name => '<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">'+icons[name]+'</svg>';
@@ -66,13 +66,13 @@
     const links = (t.places||[]).map(([name,q])=>'<a class="related" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(q)+'">'+icon('pin')+escape(name)+icon('out')+'</a>').join('')+
       (t.links||[]).map(([name,url])=>'<a class="related" target="_blank" rel="noopener noreferrer" href="'+escape(url)+'">'+escape(name)+icon('out')+'</a>').join('');
     return `<article class="ticket ${hero?'picked':''}">
-      <div class="ticket-head"><span class="number">TIP N° ${no}</span><span class="tag">${escape(t.category)}</span>
+      <div class="ticket-head"><span class="tag">${escape(t.category)}</span><span class="number">TIP NO. ${no}</span>
       <button type="button" data-save="${t.id}" aria-label="加入收藏">${icon('save')}</button></div>
       <div class="tip-body"><h2>${escape(t.title)}</h2>
       ${t.category==='書籍'?'':'<p>'+escape(t.text)+'</p>'}
       ${links?'<div class="places">'+links+'</div>':''}</div>
       <div class="speaker"><b>${escape(t.name)}</b><span>${escape(t.byline)}</span></div>
-      <div class="cut"></div>
+      <div class="cut" aria-hidden="true"></div>
       <div class="episode"><b>${escape(t.episode)}</b><span>${escape(t.episodeTitle)}</span></div>
       <a class="listen" href="${href}" target="_blank" rel="noopener noreferrer">${icon('play')}想要聽原檔<time>${clock(t.at)}</time>${icon('out')}</a>
     </article>`;
@@ -87,8 +87,13 @@
   function draw(){
     main.innerHTML=`<section class="draw">
       <div class="machine">
-        <h1>快樂 <span>Tips</span></h1>
-        <img src="mascot.svg" alt="戴著飲料帽的標準鳥生活吉祥物" width="470" height="324">
+        <div class="poster">
+          <div class="cast" aria-hidden="true">
+            <img class="kai" fetchpriority="high" src="kai.webp" width="960" height="960" alt="">
+            <img class="wei" fetchpriority="high" src="wei.webp" width="960" height="960" alt="">
+          </div>
+          <h1>快樂 <span>Tips</span></h1>
+        </div>
         <button id="roll" type="button">${icon('dice')}抽一個快樂 Tips</button>
       </div>
       <div class="ticket-wrap"><div id="drawn" aria-live="polite" aria-atomic="true"></div></div>
@@ -96,9 +101,12 @@
     if(current)$('#drawn').innerHTML=card(current,true);else choose();
     $('#roll').onclick=()=>{
       choose();
-      const img=$('.machine img');
-      if(!matchMedia('(prefers-reduced-motion: reduce)').matches && img.animate)
-        img.animate([{transform:'rotate(0)'},{transform:'translateY(-10px) rotate(7deg)'},{transform:'rotate(-4deg)'},{transform:'rotate(0)'}],{duration:420});
+      if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+        document.querySelectorAll('.cast img').forEach((img,i)=>{
+          img.getAnimations().forEach(a=>a.cancel());
+          img.animate([{translate:'0 0'},{translate:'0 -6%',rotate:(i?4:-4)+'deg',offset:.4},{translate:'0 0'}],
+            {duration:340,delay:i*55,easing:'ease-out'});
+        });
     };
   }
   const defaults=()=>({q:'',category:'',job:'',only:false});
@@ -115,7 +123,7 @@
   function library(){
     const options=(values,v)=>[...new Set(values)].map(s=>'<option '+(v===s?'selected':'')+'>'+escape(s)+'</option>').join('');
     main.innerHTML=`<section class="library">
-      <div class="lib-top"><h1>翻找 Tips</h1><span id="found" aria-live="polite"></span></div>
+      <div class="lib-top mast"><h1>翻找 <i>Tips</i></h1><span id="found" aria-live="polite"></span><img src="wei.webp" width="960" height="960" alt=""></div>
       <div class="tools">
         <label class="search">${icon('search')}<input type="search" placeholder="找人名、集數或關鍵字" aria-label="搜尋 Tips" id="query" value="${escape(filter.q)}"></label>
         <label><span>分享者職業</span><select id="job"><option value="">全部職業</option>${options(tips.flatMap(t=>t.jobs),filter.job)}</select></label>

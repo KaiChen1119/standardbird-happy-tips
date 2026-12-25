@@ -1,8 +1,11 @@
 const prefix='sb-happy-tips-';
-const cacheId=prefix+'v1';
-const files=['./','index.html','style.css','app.js','goals.css','goals.js','logo.jpg','mascot.svg','tips.js','manifest.webmanifest'];
+const cacheId=prefix+'v2-print';
+const files=['./','index.html','style.css','app.js','goals.css','goals.js','logo.jpg','kai.webp','wei.webp',
+  'bird-heavy.woff2','burst.svg','grain.png','tips.js','manifest.webmanifest'];
 const urls=new Set(files.map(f=>new URL(f,self.registration.scope).href));
-self.addEventListener('install',ev=>ev.waitUntil(caches.open(cacheId).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
+self.addEventListener('install',ev=>ev.waitUntil(caches.open(cacheId)
+  .then(c=>c.addAll(files.map(f=>new Request(new URL(f,self.registration.scope),{cache:'reload'}))))
+  .then(()=>self.skipWaiting())));
 self.addEventListener('activate',ev=>ev.waitUntil((async()=>{
   for(const id of await caches.keys())if(id.startsWith(prefix)&&id!==cacheId)await caches.delete(id);
   await self.clients.claim();

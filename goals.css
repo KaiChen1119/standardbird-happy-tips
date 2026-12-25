@@ -3,7 +3,7 @@
   --g-orange: var(--orange, #ff6923);
   --g-paper: var(--paper, #fffaf0);
   --g-line: color-mix(in srgb, var(--g-ink) 25%, transparent);
-  max-width: 1040px;
+  max-width: 1100px;
   margin-inline: auto;
   color: var(--g-ink);
   text-align: left;
@@ -14,7 +14,6 @@
 .goals *, .goals *::before, .goals *::after { box-sizing: border-box; min-width: 0; }
 .goals :is(h1, h2, h3, p) { margin: 0; color: inherit; }
 .goals :is(h1, h2, h3) { line-height: 1.25; font-weight: 900; letter-spacing: -.035em; }
-.goals h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
 .goals h2 { font-size: clamp(1.28rem, 3.6vw, 1.6rem); }
 .goals h3 { font-size: 1.12rem; }
 .goals .g-heading, .goals .g-bar, .goals .g-date, .goals .g-backup {
@@ -23,21 +22,21 @@
   justify-content: space-between;
   gap: 12px;
 }
-.goals .g-heading { margin-bottom: clamp(18px, 4vw, 30px); }
-.goals .g-heading p { margin-top: 6px; font-size: clamp(.9rem, 2.3vw, 1.05rem); }
-.goals .g-flag { flex: none; width: clamp(76px, 22%, 150px); height: auto; }
+.goals .g-heading h1 { width: fit-content; margin-inline-start: .11em; line-height: 1.12; }
+.goals .g-heading p { margin: 14px 0 0 7px; font-size: 1rem; font-weight: 700; line-height: 1.45; }
+.goals .g-heading img { transform: rotate(5deg); }
 .goals :is(button, input, textarea, select) {
   color: inherit;
   background: transparent;
   font: inherit;
   min-height: 44px;
   border: 0;
-  border-radius: 10px;
+  border-radius: 0;
   letter-spacing: normal;
 }
 .goals :is(button, select, input[type="date"]) { cursor: pointer; }
 .goals :is(button, input, select, textarea):focus-visible { outline: 3px solid var(--g-ink); outline-offset: 3px; }
-.goals button { padding: 9px 12px; font-weight: 750; font-size: .94rem; line-height: 1.4; }
+.goals button { padding: 9px 12px; font: 900 .94rem/1.4 var(--heavy); }
 .goals button:active { transform: translateY(1px); }
 .goals :is(input:not([hidden]), textarea, select) {
   display: block;
@@ -64,10 +63,9 @@
 .goals .g-danger { color: #952c16; margin-inline-start: auto; }
 .goals .g-note { font-size: .88rem; line-height: 1.6; color: #524e45; }
 .goals .g-card {
-  background: var(--g-paper);
+  background: #fffcf1;
   padding: clamp(16px, 4vw, 30px);
   border: 2px solid var(--g-ink);
-  border-radius: 17px;
   box-shadow: 4px 4px 0 var(--g-ink);
   margin-right: 4px;
 }
@@ -77,12 +75,12 @@
 .goals .g-presets button { border: 1.5px solid var(--g-ink); font-size: clamp(.82rem, 3vw, 1rem); padding: 6px 2px; }
 .goals .g-presets button[aria-pressed="true"] { color: var(--g-paper); background: var(--g-ink); }
 .goals .g-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
-.goals .g-bar { margin-bottom: 20px; gap: 10px; }
+.goals .g-bar { padding: 16px; background: var(--ink); margin-bottom: 26px; gap: 10px; }
 .goals .g-bar button { flex: none; padding-inline: 12px; }
 .goals .g-bar select { text-overflow: ellipsis; font-weight: 700; background: var(--g-paper); border-width: 2px; }
 .goals .g-tag, .goals .g-alert, .goals #g-message:not(:empty) {
   background: var(--g-orange);
-  border-radius: 6px;
+  border-radius: 0;
   display: inline-block;
   font-weight: 850;
   font-size: .92rem;
@@ -93,7 +91,7 @@
 .goals #g-message.g-error { background: #ffddce; color: #792310; }
 .goals .g-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start; }
 .goals .g-plan h2 { margin-block: 12px 6px; }
-.goals progress { display: block; appearance: none; width: 100%; height: 12px; margin-block: 12px; border: 1.5px solid var(--g-ink); background: #fffefa; border-radius: 10px; overflow: hidden; }
+.goals progress { display: block; appearance: none; width: 100%; height: 12px; margin-block: 12px; border: 1.5px solid var(--g-ink); background: #fffefa; border-radius: 0; overflow: hidden; }
 .goals progress::-webkit-progress-bar { background: #fffefa; }
 .goals progress::-webkit-progress-value { background: var(--g-orange); }
 .goals progress::-moz-progress-bar { background: var(--g-orange); }
@@ -128,8 +126,20 @@
 .goals .g-backup .g-actions { margin: 0; gap: 18px; }
 .goals .g-backup input[hidden] { display: none; }
 @media (hover: hover) {
-  .goals button:hover { background-color: #ffdfb7; }
-  .goals button.g-primary:hover, .goals button[data-act="add"]:hover { color: var(--g-paper); background-color: var(--g-ink); }
+  .goals button:hover:not([aria-pressed="true"]) { background-color: #ffdfb7; }
+  .goals button.g-primary:hover:not([aria-pressed]) { color: var(--g-paper); background-color: var(--g-ink); }
+}
+@media (max-width: 820px) {
+  body[data-screen="goals"]::before { height: 244px; }
+  .goals .g-bar { padding: 10px; margin-bottom: 18px; gap: 6px; }
+  .goals .g-bar button { padding-inline: 8px; }
+  .goals .g-heading p { font-size: 14px; margin-top: 8px; }
+}
+@media (max-width: 500px) {
+  .goals .g-heading p span { display: block; }
+  .goals .g-heading h1 { font-size: clamp(34px, 10vw, 42px); }
+  .goals .g-bar select { padding-inline: 6px; }
+  .goals .g-editor .g-primary:only-child { width: 100%; }
 }
 @media (max-width: 360px) {
   .goals .g-presets { grid-template-columns: repeat(2, 1fr); }

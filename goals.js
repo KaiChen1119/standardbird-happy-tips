@@ -98,16 +98,6 @@
       .map(fold).join('\r\n');
   }
 
-  const flag = `<svg class="g-flag" viewBox="0 0 156 112" fill="none" stroke="currentColor" stroke-width="4"
-    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M6 96Q32 65 64 82Q93 55 146 94Z" fill="currentColor"/>
-    <path d="M70 79 56 12"/><path d="M56 16C87 -5 102 34 139 12L126 35L145 48C106 68 93 32 64 51Z" fill="var(--orange,#ff6923)"/>
-    <path d="m83 24 2 4m14 0 2 4m-15 3q10 12 18 2" stroke-width="3.5"/>
-    <path d="M15 45l16 6m-7-27 12 14m-24 26 17-3"/>
-    <path d="M122 99q-34-1-37-7t-18-8" stroke="var(--paper,#fffaf0)" stroke-width="3" stroke-dasharray="5 7"/>
-    <path d="M31 104h55m37 0h14" stroke-width="3"/>
-  </svg>`;
-
   function editor(goal) {
     const start = goal ? goal.start : today();
     const end = goal ? goal.end : addMonths(start, 3);
@@ -232,8 +222,8 @@
     function draw(message = '') {
       dirty = false;
       start = mode === 'edit' ? goal().start : today();
-      root.innerHTML = `<div class="g-heading"><div><h1>長期目標</h1>
-          <p>給自己一段時間，記下每天的小進步。</p></div>${flag}</div>
+      root.innerHTML = `<div class="g-heading mast"><div><h1>長期目標</h1>
+          <p>給自己一段時間，<span>記下每天的小進步。</span></p></div><img src="kai.webp" width="960" height="960" alt=""></div>
         <p id="g-message" role="status" aria-live="polite"></p>
         ${error ? '' : mode === 'journal' ? journal(goals, goal(), day, limit) : editor(mode === 'edit' ? goal() : null)}
         <footer class="g-backup"><p class="g-note">目標和日誌只存在這個瀏覽器。換機或清除資料前，記得下載備份並妥善保管。</p>
