@@ -183,7 +183,7 @@ dialog p{margin-top:10px;line-height:1.8}
  :root{--measure:min(91%,700px)}
  /* 卡片和導覽各占一列。只有上方內容能捲動，網址列後方也只會露出黑色底。 */
  :root,body{height:100%;overflow:hidden;overscroll-behavior:none;background:var(--ink)}
- body{height:100dvh;height:min(100dvh,var(--visible-height,100dvh));display:grid;grid-template:minmax(0,1fr) auto / minmax(0,1fr)}
+ body{top:var(--visible-top,0px);height:100dvh;height:min(100dvh,var(--visible-height,100dvh));display:grid;grid-template:minmax(0,1fr) auto / minmax(0,1fr)}
  body::after{position:absolute}
  /* 橘底常駐在捲動區外。切頁只換內容，不重建背景圖層。 */
  .stage{grid-area:1 / 1;min-height:0;background-color:var(--orange);background-image:repeating-conic-gradient(from 4deg at 50% min(29vh,252px),#de3a1340 0deg 10deg,transparent 10.1deg 20deg)}
@@ -199,6 +199,8 @@ dialog p{margin-top:10px;line-height:1.8}
    clip-path:polygon(0 0,100% 0,100% var(--band-edge),0 100%)
  }
  nav{grid-row:2;padding:6px max(2vw,8px) calc(6px + env(safe-area-inset-bottom));background:var(--ink);justify-content:space-evenly;gap:5px;color:var(--paper)}
+ body[data-keyboard] nav{padding-bottom:6px}
+ .goals textarea:focus{max-height:max(60px,calc(var(--visible-height,100dvh) - 105px))}
  .notice{position:absolute}
  .notice:not(:empty){position:absolute;bottom:calc(94px + env(safe-area-inset-bottom))}
  nav a{font-size:13px;flex:1;max-width:200px;flex-direction:column;gap:4px;padding:5px 0;min-height:55px}

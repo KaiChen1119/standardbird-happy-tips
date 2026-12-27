@@ -8,23 +8,56 @@ import { readTips } from './data.js';
   const nav = $('nav');
   const mobile = matchMedia('(max-width:820px)');
   const visual = window.visualViewport;
-  // 保留同一份導覽與表單。手機導覽和可捲動區並列，桌機則放回頁首。
-  function syncHeight(){
-    if(mobile.matches && visual && Math.abs(visual.scale-1)<.01 && visual.height>0){
-      document.body.style.setProperty('--visible-height',visual.height+'px');
-    }else{
-      document.body.style.removeProperty('--visible-height');
+  const textField='#query, #g-title, #g-text';
+  // 鍵盤可能同時縮短並上推可見區域。導覽與內容一起對齊可見範圍。
+  let frame, settle;
+  function syncViewport(){
+    const body=document.body;
+    if(!mobile.matches || !visual || Math.abs(visual.scale-1)>=.01 || visual.height<=0){
+      body.style.removeProperty('--visible-height');
+      body.style.removeProperty('--visible-top');
+      body.removeAttribute('data-keyboard');
+      return;
     }
+    const hidden=document.documentElement.clientHeight-visual.height;
+    const top=Math.max(0,Math.min(hidden,visual.pageTop));
+    body.style.setProperty('--visible-height',visual.height+'px');
+    body.style.setProperty('--visible-top',top+'px');
+    const field=document.activeElement;
+    const typing=field?.matches(textField);
+    body.toggleAttribute('data-keyboard',typing && hidden>100);
+    if(!typing)return;
+    // 只移動內層捲動區，不把整張網頁捲出鍵盤上方。
+    const box=field.getBoundingClientRect(), area=viewport.getBoundingClientRect();
+    const margin=14;
+    if(box.bottom>area.bottom-margin) viewport.scrollTop+=box.bottom-area.bottom+margin;
+    else if(box.top<area.top+margin) viewport.scrollTop+=box.top-area.top-margin;
   }
+  function scheduleViewport(){
+    cancelAnimationFrame(frame);
+    frame=requestAnimationFrame(syncViewport);
+  }
+  function focusChanged(event){
+    if(!event.target.matches(textField))return;
+    scheduleViewport();
+    clearTimeout(settle);
+    settle=setTimeout(scheduleViewport,400);
+  }
+  // 保留同一份導覽與表單。手機導覽和可捲動區並列，桌機則放回頁首。
   function placeNav(){
     if(mobile.matches) document.body.prepend(nav);
     else $('#saved').before(nav);
-    syncHeight();
+    syncViewport();
   }
   placeNav();
   mobile.addEventListener('change',placeNav);
-  visual?.addEventListener('resize',syncHeight);
-  window.addEventListener('pageshow',syncHeight);
+  for(const target of [window,visual]){
+    target?.addEventListener('resize',scheduleViewport);
+    target?.addEventListener('scroll',scheduleViewport,{passive:true});
+  }
+  document.addEventListener('focusin',focusChanged);
+  document.addEventListener('focusout',focusChanged);
+  window.addEventListener('pageshow',scheduleViewport);
   const icons = {
     save:'<path d="M5.5 21V5Q5.5 3 8 3h8q2.5 0 2.5 2v16L12 16.8Z"/>',
     shuffle:'<path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 4.2-2.9m5.5-7.8Q16 6 18 6h3m-3-3 3 3-3 3"/>',

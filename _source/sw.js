@@ -1,10 +1,12 @@
 import { readTips } from './data.js';
-const prefix='sb-happy-tips-', version='6', cacheId=prefix+version;
+const prefix='sb-happy-tips-', version='7', cacheId=prefix+version;
 const absolute=path=>new URL(path,self.registration.scope).href;
 const home=absolute('./?v='+version), data=absolute('tips.js');
-const files=new Set([home,data,'style.css?v=6','app.js?v=6','goals.css?v=6','goals.js?v=6',
+const files=new Set([home,data,'style.css?v=7','app.js?v=7','goals.css?v=7','goals.js?v=7',
   'bird-ui.woff2','bird-heavy.woff2?v=6','bird-extra.woff2','grain.png?v=6','burst.svg',
   'kai-sm.webp','wei-sm.webp','mark.webp','manifest.webmanifest'].map(absolute));
+const previous=new Set([...files].filter(url=>/\.(js|css)\?v=\d+$/.test(url))
+  .map(url=>url.replace(/\d+$/,String(Number(version)-1))));
 const large=new Map([[absolute('logo.jpg'),absolute('mark.webp')], [absolute('kai.webp'),absolute('kai-sm.webp')],
   [absolute('wei.webp'),absolute('wei-sm.webp')]]);
 
@@ -12,11 +14,17 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheId);
   // 唯一的發行版本網址搭配瀏覽器已有的副本，避免安裝時再下載一次。
   await cache.addAll([...files].map(url=>new Request(url,{cache:'force-cache',redirect:'error'})));
+  // 若舊頁剛載入，仍須以舊版檔案通過完整性校驗。只沿用上一版已存的程式和樣式。
+  await Promise.all([...previous].map(async url=>{
+    const hit=await caches.match(url,{cacheName:prefix+(Number(version)-1)});
+    if(hit)await cache.put(url,hit);
+  }));
   await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
-  for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==cacheId)await caches.delete(key);
+  // 先接手頁面再清理，避免舊入口在切換時讀到新版樣式與程式。
   await self.clients.claim();
+  for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==cacheId)await caches.delete(key);
 })()));
 
 async function refresh(cache,url){
@@ -35,6 +43,10 @@ self.addEventListener('fetch',event=>{
   const page=req.mode==='navigate' && [absolute('./'),absolute('index.html')].includes(url.origin+url.pathname);
   if(page && url.search && (!/^\?v=\d+$/.test(url.search)||Number(url.searchParams.get('v'))>Number(version)))return;
   const key=page?home:url.href;
+  if(previous.has(key)){
+    event.respondWith(caches.match(key,{cacheName:cacheId}).then(hit=>hit||fetch(req)));
+    return;
+  }
   if(!files.has(key)&&!large.has(key))return;
   const cache=caches.open(cacheId);
   // 先顯示已收錄的卡片。只有節目資料會在相同程式版本下獨立更新。
