@@ -226,10 +226,11 @@
           <p>給自己一段時間，<span>記下每天的小進步。</span></p></div><img src="kai-sm.webp" width="576" height="576" alt=""></div>
         <p id="g-message" role="status" aria-live="polite"></p>
         ${error ? '' : mode === 'journal' ? journal(goals, goal(), day, limit) : editor(mode === 'edit' ? goal() : null)}
-        <footer class="g-backup"><p class="g-note">目標和日誌只存在這個瀏覽器。換機或清除資料前，記得下載備份並妥善保管。</p>
+        <footer class="g-backup"><p class="g-note">目標和日誌只存在這個瀏覽器。換機前請下載備份。檔案未加密，不含收藏，請妥善保管。</p>
           <div class="g-actions">
             ${raw != null ? `<button type="button" data-act="export">${error ? '匯出原檔' : '下載備份'}</button>` : ''}
             <button type="button" data-act="import">還原備份</button>
+            <button type="button" data-privacy>隱私與安全</button>
             <input id="g-file" type="file" accept=".json,application/json" hidden>
           </div></footer>`;
       if (!goals.length) $('[data-act="cancel"]')?.remove();

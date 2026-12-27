@@ -1,0 +1,32 @@
+name: Site safety
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'release/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: site-safety
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: 讀取版本
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: 核對公開檔案、內容限制與資源完整性
+        run: node _source/security-check.cjs
+      - name: 按鎖定檔安裝建置工具並重建比對
+        working-directory: _source
+        env:
+          PNPM: pnpm@10.33.0+sha512.10568bb4a6afb58c9eb3630da90cc9516417abebd3fabbe6739f0ae795728da1491e9db5a544c76ad8eb7570f5c4bb3d6c637b2cb41bfdcdb47fa823c8649319
+          COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+        run: |
+          corepack "$PNPM" install --frozen-lockfile --ignore-scripts
+          node build.cjs --check
+          corepack "$PNPM" audit --audit-level high

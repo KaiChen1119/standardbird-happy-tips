@@ -1,8 +1,8 @@
 import { readTips } from './data.js';
-const prefix='sb-happy-tips-', version='7', cacheId=prefix+version;
+const prefix='sb-happy-tips-', version='8', cacheId=prefix+version;
 const absolute=path=>new URL(path,self.registration.scope).href;
-const home=absolute('./?v='+version), data=absolute('tips.js');
-const files=new Set([home,data,'style.css?v=7','app.js?v=7','goals.css?v=7','goals.js?v=7',
+const home=absolute('./'), data=absolute('tips.js');
+const files=new Set([home,data,'style.css?v=8','app.js?v=8','goals.css?v=8','goals.js?v=8',
   'bird-ui.woff2','bird-heavy.woff2?v=6','bird-extra.woff2','grain.png?v=6','burst.svg',
   'kai-sm.webp','wei-sm.webp','mark.webp','manifest.webmanifest'].map(absolute));
 const previous=new Set([...files].filter(url=>/\.(js|css)\?v=\d+$/.test(url))
@@ -12,8 +12,8 @@ const large=new Map([[absolute('logo.jpg'),absolute('mark.webp')], [absolute('ka
 
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheId);
-  // 唯一的發行版本網址搭配瀏覽器已有的副本，避免安裝時再下載一次。
-  await cache.addAll([...files].map(url=>new Request(url,{cache:'force-cache',redirect:'error'})));
+  // 首頁始終使用原址。更新時向主機確認入口，其他資源沿用版本化檔案。
+  await cache.addAll([...files].map(url=>new Request(url,{cache:url===home?'no-cache':'force-cache',redirect:'error'})));
   // 若舊頁剛載入，仍須以舊版檔案通過完整性校驗。只沿用上一版已存的程式和樣式。
   await Promise.all([...previous].map(async url=>{
     const hit=await caches.match(url,{cacheName:prefix+(Number(version)-1)});

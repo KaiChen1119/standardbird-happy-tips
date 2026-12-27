@@ -15,10 +15,10 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="bird-ui.woff2">
   <link rel="preload" as="fetch" crossorigin href="tips.js">
-  <link rel="stylesheet" href="style.css?v=7" integrity="sha384-drDdDy5eIXjIRJ8JEM4162SeZxHIzAKZcwoNXUTmPXt/ebZFAPuaIPf2JrDG9pAV">
-  <link rel="stylesheet" href="goals.css?v=7" integrity="sha384-bzTC0kwB4W9Bqbj1n4ZFy8HBP0LQbEqGYPxMjwV+Cz5tOSUpTe9tOkr7h7Qpt6r2">
-  <script defer src="goals.js?v=7" integrity="sha384-MyZd8R3UEQGln3PYN4CSKu3Gcqo3nGZnieu3p3mC2q7fmjfl2jKSBnMvn3cXLhfl"></script>
-  <script defer src="app.js?v=7" integrity="sha384-7RbzkClPZ71/Ro5bW2ihI3fidkqasxYx8qNjsd8dU6ebZX07eiRxx5gzQML3bSBf"></script>
+  <link rel="stylesheet" href="style.css?v=8" integrity="sha384-L3GPTla4AZ//XLaO7S17AqhKZ/t0QAxuFucIqw7WDjz4v/MSLu5TIFZClSGOxSaJ">
+  <link rel="stylesheet" href="goals.css?v=8" integrity="sha384-bzTC0kwB4W9Bqbj1n4ZFy8HBP0LQbEqGYPxMjwV+Cz5tOSUpTe9tOkr7h7Qpt6r2">
+  <script defer src="goals.js?v=8" integrity="sha384-W7CrYW5JoRx6DVSeEyklu1cjRWqcGDS+xTO/YN+o56f0CQdTUvWuotOoLLOQBlDT"></script>
+  <script defer src="app.js?v=8" integrity="sha384-q60lw8WOtFWw0bcWem9qnBfKCr3Nayj/0LcD+lxbce3cvoAXgdHoQNa1YMlvJzeo"></script>
 </head>
 <body data-screen="draw">
   <div class="stage"><div class="viewport"><div class="page">
@@ -47,17 +47,36 @@
     </section>
   </main>
   <noscript>請開啟 JavaScript 來抽快樂 Tips、翻找收藏和記錄目標。</noscript>
-  <footer class="bottom"><a href="https://www.youtube.com/channel/UC1Rsg50mi_H1iGeJFkScXiQ" rel="noopener noreferrer" target="_blank" data-icon="play">標準鳥生活 Podcast</a><button type="button" id="about" data-icon="help">收錄與使用說明</button></footer>
+  <footer class="bottom">
+    <a href="https://www.youtube.com/channel/UC1Rsg50mi_H1iGeJFkScXiQ" rel="noopener noreferrer" target="_blank" data-icon="play">標準鳥生活 Podcast</a>
+    <button type="button" id="about" data-icon="help">使用說明</button>
+    <button type="button" id="privacy" data-privacy>隱私與安全</button>
+  </footer>
   </div></div></div>
   <div class="notice" role="status" aria-live="polite"></div>
   <dialog aria-labelledby="about-title">
-    <form method="dialog"><button value="close" aria-label="關閉" data-icon="close"></button></form>
-    <h2 id="about-title">收錄與使用說明</h2>
+    <form method="dialog"><h2 id="about-title">收錄與使用說明</h2><button value="close" aria-label="關閉" data-icon="close"></button></form>
+    <section id="guide">
     <p id="coverage"></p>
     <p>每張卡片是節目內容的摘要。按「想要聽原檔」會開啟官方 YouTube，從該段分享開始播放。地圖連結用來查找節目提及的地點，出發前記得確認營業資訊。</p>
     <h3>放到手機主畫面</h3>
     <p>用 Safari 開啟網站，從分享選單選「加入主畫面」。在 Android 的 Chrome，從選單選「加到主畫面」或「安裝應用程式」。</p>
     <h3>收藏與日誌</h3>
-    <p>只存於此裝置的瀏覽器，沒有帳號同步。請在常用的主畫面版本開始記錄。換機或清除資料前，先到長期目標頁匯出備份。若想關掉網站也收到提醒，請把目標加入行事曆並開啟通知。</p>
+    <p>請在常用的瀏覽器或主畫面版本開始記錄。收藏、目標和日誌不會跨裝置同步。換機或清除資料前，可先到「長期目標」下載目標與日誌的備份，收藏需另行記下。</p>
+    <p>若想關掉網站也收到提醒，請把目標加入行事曆並開啟通知。</p>
+    </section>
+    <section id="privacy-info" hidden>
+      <p class="privacy-summary">收藏、目標和日誌留在這個瀏覽器。《標準鳥生活》不會透過本站收到這些內容。</p>
+      <h3>誰可以看到？</h3>
+      <p>本站不需登入。存在瀏覽器裡的紀錄沒有另外加密或上鎖。共用同一個瀏覽器設定檔的人可能看到你的紀錄。請避免在共用裝置記錄私事，也別填入密碼或證件號碼。</p>
+      <h3>如何備份與刪除？</h3>
+      <p>換瀏覽器、換機、清除網站資料或結束無痕瀏覽，可能讓你找不到紀錄。本站無法代為復原。</p>
+      <p>「長期目標」的備份包含目標和日誌，<strong>不含收藏</strong>。備份是可直接閱讀的檔案，請妥善保管。只還原自己的備份，還原會取代現有目標和日誌。</p>
+      <p>點書籤可取消收藏。你可以刪除單篇日誌，或在「編輯目標」刪除目標和相關日誌。已下載的檔案與匯入的行事曆需另外刪除。</p>
+      <h3>哪些服務會收到資料？</h3>
+      <p>本站沒有加入廣告追蹤或訪客分析工具。瀏覽時，代管平台 GitHub Pages 會為了安全記錄 IP 位址。瀏覽器也會快取公開網頁與卡片，供離線使用。</p>
+      <p>開啟 YouTube、地圖或其他外部連結，會前往對方服務並傳送連結中的影片、地點或搜尋詞。匯入行事曆後，目標名稱與日期可能同步到你的行事曆帳號。</p>
+      <a class="privacy-link" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 隱私權聲明</a>
+    </section>
   </dialog>
 </body></html>
