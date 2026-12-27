@@ -1,6 +1,6 @@
 const prefix='sb-happy-tips-';
-const cacheId=prefix+'v4-split-nav';
-const files=['./','index.html','style.css?v=4','app.js?v=4','goals.css?v=4','goals.js?v=4','logo.jpg','kai.webp','wei.webp',
+const cacheId=prefix+'v5-mobile-fields';
+const files=['./','index.html','style.css?v=5','app.js?v=4','goals.css?v=5','goals.js?v=5','logo.jpg','kai.webp','wei.webp',
   'bird-heavy.woff2','burst.svg','grain.png','tips.js','manifest.webmanifest'];
 const urls=new Set(files.map(f=>new URL(f,self.registration.scope).href));
 self.addEventListener('install',ev=>ev.waitUntil(caches.open(cacheId)
@@ -14,7 +14,7 @@ self.addEventListener('fetch',ev=>{
   const req=ev.request;
   const url=new URL(req.url);
   url.hash='';
-  if(req.mode==='navigate'&&url.search==='?v=4')url.search='';
+  if(req.mode==='navigate'&&['?v=4','?v=5'].includes(url.search))url.search='';
   if(req.method!=='GET'||!urls.has(url.href))return;
   ev.respondWith((async()=>{
     const cache=await caches.open(cacheId);

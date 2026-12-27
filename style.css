@@ -183,10 +183,22 @@ dialog p{margin-top:10px;line-height:1.8}
  :root,body{height:100%;overflow:hidden;overscroll-behavior:none;background:var(--ink)}
  body{height:100dvh;height:min(100dvh,var(--visible-height,100dvh));display:grid;grid-template:minmax(0,1fr) auto / minmax(0,1fr)}
  body::after{position:absolute}
- .viewport{grid-row:1;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:8px;background:var(--orange)}
+ .viewport{grid-area:1 / 1;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:8px;background:var(--paper)}
  .page{min-height:100%}
- .page::before{background:repeating-conic-gradient(from 4deg at 50% min(29vh,252px),#de3a1340 0deg 10deg,transparent 10.1deg 20deg)}
- body:not([data-screen=draw]) .page::before{height:300px}
+ /* 放射紋與捲動區佔同一格，只有內容跟著手指移動。 */
+ body[data-screen=draw]::before{
+   content:"";grid-area:1 / 1;pointer-events:none;
+   background:repeating-conic-gradient(from 4deg at 50% min(29vh,252px),#de3a1340 0deg 10deg,transparent 10.1deg 20deg),var(--orange)
+ }
+ body[data-screen=draw] .viewport,body[data-screen=draw] .page{background:transparent}
+ body[data-screen=draw] .page::before{content:none}
+ /* 其他兩頁保留隨內容捲動的斜切頁首。向上多繪一個畫面，讓下拉回彈時紋路延續。 */
+ body:not([data-screen=draw]) .page::before{
+   --band-height:300px;--band-edge:calc(100% - var(--band-height) * .17);
+   top:-100vh;height:calc(100vh + var(--band-height));
+   background:repeating-conic-gradient(at 79% var(--band-edge),#ed52152b 0deg 10deg,transparent 10.1deg 20deg),var(--orange);
+   clip-path:polygon(0 0,100% 0,100% var(--band-edge),0 100%)
+ }
  nav{grid-row:2;padding:6px max(2vw,8px) calc(6px + env(safe-area-inset-bottom));background:var(--ink);justify-content:space-evenly;gap:5px;color:var(--paper)}
  .notice{position:absolute}
  .notice:not(:empty){position:absolute;bottom:calc(94px + env(safe-area-inset-bottom))}

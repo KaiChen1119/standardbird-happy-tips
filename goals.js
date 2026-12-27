@@ -112,7 +112,9 @@
           `<button type="button" data-months="${n}" aria-pressed="${end === (n ? addMonths(start,n) : null)}">${label}</button>`).join('')}
       </div>
       <label for="g-end">預計完成日</label>
-      <input id="g-end" name="end" type="date" min="${addMonths(start,3)}" value="${end || ''}" ${end ? 'required' : 'disabled'}>
+      <div class="g-end-field">
+        <input id="g-end" name="end" type="date" min="${addMonths(start,3)}" value="${end || ''}" ${end ? 'required' : 'disabled'}>
+      </div>
       <p class="g-note" id="g-hint">${hint(!!end)}</p>
       <div class="g-actions">
         <button class="g-primary" type="submit">${goal ? '儲存變更' : '建立目標'}</button>
