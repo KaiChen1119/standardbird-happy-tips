@@ -1,377 +1,133 @@
-(() => {
-  'use strict';
-
-  const key = 'standardbird.happytips.goals.v1';
-  const empty = () => ({ format: 'standardbird-goals', version: 1, goals: [] });
-  const pad = n => String(n).padStart(2, '0');
-  const iso = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
-  const today = () => {
-    const date = new Date();
-    return iso(date.getFullYear(), date.getMonth() + 1, date.getDate());
-  };
-  // Keep calendar dates independent of UTC offsets and daylight saving changes.
-  const serial = date => Date.parse(date + 'T00:00:00Z') / 86400000;
-  const lastDay = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate();
-  function addMonths(date, n) {
-    const [y, m, d] = date.split('-').map(Number);
-    const year = y + Math.floor((m - 1 + n) / 12);
-    const month = (m - 1 + n) % 12 + 1;
-    return iso(year, month, Math.min(d, lastDay(year, month)));
-  }
-  function validDate(date) {
-    if (typeof date !== 'string' || !/^[1-9]\d{3}-\d{2}-\d{2}$/.test(date)) return false;
-    const [y, m, d] = date.split('-').map(Number);
-    return m >= 1 && m <= 12 && d >= 1 && d <= lastDay(y, m);
-  }
-  const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
-  const validTitle = s => typeof s === 'string' && s.trim() && s.length <= 80 && !/[\u0000-\u001f\u007f]/.test(s);
-  const validEntry = s => typeof s === 'string' && s.trim() && s.length <= 5000;
-  const escape = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
-  const pretty = date => date.replaceAll('-', '/');
-
-  function validate(data) {
-    if (!object(data) || data.format !== 'standardbird-goals' || data.version !== 1 || !Array.isArray(data.goals)) throw Error();
-    const ids = new Set();
-    const now = today();
-    const clean = empty();
-    for (const g of data.goals) {
-      if (!object(g) || typeof g.id !== 'string' || !/^[a-f0-9]{32}$/.test(g.id) || ids.has(g.id)
-        || !validTitle(g.title) || !validDate(g.start) || g.start > now || typeof g.done !== 'boolean'
-        || (g.end !== null && (!validDate(g.end) || g.end < addMonths(g.start, 3))) || !object(g.entries)) throw Error();
-      ids.add(g.id);
-      const entries = {};
-      for (const [date, text] of Object.entries(g.entries)) {
-        if (!validDate(date) || date < g.start || date > now || !validEntry(text)) throw Error();
-        entries[date] = text;
-      }
-      clean.goals.push({ id: g.id, title: g.title, start: g.start, end: g.end, done: g.done, entries });
-    }
-    return clean;
-  }
-  const parse = raw => raw === null ? empty() : validate(JSON.parse(raw));
-  const uid = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('');
-  const remaining = g => g.end ? serial(g.end) - serial(today()) : Infinity;
-  const due = g => !g.done && remaining(g) <= 7;
-  const announceChange = () => window.dispatchEvent(new Event('goalschange'));
-  window.goalsDueCount = () => {
-    try { return parse(localStorage.getItem(key)).goals.filter(due).length; }
-    catch { return 0; }
-  };
-  function countdown(g) {
-    const days = remaining(g);
-    if (g.done) return '已完成';
-    if (!g.end) return '不設期限';
-    if (days < 0) return `已過期 ${-days} 天`;
-    return days === 0 ? '今天到期' : `剩 ${days} 天`;
-  }
-  function download(file, text, type) {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([text], { type: type + ';charset=utf-8' }));
-    a.download = file;
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
-  }
-
-  // RFC 5545 lines are folded at 75 octets, including continuation whitespace.
-  function calendar(g) {
-    const encoder = new TextEncoder();
-    function fold(line) {
-      let bytes = 0, result = '';
-      for (const c of line) {
-        const count = encoder.encode(c).length;
-        if (bytes + count > 75) { result += '\r\n '; bytes = 1; }
-        result += c;
-        bytes += count;
-      }
-      return result;
-    }
-    const title = g.title.replace(/[\\,;]/g, c => '\\' + c);
-    const date = g.end.replaceAll('-', '');
-    const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-    const alarm = trigger => ['BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:' + trigger, 'DESCRIPTION:長期目標提醒｜' + title, 'END:VALARM'];
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Standard Goblin Mode//Happy Tips//ZH-TW',
-      'BEGIN:VEVENT', 'UID:' + g.id + '@standardbird.local', 'DTSTAMP:' + stamp,
-      'DTSTART:' + date + 'T090000', 'DTEND:' + date + 'T093000', 'SUMMARY:目標到期｜' + title,
-      ...alarm('-P7D'), ...alarm('-P1D'), ...alarm('PT0S'), 'END:VEVENT', 'END:VCALENDAR', '']
-      .map(fold).join('\r\n');
-  }
-
-  function editor(goal) {
-    const start = goal ? goal.start : today();
-    const end = goal ? goal.end : addMonths(start, 3);
-    return `<form class="g-card g-editor" id="g-form" novalidate>
-      <h2>${goal ? '編輯目標' : '新增目標'}</h2>
+(()=>{(()=>{"use strict";let j="standardbird.happytips.goals.v1",O=()=>({format:"standardbird-goals",version:1,goals:[]}),B=t=>String(
+t).padStart(2,"0"),H=(t,e,i)=>`${t}-${B(e)}-${B(i)}`,g=()=>{let t=new Date;return H(t.getFullYear(),t.getMonth()+1,t.getDate())},
+E=t=>Date.parse(t+"T00:00:00Z")/864e5,Y=(t,e)=>new Date(Date.UTC(t,e,0)).getUTCDate();function h(t,e){let[i,s,n]=t.split(
+"-").map(Number),c=i+Math.floor((s-1+e)/12),p=(s-1+e)%12+1;return H(c,p,Math.min(n,Y(c,p)))}function T(t){if(typeof t!="\
+string"||!/^[1-9]\d{3}-\d{2}-\d{2}$/.test(t))return!1;let[e,i,s]=t.split("-").map(Number);return i>=1&&i<=12&&s>=1&&s<=Y(
+e,i)}let V=t=>t!==null&&typeof t=="object"&&!Array.isArray(t),J=t=>typeof t=="string"&&t.length<=80&&t.trim()&&!/[\u0000-\u001f\u007f]/.
+test(t),Z=t=>typeof t=="string"&&t.length<=5e3&&t.trim(),A=t=>String(t).replace(/[&<>"']/g,e=>({"&":"&amp;","<":"&lt;","\
+>":"&gt;",'"':"&quot;","'":"&#39;"})[e]),w=t=>t.replaceAll("-","/");function z(t){if(!V(t)||t.format!=="standardbird-goa\
+ls"||t.version!==1||!Array.isArray(t.goals))throw Error();let e=new Set,i=g(),s=O();for(let n of t.goals){if(!V(n)||typeof n.
+id!="string"||!/^[a-f0-9]{32}$/.test(n.id)||e.has(n.id)||!J(n.title)||!T(n.start)||n.start>i||typeof n.done!="boolean"||
+n.end!==null&&(!T(n.end)||n.end<h(n.start,3))||!V(n.entries))throw Error();e.add(n.id);for(let c of Object.keys(n.entries))
+if(!T(c)||c<n.start||c>i||!Z(n.entries[c]))throw Error();s.goals.push({id:n.id,title:n.title,start:n.start,end:n.end,done:n.
+done,entries:n.entries})}return s}let U=t=>t===null?O():z(JSON.parse(t)),rt=()=>Array.from(crypto.getRandomValues(new Uint8Array(
+16)),t=>t.toString(16).padStart(2,"0")).join(""),N=t=>t.end?E(t.end)-E(g()):1/0,q=t=>!t.done&&N(t)<=7,F=()=>window.dispatchEvent(
+new Event("goalschange"));window.goalsDueCount=()=>{try{return U(localStorage.getItem(j)).goals.filter(q).length}catch{return 0}};
+function W(t){let e=N(t);return t.done?"已完成":t.end?e<0?`已過期 ${-e} 天`:e===0?"今天到期":`剩 ${e} 天`:"\
+不設期限"}function K(t,e,i){let s=document.createElement("a");s.href=URL.createObjectURL(new Blob([e],{type:i+";char\
+set=utf-8"})),s.download=t,document.body.append(s),s.click(),s.remove(),setTimeout(()=>URL.revokeObjectURL(s.href),6e4)}
+function at(t){let e=new TextEncoder;function i(d){let m=0,l="";for(let $ of d){let u=e.encode($).length;m+u>75&&(l+=`\r
+ `,m=1),l+=$,m+=u}return l}let s=t.title.replace(/[\\,;]/g,d=>"\\"+d),n=t.end.replaceAll("-",""),c=new Date().toISOString().
+replace(/[-:]/g,"").replace(/\.\d{3}/,""),p=d=>["BEGIN:VALARM","ACTION:DISPLAY","TRIGGER:"+d,"DESCRIPTION:長期目標提醒｜"+
+s,"END:VALARM"];return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Standard Goblin Mode//Happy Tips//ZH-TW","BEGIN:VEVENT",
+"UID:"+t.id+"@standardbird.local","DTSTAMP:"+c,"DTSTART:"+n+"T090000","DTEND:"+n+"T093000","SUMMARY:目標到期｜"+s,...p(
+"-P7D"),...p("-P1D"),...p("PT0S"),"END:VEVENT","END:VCALENDAR",""].map(i).join(`\r
+`)}function ot(t){let e=t?t.start:g(),i=t?t.end:h(e,3);return`<form class="g-card g-editor" id="g-form" novalidate>
+      <h2>${t?"編輯目標":"新增目標"}</h2>
       <label for="g-title">想完成什麼事？</label>
-      <input id="g-title" name="title" maxlength="80" value="${escape(goal?.title || '')}" required
-        placeholder="例如，每週跑步兩次" autocomplete="off">
-      <p class="g-label">從 ${pretty(start)} 開始</p>
+      <input id="g-title" name="title" maxlength="80" value="${A(t?.title||"")}" required
+        placeholder="例如，每週跑步兩次" autocomplete="off" spellcheck="false">
+      <p class="g-label">從 ${w(e)} 開始</p>
       <div class="g-presets" role="group" aria-label="設定期限">
-        ${[[3,'3 個月'], [6,'6 個月'], [12,'1 年'], [0,'不設期限']].map(([n,label]) =>
-          `<button type="button" data-months="${n}" aria-pressed="${end === (n ? addMonths(start,n) : null)}">${label}</button>`).join('')}
+        ${[[3,"3 個月"],[6,"6 個月"],[12,"1 年"],[0,"不設期限"]].map(([s,n])=>`<button type="button" data-month\
+s="${s}" aria-pressed="${i===(s?h(e,s):null)}">${n}</button>`).join("")}
       </div>
       <label for="g-end">預計完成日</label>
       <div class="g-end-field">
-        <input id="g-end" name="end" type="date" min="${addMonths(start,3)}" value="${end || ''}" ${end ? 'required' : 'disabled'}>
+        <input id="g-end" name="end" type="date" min="${h(e,3)}" value="${i||""}" ${i?"required":"disabled"}>
       </div>
-      <p class="g-note" id="g-hint">${hint(!!end)}</p>
+      <p class="g-note" id="g-hint">${Q(!!i)}</p>
       <div class="g-actions">
-        <button class="g-primary" type="submit">${goal ? '儲存變更' : '建立目標'}</button>
+        <button class="g-primary" type="submit">${t?"儲存變更":"建立目標"}</button>
         <button type="button" data-act="cancel">取消</button>
-        ${goal ? '<button type="button" class="g-danger" data-act="delete">刪除目標</button>' : ''}
-      </div></form>`;
-  }
-  const hint = finite => finite
-    ? '至少 3 個月，可自訂日期。到期前 7 天站內提醒。'
-    : '隨時都可以回來設定完成日。';
-
-  function journal(goals, g, date, limit) {
-    const days = Object.keys(g.entries).sort().reverse();
-    const existing = g.entries[date];
-    const elapsed = serial(today()) - serial(g.start);
-    const total = g.end ? serial(g.end) - serial(g.start) : 0;
-    const otherDue = goals.filter(item => item.id !== g.id && due(item));
-    return `<div class="g-bar">
-        <select id="g-switch" aria-label="切換目標">${goals.map(item =>
-          `<option value="${item.id}" ${item === g ? 'selected' : ''}>${escape(item.title)} · ${countdown(item)}</option>`).join('')}</select>
+        ${t?'<button type="button" class="g-danger" data-act="delete">刪除目標</button>':""}
+      </div></form>`}let Q=t=>t?"至少 3 個月，可自訂日期。到期前 7 天站內提醒。":"隨時都可以回來設定完成日。";
+function it(t,e,i,s){let n=Object.keys(e.entries).sort().reverse(),c=e.entries[i],p=E(g())-E(e.start),d=e.end?E(e.end)-E(
+e.start):0,m=t.filter(l=>l.id!==e.id&&q(l));return`<div class="g-bar">
+        <select id="g-switch" aria-label="切換目標">${t.map(l=>`<option value="${l.id}" ${l===e?"selected":""}>${A(l.
+title)} · ${W(l)}</option>`).join("")}</select>
         <button type="button" data-act="add">＋ 新增目標</button>
       </div>
-      ${otherDue.length ? `<button type="button" class="g-alert" data-act="next-due" data-id="${otherDue[0].id}">另有 ${otherDue.length} 個目標即將到期或已過期，前往查看</button>` : ''}
+      ${m.length?`<button type="button" class="g-alert" data-act="next-due" data-id="${m[0].id}">另有 ${m.length} 個目標即\
+將到期或已過期，前往查看</button>`:""}
       <div class="g-grid">
         <section class="g-plan">
-          <span class="g-tag" ${due(g) ? 'role="status"' : ''}>${countdown(g)}</span>
-          <h2>${escape(g.title)}</h2>
-          <p class="g-note">${pretty(g.start)} ${g.end ? '至 ' + pretty(g.end) : '開始'}</p>
-          ${total && !g.done ? `<progress aria-label="已經過的天數" value="${Math.min(elapsed, total)}" max="${total}"></progress>` : ''}
-          <p class="g-count">${days.length} 天日誌${!g.done ? '　·　第 ' + (elapsed + 1) + ' 天' : ''}</p>
+          <span class="g-tag" ${q(e)?'role="status"':""}>${W(e)}</span>
+          <h2>${A(e.title)}</h2>
+          <p class="g-note">${w(e.start)} ${e.end?"至 "+w(e.end):"開始"}</p>
+          ${d&&!e.done?`<progress aria-label="已經過的天數" value="${Math.min(p,d)}" max="${d}"></progress>`:""}
+          <p class="g-count">${n.length} 天日誌${e.done?"":"　·　第 "+(p+1)+" 天"}</p>
           <div class="g-actions"><button type="button" data-act="edit">編輯目標</button>
-          <button type="button" data-act="done">${g.done ? '重新開啟' : '標記完成'}</button></div>
-          ${!g.done && g.end && remaining(g) >= 0 ?
-            '<button type="button" class="g-calendar" data-act="ics">下載行事曆提醒</button><p class="g-note">匯入行事曆並開啟通知，設定到期前 7 天、前 1 天和當天上午 9 點提醒。更改目標後需手動更新行事曆。</p>' : ''}
+          <button type="button" data-act="done">${e.done?"重新開啟":"標記完成"}</button></div>
+          ${!e.done&&e.end&&N(e)>=0?'<button type="button" class="g-calendar" data-act="ics">下載行事曆提醒</button><p class="g\
+-note">匯入行事曆並開啟通知，設定到期前 7 天、前 1 天和當天上午 9 點提醒。更改目標後需手動更新行事曆。</p>':
+""}
         </section>
         <div>
           <form class="g-card" id="g-journal">
             <div class="g-date"><h2><label for="g-day">每日日誌</label></h2>
-              <input type="date" id="g-day" value="${date}" min="${g.start}" max="${today()}" required></div>
-            <textarea id="g-text" aria-label="日誌內容" rows="5" maxlength="5000" placeholder="今天往目標靠近了哪一步？" required>${escape(existing || '')}</textarea>
+              <input type="date" id="g-day" value="${i}" min="${e.start}" max="${g()}" required></div>
+            <textarea id="g-text" aria-label="日誌內容" rows="5" maxlength="5000" placeholder="今天往目標靠近了哪一步？" autocomplete="o\
+ff" spellcheck="false" required>${A(c||"")}</textarea>
             <div class="g-actions">
-              <button class="g-primary" type="submit">${existing ? '更新日誌' : '儲存日誌'}</button>
-              ${date !== today() ? '<button type="button" data-act="today">回到今天</button>' : ''}
-              ${existing ? '<button type="button" class="g-danger" data-act="remove">刪除這篇</button>' : ''}
+              <button class="g-primary" type="submit">${c?"更新日誌":"儲存日誌"}</button>
+              ${i!==g()?'<button type="button" data-act="today">回到今天</button>':""}
+              ${c?'<button type="button" class="g-danger" data-act="remove">刪除這篇</button>':""}
             </div>
           </form>
-          ${days.length ? `<section class="g-history">
-            <h3>日誌回顧</h3>${days.slice(0, limit).map(day => `
-              <button type="button" data-date="${day}" aria-label="查看或編輯 ${day} 的日誌">
-                <time datetime="${day}">${pretty(day)}</time><span>${escape(g.entries[day])}</span>
-              </button>`).join('')}
-            ${days.length > limit ? '<button type="button" data-act="more">顯示更多日誌</button>' : ''}
-          </section>` : ''}
+          ${n.length?`<section class="g-history">
+            <h3>日誌回顧</h3>${n.slice(0,s).map(l=>`
+              <button type="button" data-date="${l}" aria-label="查看或編輯 ${l} 的日誌">
+                <time datetime="${l}">${w(l)}</time><span>${A(e.entries[l])}</span>
+              </button>`).join("")}
+            ${n.length>s?'<button type="button" data-act="more">顯示更多日誌</button>':""}
+          </section>`:""}
         </div>
-      </div>`;
-  }
-
-  let current, refresh, dirty = false, lastDaySeen = today();
-  const warnLoss = () => !dirty || confirm('有尚未儲存的內容，確定要捨棄嗎？');
-  window.addEventListener('beforeunload', event => {
-    if (dirty) { event.preventDefault(); event.returnValue = true; }
-  });
-  const update = () => {
-    lastDaySeen = today();
-    if (current?.isConnected) refresh();
-    announceChange();
-  };
-  window.addEventListener('storage', event => { if (!event.key || event.key === key) update(); });
-  const checkDay = () => { if (today() !== lastDaySeen) update(); };
-  document.addEventListener('visibilitychange', checkDay);
-  setInterval(checkDay, 60000);
-
-  window.renderGoals = function renderGoals(container) {
-    // Keep the current form (including a journal draft) across in-app navigation.
-    if (dirty && current) {
-      container.replaceChildren(current);
-      return;
-    }
-    const root = document.createElement('section');
-    root.className = 'goals';
-    container.replaceChildren(root);
-    current = root;
-    let raw, goals, mode, selected, day, limit, start, error;
-    const $ = selector => root.querySelector(selector);
-    const goal = () => goals.find(item => item.id === selected);
-    function tell(text, alert = false) {
-      const message = $('#g-message');
-      message.textContent = text;
-      message.classList.toggle('g-error', alert);
-      if (text) message.scrollIntoView({ block: 'nearest' });
-    }
-    function load(id) {
-      try {
-        raw = localStorage.getItem(key);
-        goals = parse(raw).goals;
-        error = '';
-      } catch {
-        goals = [];
-        error = '無法讀取本機資料。請檢查瀏覽器儲存權限，或先匯出原檔，再從備份還原。';
-      }
-      goals.sort((a, b) => Number(a.done) - Number(b.done) || remaining(a) - remaining(b));
-      selected = goals.find(g => g.id === id)?.id || goals[0]?.id;
-      mode = selected ? 'journal' : 'add';
-      day = today();
-      limit = 5;
-    }
-    function draw(message = '') {
-      dirty = false;
-      start = mode === 'edit' ? goal().start : today();
-      root.innerHTML = `<div class="g-heading mast"><div><h1>長期目標</h1>
-          <p>給自己一段時間，<span>記下每天的小進步。</span></p></div><img src="kai.webp" width="960" height="960" alt=""></div>
+      </div>`}let L,X,D=!1,_=g(),x=()=>!D||confirm("有尚未儲存的內容，確定要捨棄嗎？");window.addEventListener(
+"beforeunload",t=>{D&&(t.preventDefault(),t.returnValue=!0)});let tt=()=>{_=g(),L?.isConnected&&X(),F()};window.addEventListener(
+"storage",t=>{(!t.key||t.key===j)&&tt()});let et=()=>{g()!==_&&tt()};document.addEventListener("visibilitychange",et),setInterval(
+et,6e4),window.renderGoals=function(e){if(D&&L){e.replaceChildren(L);return}let i=document.createElement("section");i.className=
+"goals",e.replaceChildren(i),L=i;let s,n,c,p,d,m,l,$,u=r=>i.querySelector(r),v=()=>n.find(r=>r.id===p);function y(r,a=!1){
+let o=u("#g-message");o.textContent=r,o.classList.toggle("g-error",a),r&&o.scrollIntoView({block:"nearest"})}function I(r){
+try{s=localStorage.getItem(j),n=U(s).goals,$=""}catch{n=[],$="無法讀取本機資料。請檢查瀏覽器儲存權限，或先匯出原檔，再從備份還原。"}
+n.sort((a,o)=>Number(a.done)-Number(o.done)||N(a)-N(o)),p=n.find(a=>a.id===r)?.id||n[0]?.id,c=p?"journal":"add",d=g(),m=
+5}function S(r=""){D=!1,l=c==="edit"?v().start:g(),i.innerHTML=`<div class="g-heading mast"><div><h1>長期目標</h1>
+          <p>給自己一段時間，<span>記下每天的小進步。</span></p></div><img src="kai-sm.webp" width="576" height="576" alt=""></div>
         <p id="g-message" role="status" aria-live="polite"></p>
-        ${error ? '' : mode === 'journal' ? journal(goals, goal(), day, limit) : editor(mode === 'edit' ? goal() : null)}
+        ${$?"":c==="journal"?it(n,v(),d,m):ot(c==="edit"?v():null)}
         <footer class="g-backup"><p class="g-note">目標和日誌只存在這個瀏覽器。換機或清除資料前，記得下載備份並妥善保管。</p>
           <div class="g-actions">
-            ${raw != null ? `<button type="button" data-act="export">${error ? '匯出原檔' : '下載備份'}</button>` : ''}
+            ${s!=null?`<button type="button" data-act="export">${$?"匯出原檔":"下載備份"}</button>`:""}
             <button type="button" data-act="import">還原備份</button>
             <input id="g-file" type="file" accept=".json,application/json" hidden>
-          </div></footer>`;
-      if (!goals.length) $('[data-act="cancel"]')?.remove();
-      tell(error || message, !!error);
-    }
-    function save(next, id, message, date = today()) {
-      try {
-        if (localStorage.getItem(key) !== raw) {
-          tell('其他分頁已更新資料。請先複製尚未儲存的文字，再重新整理。', true);
-          return;
-        }
-        localStorage.setItem(key, JSON.stringify(validate({ ...empty(), goals: next })));
-      } catch {
-        tell('儲存失敗，請檢查日期、儲存權限與空間。原有資料已保留。', true);
-        return;
-      }
-      load(id);
-      day = date;
-      draw(message);
-      announceChange();
-    }
-    const replace = (g, message, date) => save(goals.map(item => item.id === g.id ? g : item), g.id, message, date);
-    function selectDate(date) {
-      if (!validDate(date) || date < goal().start || date > today()) {
-        $('#g-day').value = day;
-        tell('日誌日期需介於目標開始日與今天之間。', true);
-        return;
-      }
-      if (!warnLoss()) {
-        $('#g-day').value = day;
-        return;
-      }
-      day = date;
-      draw();
-      $('#g-text').focus();
-    }
-    async function restore(file) {
-      if (!file || !warnLoss()) return;
-      try {
-        if (file.size > 20 * 1024 * 1024) throw Error();
-        const restored = validate(JSON.parse(await file.text())).goals;
-        const logs = restored.reduce((n, g) => n + Object.keys(g.entries).length, 0);
-        if (root.isConnected && confirm(`備份含 ${restored.length} 個目標、${logs} 篇日誌。還原會覆蓋目前資料，確定已另存需要的內容？`)) {
-          save(restored, null, '已還原備份。');
-        }
-      } catch { tell('備份格式或日期有誤，或檔案大於 20 MB。原有資料已保留。', true); }
-    }
-    function preset(months) {
-      const end = $('#g-end');
-      if (months != null) {
-        end.disabled = !months;
-        end.required = !!months;
-        end.value = months ? addMonths(start, months) : '';
-        $('#g-hint').textContent = hint(!!months);
-      }
-      for (const button of root.querySelectorAll('[data-months]')) {
-        const n = Number(button.dataset.months);
-        button.setAttribute('aria-pressed', n ? end.value === addMonths(start,n) : end.disabled);
-      }
-      dirty = true;
-    }
-    root.addEventListener('input', e => {
-      if (['g-text','g-title','g-end'].includes(e.target.id)) dirty = true;
-      if (e.target.id === 'g-end') preset();
-    });
-    root.addEventListener('change', e => {
-      const el = e.target;
-      if (el.id === 'g-day') selectDate(el.value);
-      if (el.id === 'g-switch') {
-        if (!warnLoss()) { el.value = selected; return; }
-        load(el.value);
-        draw();
-      }
-      if (el.id === 'g-file') { restore(el.files[0]); el.value = ''; }
-    });
-    root.addEventListener('submit', e => {
-      e.preventDefault();
-      if (e.target.id === 'g-form') {
-        const title = $('#g-title').value.trim();
-        const end = $('#g-end').disabled ? null : $('#g-end').value;
-        if (!validTitle(title)) { tell('請輸入 1 到 80 字的目標。', true); $('#g-title').focus(); return; }
-        if (end !== null && (!validDate(end) || end < addMonths(start,3))) {
-          tell(`請選擇 ${pretty(addMonths(start,3))} 當天或之後，或選「不設期限」。`, true);
-          return;
-        }
-        if (mode === 'edit') replace({ ...goal(), title, end }, '已更新目標。');
-        else {
-          const id = uid();
-          save([{ id, title, start, end, done: false, entries: {} }, ...goals], id, '目標已建立，寫下今天的第一步吧。');
-        }
-      } else if (e.target.id === 'g-journal') {
-        const text = $('#g-text').value.trim();
-        if (!validEntry(text)) { tell('請輸入 1 到 5,000 字的日誌。', true); return; }
-        if ($('#g-day').value !== day) { tell('請重新選擇日誌日期。', true); return; }
-        replace({ ...goal(), entries: { ...goal().entries, [day]: text } }, `已儲存 ${pretty(day)} 的日誌。`, day);
-      }
-    });
-    root.addEventListener('click', e => {
-      const button = e.target.closest('button[type="button"]');
-      if (!button) return;
-      const { act, months, date, id } = button.dataset;
-      const g = goal();
-      if (months != null) return preset(Number(months));
-      if (date) return selectDate(date);
-      if (act === 'export') return download(`快樂日誌-${today()}.json`, raw, 'application/json');
-      if (act === 'import') return $('#g-file').click();
-      if (act === 'ics') return download(`目標提醒-${g.end}.ics`, calendar(g), 'text/calendar');
-      if (act === 'today') return selectDate(today());
-      if (act === 'remove') {
-        if (!confirm(`確定刪除 ${pretty(day)} 的日誌？`)) return;
-        const entries = { ...g.entries };
-        delete entries[day];
-        return replace({ ...g, entries }, '已刪除日誌。', day);
-      }
-      if (act === 'delete') {
-        if (confirm(`確定刪除「${g.title}」和其中 ${Object.keys(g.entries).length} 篇日誌？刪除後無法復原。`)) {
-          save(goals.filter(item => item.id !== selected), null, '已刪除目標。');
-        }
-        return;
-      }
-      if (!warnLoss()) return;
-      if (act === 'done') {
-        if (confirm(`確定${g.done ? '重新開啟' : '完成'}「${g.title}」？日誌會保留。`)) {
-          replace({ ...g, done: !g.done }, g.done ? '已重新開啟目標。' : '完成了！記得替自己慶祝。');
-        }
-        return;
-      }
-      if (act === 'next-due') load(id);
-      if (act === 'add' || act === 'edit') mode = act;
-      if (act === 'cancel') mode = 'journal';
-      if (act === 'more') limit += 10;
-      draw();
-      if (mode !== 'journal') $('#g-title').focus();
-    });
-    refresh = () => {
-      if (dirty) { tell('日期或其他分頁的資料有更新，請留意尚未儲存的內容。'); return; }
-      load(selected);
-      draw();
-    };
-    load();
-    draw();
-  };
-})();
+          </div></footer>`,n.length||u('[data-act="cancel"]')?.remove(),y($||r,!!$)}function k(r,a,o,f=g()){try{if(localStorage.
+getItem(j)!==s){y("其他分頁已更新資料。請先複製尚未儲存的文字，再重新整理。",!0);return}localStorage.
+setItem(j,JSON.stringify(z({...O(),goals:r})))}catch{y("儲存失敗，請檢查日期、儲存權限與空間。原有資料已保留。",
+!0);return}I(a),d=f,S(o),F()}let R=(r,a,o)=>k(n.map(f=>f.id===r.id?r:f),r.id,a,o);function G(r){if(!T(r)||r<v().start||r>
+g()){u("#g-day").value=d,y("日誌日期需介於目標開始日與今天之間。",!0);return}if(!x()){u("#g-day").value=
+d;return}d=r,S(),u("#g-text").focus()}async function st(r){let a=r.files[0];if(a){r.value="";try{if(a.size>20*1024*1024)
+throw Error();let o=await a.arrayBuffer();if(!r.isConnected)return;let f=U(new TextDecoder("utf-8",{fatal:!0}).decode(o)).
+goals,C=f.reduce((P,b)=>P+Object.keys(b.entries).length,0);x()&&confirm(`備份含 ${f.length} 個目標、${C} 篇日誌。還原會覆\
+蓋目前資料，確定已另存需要的內容？`)&&k(f,null,"已還原備份。")}catch{r.isConnected&&y("備份格式或日期有誤，\
+或檔案大於 20 MB。原有資料已保留。",!0)}}}function nt(r){let a=u("#g-end");r!=null&&(a.disabled=!r,a.required=
+!!r,a.value=r?h(l,r):"",u("#g-hint").textContent=Q(!!r));for(let o of i.querySelectorAll("[data-months]")){let f=Number(
+o.dataset.months);o.setAttribute("aria-pressed",f?a.value===h(l,f):a.disabled)}D=!0}i.addEventListener("input",r=>{["g-t\
+ext","g-title","g-end"].includes(r.target.id)&&(D=!0),r.target.id==="g-end"&&nt()}),i.addEventListener("change",r=>{let a=r.
+target;if(a.id==="g-day"&&G(a.value),a.id==="g-switch"){if(!x()){a.value=p;return}I(a.value),S()}a.id==="g-file"&&st(a)}),
+i.addEventListener("submit",r=>{if(r.preventDefault(),r.target.id==="g-form"){let a=u("#g-title").value.trim(),o=u("#g-e\
+nd").disabled?null:u("#g-end").value;if(!J(a)){y("請輸入 1 到 80 字的目標。",!0),u("#g-title").focus();return}if(o!==
+null&&(!T(o)||o<h(l,3))){y(`請選擇 ${w(h(l,3))} 當天或之後，或選「不設期限」。`,!0);return}if(c==="edi\
+t")R({...v(),title:a,end:o},"已更新目標。");else{let f=rt();k([{id:f,title:a,start:l,end:o,done:!1,entries:{}},...n],
+f,"目標已建立，寫下今天的第一步吧。")}}else if(r.target.id==="g-journal"){let a=u("#g-text").value.trim();
+if(!Z(a)){y("請輸入 1 到 5,000 字的日誌。",!0);return}if(u("#g-day").value!==d){y("請重新選擇日誌日期。",
+!0);return}R({...v(),entries:{...v().entries,[d]:a}},`已儲存 ${w(d)} 的日誌。`,d)}}),i.addEventListener("click",r=>{
+let a=r.target.closest('button[type="button"]');if(!a)return;let{act:o,months:f,date:C,id:P}=a.dataset,b=v();if(f!=null)
+return nt(Number(f));if(C)return G(C);if(o==="export")return K(`快樂日誌-${g()}.json`,s,"application/json");if(o==="\
+import")return u("#g-file").click();if(o==="ics")return K(`目標提醒-${b.end}.ics`,at(b),"text/calendar");if(o==="tod\
+ay")return G(g());if(o==="remove"){if(!confirm(`確定刪除 ${w(d)} 的日誌？`))return;let M={...b.entries};return delete M[d],
+R({...b,entries:M},"已刪除日誌。",d)}if(o==="delete"){confirm(`確定刪除「${b.title}」和其中 ${Object.keys(
+b.entries).length} 篇日誌？刪除後無法復原。`)&&k(n.filter(M=>M.id!==p),null,"已刪除目標。");return}if(x()){
+if(o==="done"){confirm(`確定${b.done?"重新開啟":"完成"}「${b.title}」？日誌會保留。`)&&R({...b,done:!b.
+done},b.done?"已重新開啟目標。":"完成了！記得替自己慶祝。");return}o==="next-due"&&I(P),(o==="add"||
+o==="edit")&&(c=o),o==="cancel"&&(c="journal"),o==="more"&&(m+=10),S(),c!=="journal"&&u("#g-title").focus()}}),X=()=>{if(D){
+y("日期或其他分頁的資料有更新，請留意尚未儲存的內容。");return}I(p),S()},I(),S()}})();})();
