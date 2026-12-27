@@ -101,6 +101,7 @@ to{opacity:1;transform:none}
 .related .icon:first-child:not(:last-child){color:#c8440d}
 .bottom{justify-content:space-between;padding:12px 0 max(env(safe-area-inset-bottom),16px);gap:12px;border-top:1.5px solid}
 .bottom a,.bottom button{font-size:14px;font-weight:700;gap:7px;min-height:44px;font-family:var(--heavy)}
+.bottom #about{margin-left:auto}
 body[data-screen=draw] .bottom a{--cut:var(--orange)}
 .mast{position:relative;min-height:142px;overflow:hidden;isolation:isolate}
 .mast::after{content:"";position:absolute;bottom:-50%;right:0;width:230px;height:230px;z-index:-1;background:url(burst.svg) center/contain no-repeat}
@@ -125,9 +126,12 @@ body[data-screen=draw] .bottom a{--cut:var(--orange)}
 .empty{grid-column:1/-1;text-align:center;padding:65px 0}
 .empty p{margin:14px 0}
 .notice:not(:empty){position:fixed;z-index:5;bottom:94px;left:50%;transform:translateX(-50%);padding:10px 18px;text-align:center;background:var(--ink);color:var(--paper);font-weight:bold;pointer-events:none;width:max-content;max-width:90vw}
-dialog{width:min(91%,520px);padding:30px;background:var(--paper);color:var(--ink);border:2px solid;box-shadow:5px 6px;max-height:82vh}
+dialog{width:min(91%,520px);padding:0 clamp(17px,5vw,28px) 24px;background:var(--paper);color:var(--ink);border:2px solid;box-shadow:5px 6px;max-height:82vh;max-height:82dvh;overscroll-behavior:contain}
 dialog::backdrop{background:#1614139e}
-dialog form{float:right;margin-top:-9px}
+dialog form{display:flex;align-items:center;position:sticky;top:0;background:var(--paper);padding:9px 0 5px;border-bottom:2px solid}
+dialog h2{font-size:clamp(19px,5vw,24px)}
+.privacy-summary{padding:10px 12px;background:#ffe3bc;border-left:4px solid var(--orange);font-weight:bold}
+.privacy-link{display:inline-block;margin-top:14px;text-decoration:underline;text-underline-offset:.2em;font-weight:700}
 dialog h3{margin-top:19px}
 dialog p{margin-top:10px;line-height:1.8}
 @media(hover:hover){nav a:hover:not([aria-current])::before{background:#fff6d990}
@@ -243,6 +247,7 @@ body[data-screen=draw] main{width:min(90%,515px);padding:16px 0 26px}
 .mast::after{width:134px;height:134px;bottom:-23%}
 .mast h1{font-size:min(11.4vw,37px)}
 .bottom a,.bottom button{font-size:11px;gap:4px}
+.bottom{gap:8px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }

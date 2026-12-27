@@ -114,7 +114,16 @@ import { readTips } from './data.js';
   }
   window.addEventListener('goalschange',showDue);
   showDue();
-  $('#about').onclick=()=> $('dialog').showModal();
+  function showInfo(privacy){
+    const dialog=$('dialog');
+    $('#about-title').textContent=privacy?'隱私與資料安全':'收錄與使用說明';
+    $('#guide').hidden=privacy;
+    $('#privacy-info').hidden=!privacy;
+    dialog.showModal();
+    dialog.scrollTop=0;
+  }
+  $('#about').onclick=()=>showInfo(false);
+  $('#privacy').onclick=()=>showInfo(true);
   $('#coverage').textContent='目前收錄 '+new Set(tips.map(t=>t.video)).size+' 集、'+tips.length+' 則分享。全系列正在逐集整理，只有核對過講者、內容與影片時間的分享會放進來。';
   const two=n=>String(n).padStart(2,'0');
   const clock=t=>(t>=3600?Math.floor(t/3600)+':':'')+two(Math.floor(t/60)%60)+':'+two(t%60);
@@ -202,6 +211,7 @@ import { readTips } from './data.js';
     results();
   }
   main.addEventListener('click',event=>{
+    if(event.target.closest('[data-privacy]'))return showInfo(true);
     if(event.target.closest('[data-reset]')){filter=defaults();library();return}
     const btn=event.target.closest('[data-save]');
     if(!btn)return;

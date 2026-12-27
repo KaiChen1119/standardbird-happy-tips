@@ -10,13 +10,13 @@ ls"||t.version!==1||!Array.isArray(t.goals))throw Error();let e=new Set,i=g(),s=
 id!="string"||!/^[a-f0-9]{32}$/.test(n.id)||e.has(n.id)||!J(n.title)||!T(n.start)||n.start>i||typeof n.done!="boolean"||
 n.end!==null&&(!T(n.end)||n.end<h(n.start,3))||!V(n.entries))throw Error();e.add(n.id);for(let c of Object.keys(n.entries))
 if(!T(c)||c<n.start||c>i||!Z(n.entries[c]))throw Error();s.goals.push({id:n.id,title:n.title,start:n.start,end:n.end,done:n.
-done,entries:n.entries})}return s}let U=t=>t===null?O():z(JSON.parse(t)),rt=()=>Array.from(crypto.getRandomValues(new Uint8Array(
+done,entries:n.entries})}return s}let U=t=>t===null?O():z(JSON.parse(t)),at=()=>Array.from(crypto.getRandomValues(new Uint8Array(
 16)),t=>t.toString(16).padStart(2,"0")).join(""),N=t=>t.end?E(t.end)-E(g()):1/0,q=t=>!t.done&&N(t)<=7,F=()=>window.dispatchEvent(
 new Event("goalschange"));window.goalsDueCount=()=>{try{return U(localStorage.getItem(j)).goals.filter(q).length}catch{return 0}};
 function W(t){let e=N(t);return t.done?"已完成":t.end?e<0?`已過期 ${-e} 天`:e===0?"今天到期":`剩 ${e} 天`:"\
 不設期限"}function K(t,e,i){let s=document.createElement("a");s.href=URL.createObjectURL(new Blob([e],{type:i+";char\
 set=utf-8"})),s.download=t,document.body.append(s),s.click(),s.remove(),setTimeout(()=>URL.revokeObjectURL(s.href),6e4)}
-function at(t){let e=new TextEncoder;function i(d){let m=0,l="";for(let $ of d){let u=e.encode($).length;m+u>75&&(l+=`\r
+function rt(t){let e=new TextEncoder;function i(d){let m=0,l="";for(let $ of d){let u=e.encode($).length;m+u>75&&(l+=`\r
  `,m=1),l+=$,m+=u}return l}let s=t.title.replace(/[\\,;]/g,d=>"\\"+d),n=t.end.replaceAll("-",""),c=new Date().toISOString().
 replace(/[-:]/g,"").replace(/\.\d{3}/,""),p=d=>["BEGIN:VALARM","ACTION:DISPLAY","TRIGGER:"+d,"DESCRIPTION:長期目標提醒｜"+
 s,"END:VALARM"];return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Standard Goblin Mode//Happy Tips//ZH-TW","BEGIN:VEVENT",
@@ -87,43 +87,44 @@ ff" spellcheck="false" required>${A(c||"")}</textarea>
 "beforeunload",t=>{D&&(t.preventDefault(),t.returnValue=!0)});let tt=()=>{_=g(),L?.isConnected&&X(),F()};window.addEventListener(
 "storage",t=>{(!t.key||t.key===j)&&tt()});let et=()=>{g()!==_&&tt()};document.addEventListener("visibilitychange",et),setInterval(
 et,6e4),window.renderGoals=function(e){if(D&&L){e.replaceChildren(L);return}let i=document.createElement("section");i.className=
-"goals",e.replaceChildren(i),L=i;let s,n,c,p,d,m,l,$,u=r=>i.querySelector(r),v=()=>n.find(r=>r.id===p);function y(r,a=!1){
-let o=u("#g-message");o.textContent=r,o.classList.toggle("g-error",a),r&&o.scrollIntoView({block:"nearest"})}function I(r){
+"goals",e.replaceChildren(i),L=i;let s,n,c,p,d,m,l,$,u=a=>i.querySelector(a),v=()=>n.find(a=>a.id===p);function y(a,r=!1){
+let o=u("#g-message");o.textContent=a,o.classList.toggle("g-error",r),a&&o.scrollIntoView({block:"nearest"})}function I(a){
 try{s=localStorage.getItem(j),n=U(s).goals,$=""}catch{n=[],$="無法讀取本機資料。請檢查瀏覽器儲存權限，或先匯出原檔，再從備份還原。"}
-n.sort((a,o)=>Number(a.done)-Number(o.done)||N(a)-N(o)),p=n.find(a=>a.id===r)?.id||n[0]?.id,c=p?"journal":"add",d=g(),m=
-5}function S(r=""){D=!1,l=c==="edit"?v().start:g(),i.innerHTML=`<div class="g-heading mast"><div><h1>長期目標</h1>
+n.sort((r,o)=>Number(r.done)-Number(o.done)||N(r)-N(o)),p=n.find(r=>r.id===a)?.id||n[0]?.id,c=p?"journal":"add",d=g(),m=
+5}function S(a=""){D=!1,l=c==="edit"?v().start:g(),i.innerHTML=`<div class="g-heading mast"><div><h1>長期目標</h1>
           <p>給自己一段時間，<span>記下每天的小進步。</span></p></div><img src="kai-sm.webp" width="576" height="576" alt=""></div>
         <p id="g-message" role="status" aria-live="polite"></p>
         ${$?"":c==="journal"?it(n,v(),d,m):ot(c==="edit"?v():null)}
-        <footer class="g-backup"><p class="g-note">目標和日誌只存在這個瀏覽器。換機或清除資料前，記得下載備份並妥善保管。</p>
+        <footer class="g-backup"><p class="g-note">目標和日誌只存在這個瀏覽器。換機前請下載備份。檔案未加密，不含收藏，請妥善保管。</p>
           <div class="g-actions">
             ${s!=null?`<button type="button" data-act="export">${$?"匯出原檔":"下載備份"}</button>`:""}
             <button type="button" data-act="import">還原備份</button>
+            <button type="button" data-privacy>隱私與安全</button>
             <input id="g-file" type="file" accept=".json,application/json" hidden>
-          </div></footer>`,n.length||u('[data-act="cancel"]')?.remove(),y($||r,!!$)}function k(r,a,o,f=g()){try{if(localStorage.
+          </div></footer>`,n.length||u('[data-act="cancel"]')?.remove(),y($||a,!!$)}function k(a,r,o,f=g()){try{if(localStorage.
 getItem(j)!==s){y("其他分頁已更新資料。請先複製尚未儲存的文字，再重新整理。",!0);return}localStorage.
-setItem(j,JSON.stringify(z({...O(),goals:r})))}catch{y("儲存失敗，請檢查日期、儲存權限與空間。原有資料已保留。",
-!0);return}I(a),d=f,S(o),F()}let R=(r,a,o)=>k(n.map(f=>f.id===r.id?r:f),r.id,a,o);function G(r){if(!T(r)||r<v().start||r>
+setItem(j,JSON.stringify(z({...O(),goals:a})))}catch{y("儲存失敗，請檢查日期、儲存權限與空間。原有資料已保留。",
+!0);return}I(r),d=f,S(o),F()}let R=(a,r,o)=>k(n.map(f=>f.id===a.id?a:f),a.id,r,o);function G(a){if(!T(a)||a<v().start||a>
 g()){u("#g-day").value=d,y("日誌日期需介於目標開始日與今天之間。",!0);return}if(!x()){u("#g-day").value=
-d;return}d=r,S(),u("#g-text").focus()}async function st(r){let a=r.files[0];if(a){r.value="";try{if(a.size>20*1024*1024)
-throw Error();let o=await a.arrayBuffer();if(!r.isConnected)return;let f=U(new TextDecoder("utf-8",{fatal:!0}).decode(o)).
+d;return}d=a,S(),u("#g-text").focus()}async function st(a){let r=a.files[0];if(r){a.value="";try{if(r.size>20*1024*1024)
+throw Error();let o=await r.arrayBuffer();if(!a.isConnected)return;let f=U(new TextDecoder("utf-8",{fatal:!0}).decode(o)).
 goals,C=f.reduce((P,b)=>P+Object.keys(b.entries).length,0);x()&&confirm(`備份含 ${f.length} 個目標、${C} 篇日誌。還原會覆\
-蓋目前資料，確定已另存需要的內容？`)&&k(f,null,"已還原備份。")}catch{r.isConnected&&y("備份格式或日期有誤，\
-或檔案大於 20 MB。原有資料已保留。",!0)}}}function nt(r){let a=u("#g-end");r!=null&&(a.disabled=!r,a.required=
-!!r,a.value=r?h(l,r):"",u("#g-hint").textContent=Q(!!r));for(let o of i.querySelectorAll("[data-months]")){let f=Number(
-o.dataset.months);o.setAttribute("aria-pressed",f?a.value===h(l,f):a.disabled)}D=!0}i.addEventListener("input",r=>{["g-t\
-ext","g-title","g-end"].includes(r.target.id)&&(D=!0),r.target.id==="g-end"&&nt()}),i.addEventListener("change",r=>{let a=r.
-target;if(a.id==="g-day"&&G(a.value),a.id==="g-switch"){if(!x()){a.value=p;return}I(a.value),S()}a.id==="g-file"&&st(a)}),
-i.addEventListener("submit",r=>{if(r.preventDefault(),r.target.id==="g-form"){let a=u("#g-title").value.trim(),o=u("#g-e\
-nd").disabled?null:u("#g-end").value;if(!J(a)){y("請輸入 1 到 80 字的目標。",!0),u("#g-title").focus();return}if(o!==
+蓋目前資料，確定已另存需要的內容？`)&&k(f,null,"已還原備份。")}catch{a.isConnected&&y("備份格式或日期有誤，\
+或檔案大於 20 MB。原有資料已保留。",!0)}}}function nt(a){let r=u("#g-end");a!=null&&(r.disabled=!a,r.required=
+!!a,r.value=a?h(l,a):"",u("#g-hint").textContent=Q(!!a));for(let o of i.querySelectorAll("[data-months]")){let f=Number(
+o.dataset.months);o.setAttribute("aria-pressed",f?r.value===h(l,f):r.disabled)}D=!0}i.addEventListener("input",a=>{["g-t\
+ext","g-title","g-end"].includes(a.target.id)&&(D=!0),a.target.id==="g-end"&&nt()}),i.addEventListener("change",a=>{let r=a.
+target;if(r.id==="g-day"&&G(r.value),r.id==="g-switch"){if(!x()){r.value=p;return}I(r.value),S()}r.id==="g-file"&&st(r)}),
+i.addEventListener("submit",a=>{if(a.preventDefault(),a.target.id==="g-form"){let r=u("#g-title").value.trim(),o=u("#g-e\
+nd").disabled?null:u("#g-end").value;if(!J(r)){y("請輸入 1 到 80 字的目標。",!0),u("#g-title").focus();return}if(o!==
 null&&(!T(o)||o<h(l,3))){y(`請選擇 ${w(h(l,3))} 當天或之後，或選「不設期限」。`,!0);return}if(c==="edi\
-t")R({...v(),title:a,end:o},"已更新目標。");else{let f=rt();k([{id:f,title:a,start:l,end:o,done:!1,entries:{}},...n],
-f,"目標已建立，寫下今天的第一步吧。")}}else if(r.target.id==="g-journal"){let a=u("#g-text").value.trim();
-if(!Z(a)){y("請輸入 1 到 5,000 字的日誌。",!0);return}if(u("#g-day").value!==d){y("請重新選擇日誌日期。",
-!0);return}R({...v(),entries:{...v().entries,[d]:a}},`已儲存 ${w(d)} 的日誌。`,d)}}),i.addEventListener("click",r=>{
-let a=r.target.closest('button[type="button"]');if(!a)return;let{act:o,months:f,date:C,id:P}=a.dataset,b=v();if(f!=null)
+t")R({...v(),title:r,end:o},"已更新目標。");else{let f=at();k([{id:f,title:r,start:l,end:o,done:!1,entries:{}},...n],
+f,"目標已建立，寫下今天的第一步吧。")}}else if(a.target.id==="g-journal"){let r=u("#g-text").value.trim();
+if(!Z(r)){y("請輸入 1 到 5,000 字的日誌。",!0);return}if(u("#g-day").value!==d){y("請重新選擇日誌日期。",
+!0);return}R({...v(),entries:{...v().entries,[d]:r}},`已儲存 ${w(d)} 的日誌。`,d)}}),i.addEventListener("click",a=>{
+let r=a.target.closest('button[type="button"]');if(!r)return;let{act:o,months:f,date:C,id:P}=r.dataset,b=v();if(f!=null)
 return nt(Number(f));if(C)return G(C);if(o==="export")return K(`快樂日誌-${g()}.json`,s,"application/json");if(o==="\
-import")return u("#g-file").click();if(o==="ics")return K(`目標提醒-${b.end}.ics`,at(b),"text/calendar");if(o==="tod\
+import")return u("#g-file").click();if(o==="ics")return K(`目標提醒-${b.end}.ics`,rt(b),"text/calendar");if(o==="tod\
 ay")return G(g());if(o==="remove"){if(!confirm(`確定刪除 ${w(d)} 的日誌？`))return;let M={...b.entries};return delete M[d],
 R({...b,entries:M},"已刪除日誌。",d)}if(o==="delete"){confirm(`確定刪除「${b.title}」和其中 ${Object.keys(
 b.entries).length} 篇日誌？刪除後無法復原。`)&&k(n.filter(M=>M.id!==p),null,"已刪除目標。");return}if(x()){
