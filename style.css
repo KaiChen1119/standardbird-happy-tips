@@ -183,6 +183,8 @@ dialog p{margin-top:10px;line-height:1.8}
  body::before{background:repeating-conic-gradient(from 4deg at 50% min(29vh,252px),#de3a1340 0deg 10deg,transparent 10.1deg 20deg)}
  body:not([data-screen=draw])::before{height:300px}
  nav{position:fixed;z-index:4;bottom:0;left:0;right:0;padding:6px max(2vw,8px) calc(6px + env(safe-area-inset-bottom));background:var(--ink);justify-content:space-evenly;gap:5px;color:var(--paper)}
+ /* Safari 網址列伸縮時，固定列下方可能仍看得到網頁。只延伸底色，並重疊 1px 避免接縫。 */
+ nav::after{content:"";position:absolute;inset:calc(100% - 1px) 0 auto;height:200%;background:var(--ink);pointer-events:none}
  nav a{font-size:13px;flex:1;max-width:200px;flex-direction:column;gap:4px;padding:5px 0;min-height:55px}
  nav .icon{width:21px;height:21px}
  nav [aria-current]{color:var(--orange)}
