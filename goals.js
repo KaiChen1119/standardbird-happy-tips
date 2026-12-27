@@ -91,7 +91,7 @@
     const date = g.end.replaceAll('-', '');
     const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
     const alarm = trigger => ['BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:' + trigger, 'DESCRIPTION:長期目標提醒｜' + title, 'END:VALARM'];
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Standard Bird Life//Happy Tips//ZH-TW',
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Standard Goblin Mode//Happy Tips//ZH-TW',
       'BEGIN:VEVENT', 'UID:' + g.id + '@standardbird.local', 'DTSTAMP:' + stamp,
       'DTSTART:' + date + 'T090000', 'DTEND:' + date + 'T093000', 'SUMMARY:目標到期｜' + title,
       ...alarm('-P7D'), ...alarm('-P1D'), ...alarm('PT0S'), 'END:VEVENT', 'END:VCALENDAR', '']

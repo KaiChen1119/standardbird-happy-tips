@@ -8,12 +8,13 @@
   -webkit-tap-highlight-color:transparent;text-size-adjust:100%;
 }
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;position:relative;isolation:isolate;background:var(--orange)}
-body::before,body::after{content:"";inset:0;position:absolute;pointer-events:none}
-body::before{z-index:-1;background:repeating-conic-gradient(from 4deg at 29% 48%,#de3a1347 0deg 10deg,transparent 10.1deg 20deg)}
+body{margin:0;position:relative;isolation:isolate;background:var(--orange)}
+.page{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;position:relative;isolation:isolate;background:var(--orange)}
+.page::before,body::after{content:"";inset:0;position:absolute;pointer-events:none}
+.page::before{z-index:-1;background:repeating-conic-gradient(from 4deg at 29% 48%,#de3a1347 0deg 10deg,transparent 10.1deg 20deg)}
 body::after{position:fixed;z-index:6;background:url(grain.png) repeat;mix-blend-mode:overlay;opacity:.185}
-body:not([data-screen=draw]){background:var(--paper)}
-body:not([data-screen=draw])::before{height:336px;bottom:auto;background:repeating-conic-gradient(at 79% 83%,#ed52152b 0deg 10deg,transparent 10.1deg 20deg),var(--orange);clip-path:polygon(0 0,100% 0,100% 83%,0 100%)}
+body:not([data-screen=draw]) .page{background:var(--paper)}
+body:not([data-screen=draw]) .page::before{height:336px;bottom:auto;background:repeating-conic-gradient(at 79% 83%,#ed52152b 0deg 10deg,transparent 10.1deg 20deg),var(--orange);clip-path:polygon(0 0,100% 0,100% 83%,0 100%)}
 body:not([data-screen=draw])::after{opacity:.15}
 [hidden]{display:none!important}
 a{color:inherit;text-decoration:none}
@@ -33,7 +34,7 @@ h1,h2,h3,b,strong,button,nav,.brand,.listen,.tag,.related{font-family:var(--heav
 .top{min-height:92px;justify-content:space-between;gap:18px;border-bottom:2px solid var(--ink)}
 .brand{gap:11px;font-size:25px;line-height:1.12;letter-spacing:.018em;white-space:nowrap}
 .emblem{border-radius:50%;width:50px;height:50px;background:var(--ink) url(logo.jpg) 50% 28%/131% auto;border:2px solid var(--ink)}
-.brand small{font:900 9px/1.1 Arial,sans-serif;letter-spacing:1.34px;text-align:center;display:block;margin-top:6px}
+.brand small{font:900 9px/1.1 Arial,sans-serif;letter-spacing:.62px;text-align:center;display:block;margin-top:6px}
 nav{gap:clamp(6px,1.3vw,20px)}
 nav a,#saved{position:relative;font-size:16px;line-height:1.25;min-height:44px;gap:8px;justify-content:center;padding:8px 20px;white-space:nowrap;isolation:isolate}
 nav a::before,#saved::before,#roll::before,.tag::before{position:absolute;content:"";inset:0;z-index:-1;transform:skewX(-10deg)}
@@ -169,7 +170,7 @@ dialog p{margin-top:10px;line-height:1.8}
 }
 @media(max-width:940px){
  .brand{font-size:20px;gap:7px}
- .brand small{font-size:7px;letter-spacing:1.15px}
+ .brand small{font-size:7px;letter-spacing:.55px}
  .emblem{width:44px;height:44px}
  nav a,#saved{font-size:14px;gap:6px;padding-inline:12px}
  .tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(120px,auto) minmax(92px,auto)}
@@ -178,13 +179,17 @@ dialog p{margin-top:10px;line-height:1.8}
 }
 @media(max-width:820px){
  :root{--measure:min(91%,700px)}
- html{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom))}
- body{padding-bottom:calc(67px + env(safe-area-inset-bottom))}
- body::before{background:repeating-conic-gradient(from 4deg at 50% min(29vh,252px),#de3a1340 0deg 10deg,transparent 10.1deg 20deg)}
- body:not([data-screen=draw])::before{height:300px}
- nav{position:fixed;z-index:4;bottom:0;left:0;right:0;padding:6px max(2vw,8px) calc(6px + env(safe-area-inset-bottom));background:var(--ink);justify-content:space-evenly;gap:5px;color:var(--paper)}
- /* Safari 網址列伸縮時，固定列下方可能仍看得到網頁。只延伸底色，並重疊 1px 避免接縫。 */
- nav::after{content:"";position:absolute;inset:calc(100% - 1px) 0 auto;height:200%;background:var(--ink);pointer-events:none}
+ /* 卡片和導覽各占一列。只有上方內容能捲動，網址列後方也只會露出黑色底。 */
+ :root,body{height:100%;overflow:hidden;overscroll-behavior:none;background:var(--ink)}
+ body{height:100dvh;height:min(100dvh,var(--visible-height,100dvh));display:grid;grid-template:minmax(0,1fr) auto / minmax(0,1fr)}
+ body::after{position:absolute}
+ .viewport{grid-row:1;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:8px;background:var(--orange)}
+ .page{min-height:100%}
+ .page::before{background:repeating-conic-gradient(from 4deg at 50% min(29vh,252px),#de3a1340 0deg 10deg,transparent 10.1deg 20deg)}
+ body:not([data-screen=draw]) .page::before{height:300px}
+ nav{grid-row:2;padding:6px max(2vw,8px) calc(6px + env(safe-area-inset-bottom));background:var(--ink);justify-content:space-evenly;gap:5px;color:var(--paper)}
+ .notice{position:absolute}
+ .notice:not(:empty){position:absolute;bottom:calc(94px + env(safe-area-inset-bottom))}
  nav a{font-size:13px;flex:1;max-width:200px;flex-direction:column;gap:4px;padding:5px 0;min-height:55px}
  nav .icon{width:21px;height:21px}
  nav [aria-current]{color:var(--orange)}
@@ -246,7 +251,7 @@ dialog p{margin-top:10px;line-height:1.8}
 }
 @media(max-width:370px){
  .brand{font-size:17px}.emblem{width:35px;height:35px}
- .brand small{font-size:6.5px;letter-spacing:.76px}
+ .brand small{font-size:6.5px;letter-spacing:.26px}
  .top{min-height:60px}
  #saved{font-size:12px;padding-inline:8px}
  #roll{font-size:16px;min-height:44px}

@@ -2,6 +2,27 @@
   'use strict';
   const $ = selector => document.querySelector(selector);
   const main = $('#main');
+  const viewport = $('.viewport');
+  const nav = $('nav');
+  const mobile = matchMedia('(max-width:820px)');
+  const visual = window.visualViewport;
+  // 保留同一份導覽與表單。手機導覽和可捲動區並列，桌機則放回頁首。
+  function syncHeight(){
+    if(mobile.matches && visual && Math.abs(visual.scale-1)<.01 && visual.height>0){
+      document.body.style.setProperty('--visible-height',visual.height+'px');
+    }else{
+      document.body.style.removeProperty('--visible-height');
+    }
+  }
+  function placeNav(){
+    if(mobile.matches) document.body.prepend(nav);
+    else $('#saved').before(nav);
+    syncHeight();
+  }
+  placeNav();
+  mobile.addEventListener('change',placeNav);
+  visual?.addEventListener('resize',syncHeight);
+  window.addEventListener('pageshow',syncHeight);
   const tips = window.SB_TIPS;
   const icons = {
     save:'<path d="M5.5 21V5Q5.5 3 8 3h8q2.5 0 2.5 2v16L12 16.8Z"/>',
@@ -157,7 +178,9 @@
       if(a.hash==='#'+name)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
     });
     document.title=({draw:'快樂 Tips',library:'翻找 Tips',goals:'長期目標與日誌'})[name]+'｜標準鳥生活';
-    screens[name]();updateSaved();showDue();window.scrollTo(0,0);
+    screens[name]();updateSaved();showDue();
+    viewport.scrollTop=0;
+    window.scrollTo(0,0);
   }
   $('#saved').onclick=()=>{
     filter={...defaults(),only:true};
